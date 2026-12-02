@@ -1,0 +1,159 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
+public class GameManager : MonoBehaviour
+{
+
+
+    //Start Game
+    
+    //Game Over
+    //Restart Game
+    
+    //Pause Game
+    //Resume game
+
+    //Time
+    //Best time
+
+    //Main menu
+
+    public static GameManager instance;
+
+    public bool isGameRunning = false;
+    public bool isGameOver = false;
+    public bool isPaused = false;
+    public bool isGameWon = false;
+
+    public TimeManager timeManager;
+    public SaveManager saveManager;
+
+    void Awake()
+    {
+        instance = this;
+    }
+    void Start()
+    {
+        startGame();
+        
+    }
+
+
+    public void startGame(){
+        isGameRunning = true;
+        isGameOver = false;
+        isPaused = false;
+        isGameWon = false;
+
+        Time.timeScale = 1f;
+
+        timeManager.startTimer();
+
+    }
+
+    public void gameOver()
+    {
+        if (!isGameRunning) return;
+        isGameRunning = false;
+        isGameOver = true;
+        isPaused = false;
+        isGameWon = false;
+
+        timeManager.stopTimer();
+        Time.timeScale = 0f;
+
+
+    }
+
+    public void restartGame()
+    {
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().name
+        );
+    }
+
+    public void pauseGame()
+    {
+        if (!isGameRunning) return;
+
+        isGameRunning = false;
+        isPaused = true;
+
+        Time.timeScale = 0f;
+    }
+
+    public void resumeGame()
+    {
+        if (!isPaused) return;
+
+        isGameRunning = true;
+        isPaused = false;
+
+        Time.timeScale = 1f;
+    }
+
+    public void winGame()
+    {
+
+        if (isGameOver || isGameWon) return;
+
+        isGameRunning = false;
+        isPaused = false;
+        isGameOver = false;
+        isGameWon = true;
+
+        timeManager.stopTimer();
+
+        saveManager.saveBestTime(timeManager.getTime());
+
+        Time.timeScale = 0f;
+    }
+
+    public void returnToMenu()
+    {
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene("MainMenu"); 
+    }
+
+    public void quitGame()
+    {
+        Application.Quit();
+    }
+
+
+    public void togglePause()
+    {
+        if (isGameOver || isGameWon) return;
+
+        if (isPaused)
+        {
+            resumeGame();
+        }
+        else
+        {
+            pauseGame();
+        }
+    }
+
+
+    
+    void Update()
+    {
+        if (Keyboard.current == null) return;
+
+        if (Keyboard.current.pKey.wasPressedThisFrame)
+            togglePause();
+
+        if (Keyboard.current.wKey.wasPressedThisFrame)
+            winGame();
+
+        if (Keyboard.current.lKey.wasPressedThisFrame)
+            gameOver();
+
+        if (Keyboard.current.rKey.wasPressedThisFrame)
+            restartGame();
+    }
+}
