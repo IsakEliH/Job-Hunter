@@ -78,11 +78,6 @@ public class EnemyAI : MonoBehaviour
         }
         RotateTowardsMovement();
 
-        // if (!agent.pathPending && agent.remainingDistance < 0.1f)
-        // {
-        //     currentPointIndex = (currentPointIndex + 1) % patrolPoints.Length;
-        //     agent.SetDestination(patrolPoints[currentPointIndex].position);
-        // }
     }
 
     void ChangeState(State newState)
@@ -111,7 +106,7 @@ public class EnemyAI : MonoBehaviour
 
     void UpdatePatrol()
     {
-        if (!agent.pathPending && agent.remainingDistance <= agent.stoppingDistance + 0.1f)
+        if (HasArrived())
         {
             currentPointIndex = (currentPointIndex + 1) % patrolPoints.Length;
             agent.SetDestination(patrolPoints[currentPointIndex].position);
@@ -133,7 +128,7 @@ public class EnemyAI : MonoBehaviour
 
     void UpdateSearch()
     {
-        if (agent.pathPending && agent.remainingDistance <= agent.stoppingDistance + 0.1f)
+        if (!HasArrived())
         {
             // Still walking to the last seen position
             return;
@@ -147,6 +142,10 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+    bool HasArrived()
+    {
+        return !agent.pathPending && agent.remainingDistance <= agent.stoppingDistance + 0.1f;
+    }
 
     void RotateTowardsMovement()
     {
@@ -158,15 +157,16 @@ public class EnemyAI : MonoBehaviour
             return;
         }
 
-        // -90 because the enemy's forward is transform.up, not transform.right
+        // Get the angle of the movement direction
         float angle = Mathf.Atan2(velocity.y, velocity.x) * Mathf.Rad2Deg - 90f;
+        // Turn the angle into rotation
         Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
 
         // Uses the Angular Speed from the Nav Mesh Agent (degrees per second)
         transform.rotation = Quaternion.RotateTowards(
-            transform.rotation,
-            targetRotation,
-            agent.angularSpeed * Time.deltaTime
+            transform.rotation, // Where we're facing now
+            targetRotation, // Where we want to face
+            agent.angularSpeed * Time.deltaTime // Max degrees to turn this frame
         );
     }
 
