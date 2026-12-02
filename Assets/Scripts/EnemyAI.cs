@@ -55,9 +55,9 @@ public class EnemyAI : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        bool canSeePlayer = vision != null && vision.canSeePlayer;
+        bool CanSeePlayer = vision != null && vision.CanSeePlayer;
 
-        if (canSeePlayer && state != State.Chase)
+        if (CanSeePlayer && state != State.Chase)
         {
             ChangeState(State.Chase);
         }
@@ -69,7 +69,7 @@ public class EnemyAI : MonoBehaviour
                 break;
 
             case State.Chase:
-                UpdateChase(canSeePlayer);
+                UpdateChase(CanSeePlayer);
                 break;
 
             case State.Search:
@@ -113,9 +113,9 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
-    void UpdateChase(bool canSeePlayer)
+    void UpdateChase(bool CanSeePlayer)
     {
-        if (canSeePlayer)
+        if (CanSeePlayer)
         {
             lastSeenPosition = player.position;
             agent.SetDestination(lastSeenPosition);
