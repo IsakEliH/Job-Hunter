@@ -262,6 +262,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 94473974}
+  - component: {fileID: 94473975}
   m_Layer: 0
   m_Name: Point 1
   m_TagString: Untagged
@@ -284,6 +285,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &94473975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 94473973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c695bb249fcaa478e265e3a83459a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatrolPoint
+  waitTime: 3
 --- !u!1001 &101191196
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -294,11 +308,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5268566239296892641, guid: 4fe950587010c214a88286bbc0e5ad02, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.67
+      value: 41.07
       objectReference: {fileID: 0}
     - target: {fileID: 5268566239296892641, guid: 4fe950587010c214a88286bbc0e5ad02, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.1
+      value: -19.71
       objectReference: {fileID: 0}
     - target: {fileID: 5268566239296892641, guid: 4fe950587010c214a88286bbc0e5ad02, type: 3}
       propertyPath: m_LocalPosition.z
@@ -746,6 +760,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 563738575}
+  - component: {fileID: 563738576}
   m_Layer: 0
   m_Name: Point 3
   m_TagString: Untagged
@@ -768,6 +783,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &563738576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 563738574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c695bb249fcaa478e265e3a83459a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatrolPoint
+  waitTime: 2
 --- !u!1 &612189162
 GameObject:
   m_ObjectHideFlags: 0
@@ -777,6 +805,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 612189163}
+  - component: {fileID: 612189164}
   m_Layer: 0
   m_Name: Point 4
   m_TagString: Untagged
@@ -799,6 +828,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &612189164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612189162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c695bb249fcaa478e265e3a83459a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatrolPoint
+  waitTime: 5
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1075,6 +1117,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: lookAngle
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: patrolPoints.Array.size
       value: 4
       objectReference: {fileID: 0}
@@ -1094,6 +1144,50 @@ PrefabInstance:
       propertyPath: 'patrolPoints.Array.data[3]'
       value: 
       objectReference: {fileID: 612189163}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[0].point
+      value: 
+      objectReference: {fileID: 94473974}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[1].point
+      value: 
+      objectReference: {fileID: 1730639120}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[2].point
+      value: 
+      objectReference: {fileID: 563738575}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[3].point
+      value: 
+      objectReference: {fileID: 612189163}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[0].waitTime
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[1].waitTime
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[2].waitTime
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[3].waitTime
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[0].lookAround
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[1].lookAround
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7087635764890782100, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: patrolStops.Array.data[2].lookAround
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1108,6 +1202,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1730639120}
+  - component: {fileID: 1730639121}
   m_Layer: 0
   m_Name: Point 2
   m_TagString: Untagged
@@ -1130,6 +1225,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1730639121
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730639119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c695bb249fcaa478e265e3a83459a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PatrolPoint
+  waitTime: 4
 --- !u!1001 &1747533892
 PrefabInstance:
   m_ObjectHideFlags: 0
