@@ -1,3 +1,4 @@
+using Microsoft.Extensions.Logging.Abstractions;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -32,6 +33,8 @@ public class EnemyAI : MonoBehaviour
     private int currentPointIndex = 0;
     private Vector3 lastSeenPosition;
     private float searchTimer = 0f;
+    private float waitTimer = 0f;
+    private bool isWaiting = false;
 
     void Start()
     {
@@ -83,6 +86,7 @@ public class EnemyAI : MonoBehaviour
     void ChangeState(State newState)
     {
         state = newState;
+        isWaiting = false;
 
         switch (newState)
         {
@@ -106,11 +110,49 @@ public class EnemyAI : MonoBehaviour
 
     void UpdatePatrol()
     {
+        if (isWaiting)
+        {
+            waitTimer -= Time.deltaTime;
+
+            if (waitTimer <= 0f)
+            {
+                isWaiting = false;
+                GoToNextPoint();
+            }
+            return;
+        }
+
         if (HasArrived())
         {
-            currentPointIndex = (currentPointIndex + 1) % patrolPoints.Length;
-            agent.SetDestination(patrolPoints[currentPointIndex].position);
+            float waitTime = GetWaitTime(patrolPoints[currentPointIndex]);
+
+            if (waitTime > 0f)
+            {
+                isWaiting = true;
+                waitTimer = waitTime;
+            }
+            else
+            {
+                GoToNextPoint();
+            }
         }
+    }
+
+    void GoToNextPoint()
+    {
+        currentPointIndex = (currentPointIndex + 1) % patrolPoints.Length;
+        agent.SetDestination(patrolPoints[currentPointIndex].position);
+    }
+
+    float GetWaitTime(Transform point)
+    {
+        PatrolPoint patrolPoint = point.GetComponent<PatrolPoint>();
+
+        if (patrolPoint == null)
+        {
+            return 0f;
+        }
+        return patrolPoint.waitTime;
     }
 
     void UpdateChase(bool CanSeePlayer)
