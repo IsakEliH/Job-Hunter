@@ -70,7 +70,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -84,7 +84,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -148,15 +148,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_meeting_0
+      name: largeTable_sideways
       rect:
         serializedVersion: 2
-        x: 0
-        y: 32
-        width: 68
-        height: 110
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 33
+        width: 66
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -173,12 +173,12 @@ TextureImporter:
       name: props_meeting_1
       rect:
         serializedVersion: 2
-        x: 69
-        y: 32
-        width: 68
-        height: 110
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 70
+        y: 33
+        width: 66
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -195,12 +195,12 @@ TextureImporter:
       name: props_meeting_2
       rect:
         serializedVersion: 2
-        x: 138
-        y: 52
-        width: 10
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 139
+        y: 53
+        width: 8
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -217,12 +217,12 @@ TextureImporter:
       name: props_meeting_3
       rect:
         serializedVersion: 2
-        x: 149
-        y: 52
-        width: 9
-        height: 90
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 150
+        y: 53
+        width: 7
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -236,15 +236,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_meeting_4
+      name: largeTable_upwards
       rect:
         serializedVersion: 2
-        x: 159
-        y: 66
-        width: 100
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 67
+        width: 98
+        height: 74
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -261,12 +261,12 @@ TextureImporter:
       name: props_meeting_5
       rect:
         serializedVersion: 2
-        x: 260
-        y: 66
-        width: 100
-        height: 76
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 261
+        y: 67
+        width: 98
+        height: 74
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -283,12 +283,12 @@ TextureImporter:
       name: props_meeting_6
       rect:
         serializedVersion: 2
-        x: 361
-        y: 84
-        width: 28
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 362
+        y: 85
+        width: 26
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -305,12 +305,12 @@ TextureImporter:
       name: props_meeting_7
       rect:
         serializedVersion: 2
-        x: 390
-        y: 85
-        width: 30
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 391
+        y: 86
+        width: 28
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -327,12 +327,12 @@ TextureImporter:
       name: props_meeting_8
       rect:
         serializedVersion: 2
-        x: 421
-        y: 85
-        width: 30
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 422
+        y: 86
+        width: 28
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -349,12 +349,12 @@ TextureImporter:
       name: props_meeting_9
       rect:
         serializedVersion: 2
-        x: 452
-        y: 105
-        width: 28
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 453
+        y: 106
+        width: 26
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -371,12 +371,12 @@ TextureImporter:
       name: props_meeting_10
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 70
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 1
+        width: 68
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -393,12 +393,12 @@ TextureImporter:
       name: props_meeting_11
       rect:
         serializedVersion: 2
-        x: 71
-        y: 0
-        width: 70
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 72
+        y: 1
+        width: 68
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -415,7 +415,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: e8086faf871ca4d4491f626857d8e0a2
     internalID: 0
     vertices: []
     indices: 
@@ -423,15 +423,17 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":37.0,"y":84.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_meeting_0: -5809728097555857775
+      largeTable_sideways: -5809728097555857775
+      largeTable_upwards: -3822124720436264101
       props_meeting_1: -8700168834922638463
       props_meeting_10: -6100239323212519010
       props_meeting_11: 8037267772127276409
       props_meeting_2: -7944399745445126553
       props_meeting_3: -8051540267972824558
-      props_meeting_4: -3822124720436264101
       props_meeting_5: 9181714240109139106
       props_meeting_6: -4348786932852315911
       props_meeting_7: -1011494033161786351

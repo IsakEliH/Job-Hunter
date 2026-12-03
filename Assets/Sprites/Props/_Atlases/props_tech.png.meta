@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -78,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -142,15 +142,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_tech_0
+      name: computer_right
       rect:
         serializedVersion: 2
-        x: 0
-        y: 5
-        width: 14
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 0
+        width: 22
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -164,37 +164,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_tech_1
+      name: computer_left
       rect:
         serializedVersion: 2
-        x: 13
+        x: 26
         y: 0
-        width: 11
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5a12c178950e30240800000000000000
-      internalID: 4756892306556854693
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: props_tech_2
-      rect:
-        serializedVersion: 2
-        x: 25
-        y: 1
-        width: 11
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 22
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -208,15 +186,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_tech_3
+      name: computer_down
       rect:
         serializedVersion: 2
-        x: 35
-        y: 5
-        width: 14
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 51
+        y: 15
+        width: 30
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -233,12 +211,12 @@ TextureImporter:
       name: props_tech_4
       rect:
         serializedVersion: 2
-        x: 50
-        y: 14
-        width: 32
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 84
+        y: 17
+        width: 21
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,12 +233,12 @@ TextureImporter:
       name: props_tech_5
       rect:
         serializedVersion: 2
-        x: 83
-        y: 16
-        width: 23
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 108
+        y: 17
+        width: 21
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -277,12 +255,12 @@ TextureImporter:
       name: props_tech_6
       rect:
         serializedVersion: 2
-        x: 107
-        y: 16
-        width: 23
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 132
+        y: 18
+        width: 22
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -296,15 +274,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_tech_7
+      name: computer_up
       rect:
         serializedVersion: 2
-        x: 131
-        y: 17
-        width: 24
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 157
+        y: 19
+        width: 30
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -321,12 +299,12 @@ TextureImporter:
       name: props_tech_8
       rect:
         serializedVersion: 2
-        x: 156
-        y: 18
-        width: 32
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 190
+        y: 30
+        width: 22
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -339,33 +317,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: props_tech_9
-      rect:
-        serializedVersion: 2
-        x: 189
-        y: 29
-        width: 24
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 947075bf26627a5e0800000000000000
-      internalID: -1898506511347939511
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 73d0d70120ccce143b845cde44674c5b
     internalID: 0
     vertices: []
     indices: 
@@ -373,16 +329,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":37.0,"y":84.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_tech_0: 4961983957093876133
+      computer_down: -3103161482833729543
+      computer_left: -7689055589928768599
+      computer_right: 4961983957093876133
+      computer_up: 1824500195057093098
       props_tech_1: 4756892306556854693
-      props_tech_2: -7689055589928768599
-      props_tech_3: -3103161482833729543
       props_tech_4: 1228470615329100985
       props_tech_5: 6989224190680661353
       props_tech_6: 5467658111468718817
-      props_tech_7: 1824500195057093098
       props_tech_8: 7941751825741126898
       props_tech_9: -1898506511347939511
   mipmapLimitGroupName: 

@@ -46,7 +46,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -124,89 +124,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_seating_0
+      name: chair_down
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 34
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 1
+        width: 32
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2495b0e76ed275f10800000000000000
-      internalID: 2258324206129994050
+      spriteID: 80c973dd59385cd42a73fdea0482b2eb
+      internalID: -1702224513
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_1
+      name: chair_left
       rect:
         serializedVersion: 2
-        x: 35
-        y: 3
-        width: 33
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 36
+        y: 4
+        width: 31
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e5f3a375567b8a8e0800000000000000
-      internalID: -1681892814939865250
+      spriteID: ba4ff73a0d6905243b4c6bf6efc11573
+      internalID: 3785534
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_2
+      name: chair_right
       rect:
         serializedVersion: 2
-        x: 69
-        y: 3
-        width: 33
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 70
+        y: 4
+        width: 31
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 2a9842d419ed45220800000000000000
-      internalID: 2473846810979109282
+      spriteID: 7d58472eb6e9fa84bac632a84a47cda7
+      internalID: 1103356299
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_3
+      name: chair_up
       rect:
         serializedVersion: 2
-        x: 103
-        y: 16
-        width: 34
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 104
+        y: 17
+        width: 32
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7221b375b491338e0800000000000000
-      internalID: -1714999221721296345
+      spriteID: d5833eff5d474ce4f9d8250da9fe3bf1
+      internalID: -913493475
       vertices: []
       indices: 
       edges: []
@@ -215,7 +215,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5debe2cedb512714884a2c18fcbdb400
     internalID: 0
     vertices: []
     indices: 
@@ -223,12 +223,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":37.0,"y":84.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_seating_0: 2258324206129994050
-      props_seating_1: -1681892814939865250
-      props_seating_2: 2473846810979109282
-      props_seating_3: -1714999221721296345
+      chair_down: -1702224513
+      chair_left: 3785534
+      chair_right: 1103356299
+      chair_up: -913493475
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
