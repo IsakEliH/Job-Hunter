@@ -60,7 +60,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -124,15 +124,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_desks_0
+      name: desk_right
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 37
-        height: 84
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 2
+        width: 35
+        height: 82
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -146,15 +146,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desks_1
+      name: desk_left
       rect:
         serializedVersion: 2
-        x: 38
-        y: 1
-        width: 37
-        height: 83
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 39
+        y: 2
+        width: 35
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -168,15 +168,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desks_2
+      name: desk_down
       rect:
         serializedVersion: 2
-        x: 76
-        y: 31
-        width: 68
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 77
+        y: 32
+        width: 66
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -190,15 +190,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desks_3
+      name: desk_up
       rect:
         serializedVersion: 2
-        x: 145
-        y: 31
-        width: 68
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 146
+        y: 32
+        width: 66
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -215,7 +215,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 34cf8afb1bf811b449ee6aeb663f4d6d
     internalID: 0
     vertices: []
     indices: 
@@ -223,12 +223,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":37.0,"y":84.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_desks_0: 6916128778939458182
-      props_desks_1: -8894519700993094116
-      props_desks_2: -5172822211758377618
-      props_desks_3: -8034058564599291933
+      desk_down: -5172822211758377618
+      desk_left: -8894519700993094116
+      desk_right: 6916128778939458182
+      desk_up: -8034058564599291933
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
