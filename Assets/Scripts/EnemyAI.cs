@@ -37,6 +37,17 @@ public class EnemyAI : MonoBehaviour
     [Range(0f, 180f)]
     public float lookAngle = 60f;
 
+    [Header("Stationary")]
+    public bool isStationary = false;
+    public LookAround stationaryLookAround = LookAround.LeftToRight;
+
+    [Min(0.1f)]
+    public float stationaryLookTime = 4f;
+
+    [Min(0f)]
+    public float stationaryDelay = 2f;
+
+
     [Header("Chase")]
     public float chaseSpeed = 5f;
 
@@ -45,6 +56,7 @@ public class EnemyAI : MonoBehaviour
 
     [Header("Debug")]
     [SerializeField] private State state = State.Patrol;
+
 
     private NavMeshAgent agent;
     private EnemyVision vision;
@@ -60,6 +72,12 @@ public class EnemyAI : MonoBehaviour
     private float waitDuration = 0f;
     private float arrivalAngle = 0f;
 
+
+    private Vector3 startPosition;
+    private float startAngle;
+    private float delayTimer = 0f;
+
+
     void Start()
     {
 
@@ -67,7 +85,9 @@ public class EnemyAI : MonoBehaviour
         agent.updateRotation = false;
         agent.updateUpAxis = false;
 
-        agent.SetDestination(patrolStops[currentPointIndex].point.position);
+        // agent.SetDestination(patrolStops[currentPointIndex].point.position);
+        startPosition = transform.position;
+        startAngle = transform.eulerAngles.z;
 
         patrolSpeed = agent.speed;
 
@@ -79,7 +99,7 @@ public class EnemyAI : MonoBehaviour
         ChangeState(State.Patrol);
     }
 
-    // Update is called once per frame
+
     void Update()
     {
         bool CanSeePlayer = vision != null && vision.CanSeePlayer;
@@ -116,7 +136,8 @@ public class EnemyAI : MonoBehaviour
         {
             case State.Patrol:
                 agent.speed = patrolSpeed;
-                agent.SetDestination(patrolStops[currentPointIndex].point.position);
+                // agent.SetDestination(patrolStops[currentPointIndex].point.position);
+                GoToCurrentPoint();
                 break;
 
             case State.Chase:
@@ -133,6 +154,12 @@ public class EnemyAI : MonoBehaviour
 
     void UpdatePatrol()
     {
+        if (isStationary)
+        {
+            UpdateStationary();
+            return;
+        }
+
         if (isWaiting)
         {
             waitTimer -= Time.deltaTime;
@@ -165,6 +192,61 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+    // Helpers
+
+
+    void GoToCurrentPoint()
+    {
+        if (isStationary)
+        {
+            agent.SetDestination(startPosition);
+            delayTimer = stationaryDelay;
+            return;
+        }
+        agent.SetDestination(patrolStops[currentPointIndex].point.position);
+    }
+
+    void UpdateStationary()
+    {
+        if (!HasArrived())
+        {
+            return;
+        }
+
+        if (!isWaiting)
+        {
+            Quaternion startRotation = Quaternion.Euler(0f, 0f, startAngle);
+
+            transform.rotation = Quaternion.RotateTowards(
+                transform.rotation,
+                startRotation,
+                agent.angularSpeed * Time.deltaTime
+            );
+
+            delayTimer -= Time.deltaTime;
+
+            if (delayTimer <= 0f)
+            {
+                isWaiting = true;
+                waitTimer = stationaryLookTime;
+                waitDuration = stationaryLookTime;
+                arrivalAngle = startAngle;
+            }
+
+            return;
+        }
+
+        waitTimer -= Time.deltaTime;
+
+        LookAroundAtStop();
+
+        if (waitTimer <= 0f)
+        {
+            isWaiting = false;
+            delayTimer = stationaryDelay;
+        }
+    }
+
     void GoToNextPoint()
     {
         currentPointIndex = (currentPointIndex + 1) % patrolStops.Length;
@@ -174,7 +256,16 @@ public class EnemyAI : MonoBehaviour
 
     void LookAroundAtStop()
     {
-        LookAround look = patrolStops[currentPointIndex].lookAround;
+        LookAround look;
+
+        if (isStationary)
+        {
+            look = stationaryLookAround;
+        }
+        else
+        {
+            look = patrolStops[currentPointIndex].lookAround;
+        }
 
         if (look == LookAround.None)
         {
@@ -261,6 +352,16 @@ public class EnemyAI : MonoBehaviour
             targetRotation, // Where we want to face
             agent.angularSpeed * Time.deltaTime // Max degrees to turn this frame
         );
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (!other.CompareTag("Player"))
+        {
+            return;
+        }
+
+        GameManager.instance.gameOver();
     }
 
 }
