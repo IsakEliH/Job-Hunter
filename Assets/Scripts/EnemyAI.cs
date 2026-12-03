@@ -1,4 +1,3 @@
-using Microsoft.Extensions.Logging.Abstractions;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -12,9 +11,31 @@ public class EnemyAI : MonoBehaviour
         Search
     }
 
+    public enum LookAround
+    {
+        None,
+        LeftToRight,
+        RightToLeft
+    }
+
+    [System.Serializable]
+    public struct PatrolStop
+    {
+        public Transform point;
+
+        [Min(0f)]
+        public float waitTime;
+
+        public LookAround lookAround;
+    }
+
 
     [Header("Patrol")]
-    public Transform[] patrolPoints;
+    public PatrolStop[] patrolStops;
+
+    [Header("Look Around")]
+    [Range(0f, 180f)]
+    public float lookAngle = 60f;
 
     [Header("Chase")]
     public float chaseSpeed = 5f;
@@ -33,8 +54,11 @@ public class EnemyAI : MonoBehaviour
     private int currentPointIndex = 0;
     private Vector3 lastSeenPosition;
     private float searchTimer = 0f;
+
     private float waitTimer = 0f;
     private bool isWaiting = false;
+    private float waitDuration = 0f;
+    private float arrivalAngle = 0f;
 
     void Start()
     {
@@ -43,7 +67,7 @@ public class EnemyAI : MonoBehaviour
         agent.updateRotation = false;
         agent.updateUpAxis = false;
 
-        agent.SetDestination(patrolPoints[currentPointIndex].position);
+        agent.SetDestination(patrolStops[currentPointIndex].point.position);
 
         patrolSpeed = agent.speed;
 
@@ -92,12 +116,11 @@ public class EnemyAI : MonoBehaviour
         {
             case State.Patrol:
                 agent.speed = patrolSpeed;
-                agent.SetDestination(patrolPoints[currentPointIndex].position);
+                agent.SetDestination(patrolStops[currentPointIndex].point.position);
                 break;
 
             case State.Chase:
                 agent.speed = chaseSpeed;
-                //
                 break;
 
             case State.Search:
@@ -114,6 +137,8 @@ public class EnemyAI : MonoBehaviour
         {
             waitTimer -= Time.deltaTime;
 
+            LookAroundAtStop();
+
             if (waitTimer <= 0f)
             {
                 isWaiting = false;
@@ -124,12 +149,14 @@ public class EnemyAI : MonoBehaviour
 
         if (HasArrived())
         {
-            float waitTime = GetWaitTime(patrolPoints[currentPointIndex]);
+            float waitTime = patrolStops[currentPointIndex].waitTime;
 
             if (waitTime > 0f)
             {
                 isWaiting = true;
                 waitTimer = waitTime;
+                waitDuration = waitTime;
+                arrivalAngle = transform.eulerAngles.z;
             }
             else
             {
@@ -140,19 +167,38 @@ public class EnemyAI : MonoBehaviour
 
     void GoToNextPoint()
     {
-        currentPointIndex = (currentPointIndex + 1) % patrolPoints.Length;
-        agent.SetDestination(patrolPoints[currentPointIndex].position);
+        currentPointIndex = (currentPointIndex + 1) % patrolStops.Length;
+        agent.SetDestination(patrolStops[currentPointIndex].point.position);
     }
 
-    float GetWaitTime(Transform point)
-    {
-        PatrolPoint patrolPoint = point.GetComponent<PatrolPoint>();
 
-        if (patrolPoint == null)
+    void LookAroundAtStop()
+    {
+        LookAround look = patrolStops[currentPointIndex].lookAround;
+
+        if (look == LookAround.None)
         {
-            return 0f;
+            return;
         }
-        return patrolPoint.waitTime;
+
+        float progress = 1f - (waitTimer / waitDuration);
+        progress = Mathf.Clamp01(progress);
+
+        float sweep = Mathf.Sin(progress * Mathf.PI * 2f);
+
+        sweep = sweep * 1.5f;
+        sweep = Mathf.Clamp(sweep, -1f, 1f);
+
+        float direction = 1f;
+
+        if (look == LookAround.RightToLeft)
+        {
+            direction = -1f;
+        }
+
+        float angle = arrivalAngle + sweep * lookAngle * direction;
+
+        transform.rotation = Quaternion.Euler(0f, 0f, angle);
     }
 
     void UpdateChase(bool CanSeePlayer)
@@ -191,6 +237,11 @@ public class EnemyAI : MonoBehaviour
 
     void RotateTowardsMovement()
     {
+        if (isWaiting)
+        {
+            return;
+        }
+
         Vector2 velocity = agent.velocity;
 
         if (velocity.sqrMagnitude < 0.01f)
