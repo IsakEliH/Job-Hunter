@@ -47,6 +47,10 @@ public class EnemyAI : MonoBehaviour
     [Min(0f)]
     public float stationaryDelay = 2f;
 
+    [Tooltip("Directions he turns to, 0 = forward, 90 = left, -90 = right, 180 = behind")]
+    public float[] stationaryFacings = { 0f, 180f };
+    public float stationaryTurnSpeed = 90f;   // degrees per second when turning on the spot
+
 
     [Header("Chase")]
     public float chaseSpeed = 5f;
@@ -76,6 +80,7 @@ public class EnemyAI : MonoBehaviour
     private Vector3 startPosition;
     private float startAngle;
     private float delayTimer = 0f;
+    private int facingIndex = 0;
 
 
     void Start()
@@ -210,41 +215,67 @@ public class EnemyAI : MonoBehaviour
     {
         if (!HasArrived())
         {
+
             return;
         }
 
         if (!isWaiting)
         {
-            Quaternion startRotation = Quaternion.Euler(0f, 0f, startAngle);
+            float facingAngle = GetStationaryFacing();
+            Quaternion facingRotation = Quaternion.Euler(0f, 0f, facingAngle);
 
-            transform.rotation = Quaternion.RotateTowards(
-                transform.rotation,
-                startRotation,
-                agent.angularSpeed * Time.deltaTime
-            );
+            // Turn on the spot until he faces the current direction
+            if (Quaternion.Angle(transform.rotation, facingRotation) > 0.5f)
+            {
+                transform.rotation = Quaternion.RotateTowards(
+                    transform.rotation,
+                    facingRotation,
+                    stationaryTurnSpeed * Time.deltaTime
+                );
+                return;
+            }
 
+            // Facing the right way: wait for the delay
             delayTimer -= Time.deltaTime;
 
             if (delayTimer <= 0f)
             {
+                // Delay over: look around in this direction
                 isWaiting = true;
                 waitTimer = stationaryLookTime;
                 waitDuration = stationaryLookTime;
-                arrivalAngle = startAngle;
+                arrivalAngle = facingAngle;
             }
 
             return;
         }
 
+        // Looking around
         waitTimer -= Time.deltaTime;
 
         LookAroundAtStop();
 
         if (waitTimer <= 0f)
         {
+            // Done looking: move on to the next direction
             isWaiting = false;
             delayTimer = stationaryDelay;
+
+            if (stationaryFacings.Length > 0)
+            {
+                facingIndex = (facingIndex + 1) % stationaryFacings.Length;
+            }
         }
+    }
+
+    float GetStationaryFacing()
+    {
+        if (stationaryFacings.Length == 0)
+        {
+            return startAngle;
+        }
+
+        return startAngle + stationaryFacings[facingIndex];
     }
 
     void GoToNextPoint()
@@ -354,9 +385,9 @@ public class EnemyAI : MonoBehaviour
         );
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (!other.CompareTag("Player"))
+        if (!collision.gameObject.CompareTag("Player"))
         {
             return;
         }
