@@ -1,0 +1,510 @@
+{
+ "image": "props_storage.png",
+ "tile": 32,
+ "frames": {
+  "bookshelf_left": {
+   "x": 0,
+   "y": 0,
+   "w": 24,
+   "h": 105,
+   "anchor": {
+    "x": -4,
+    "y": 39
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "bookshelf_right": {
+   "x": 25,
+   "y": 0,
+   "w": 24,
+   "h": 105,
+   "anchor": {
+    "x": -4,
+    "y": 39
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "mail_sorter_left": {
+   "x": 50,
+   "y": 0,
+   "w": 29,
+   "h": 71,
+   "anchor": {
+    "x": -2,
+    "y": 37
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "mail_sorter_right": {
+   "x": 80,
+   "y": 0,
+   "w": 29,
+   "h": 71,
+   "anchor": {
+    "x": -1,
+    "y": 37
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "metal_shelving_left": {
+   "x": 110,
+   "y": 0,
+   "w": 20,
+   "h": 69,
+   "anchor": {
+    "x": -6,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "metal_shelving_right": {
+   "x": 131,
+   "y": 0,
+   "w": 20,
+   "h": 69,
+   "anchor": {
+    "x": -6,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "steel_cabinet_left": {
+   "x": 152,
+   "y": 0,
+   "w": 32,
+   "h": 66,
+   "anchor": {
+    "x": 0,
+    "y": 35
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "steel_cabinet_right": {
+   "x": 185,
+   "y": 0,
+   "w": 33,
+   "h": 66,
+   "anchor": {
+    "x": 1,
+    "y": 35
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "steel_cabinet_front": {
+   "x": 219,
+   "y": 0,
+   "w": 33,
+   "h": 64,
+   "anchor": {
+    "x": 1,
+    "y": 35
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "steel_cabinet_back": {
+   "x": 253,
+   "y": 0,
+   "w": 33,
+   "h": 64,
+   "anchor": {
+    "x": 1,
+    "y": 33
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "mail_sorter_front": {
+   "x": 287,
+   "y": 0,
+   "w": 38,
+   "h": 63,
+   "anchor": {
+    "x": 3,
+    "y": 34
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "bookshelf_front": {
+   "x": 326,
+   "y": 0,
+   "w": 68,
+   "h": 61,
+   "anchor": {
+    "x": 2,
+    "y": 33
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "bookshelf_back": {
+   "x": 395,
+   "y": 0,
+   "w": 68,
+   "h": 61,
+   "anchor": {
+    "x": 2,
+    "y": 33
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "filing_cabinet_front": {
+   "x": 464,
+   "y": 0,
+   "w": 31,
+   "h": 59,
+   "anchor": {
+    "x": 0,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "filing_cabinet_back": {
+   "x": 0,
+   "y": 106,
+   "w": 31,
+   "h": 59,
+   "anchor": {
+    "x": 0,
+    "y": 28
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "filing_cabinet_left": {
+   "x": 32,
+   "y": 106,
+   "w": 33,
+   "h": 58,
+   "anchor": {
+    "x": 1,
+    "y": 28
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "filing_cabinet_right": {
+   "x": 66,
+   "y": 106,
+   "w": 34,
+   "h": 58,
+   "anchor": {
+    "x": 1,
+    "y": 28
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "metal_shelving_front": {
+   "x": 101,
+   "y": 106,
+   "w": 34,
+   "h": 55,
+   "anchor": {
+    "x": 1,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "metal_shelving_back": {
+   "x": 136,
+   "y": 106,
+   "w": 34,
+   "h": 55,
+   "anchor": {
+    "x": 1,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "mail_sorter_back": {
+   "x": 171,
+   "y": 106,
+   "w": 38,
+   "h": 54,
+   "anchor": {
+    "x": 3,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coat_rack_front": {
+   "x": 210,
+   "y": 106,
+   "w": 22,
+   "h": 49,
+   "anchor": {
+    "x": -5,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coat_rack_left": {
+   "x": 233,
+   "y": 106,
+   "w": 20,
+   "h": 49,
+   "anchor": {
+    "x": -6,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coat_rack_back": {
+   "x": 254,
+   "y": 106,
+   "w": 22,
+   "h": 49,
+   "anchor": {
+    "x": -5,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coat_rack_right": {
+   "x": 277,
+   "y": 106,
+   "w": 20,
+   "h": 49,
+   "anchor": {
+    "x": -6,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cardboard_boxes_right": {
+   "x": 298,
+   "y": 106,
+   "w": 24,
+   "h": 48,
+   "anchor": {
+    "x": -4,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "paper_pallet_front": {
+   "x": 323,
+   "y": 106,
+   "w": 34,
+   "h": 48,
+   "anchor": {
+    "x": 1,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "paper_pallet_left": {
+   "x": 358,
+   "y": 106,
+   "w": 34,
+   "h": 48,
+   "anchor": {
+    "x": 1,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "paper_pallet_back": {
+   "x": 393,
+   "y": 106,
+   "w": 34,
+   "h": 48,
+   "anchor": {
+    "x": 1,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "paper_pallet_right": {
+   "x": 428,
+   "y": 106,
+   "w": 34,
+   "h": 48,
+   "anchor": {
+    "x": 1,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "safe_front": {
+   "x": 463,
+   "y": 106,
+   "w": 30,
+   "h": 46,
+   "anchor": {
+    "x": -1,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "safe_left": {
+   "x": 0,
+   "y": 166,
+   "w": 32,
+   "h": 46,
+   "anchor": {
+    "x": 0,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "safe_back": {
+   "x": 33,
+   "y": 166,
+   "w": 30,
+   "h": 46,
+   "anchor": {
+    "x": -1,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "safe_right": {
+   "x": 64,
+   "y": 166,
+   "w": 31,
+   "h": 46,
+   "anchor": {
+    "x": 0,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cardboard_boxes_front": {
+   "x": 96,
+   "y": 166,
+   "w": 33,
+   "h": 39,
+   "anchor": {
+    "x": 1,
+    "y": 11
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cardboard_boxes_left": {
+   "x": 130,
+   "y": 166,
+   "w": 24,
+   "h": 39,
+   "anchor": {
+    "x": -4,
+    "y": 7
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cardboard_boxes_back": {
+   "x": 155,
+   "y": 166,
+   "w": 33,
+   "h": 39,
+   "anchor": {
+    "x": 0,
+    "y": 11
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  }
+ }
+}

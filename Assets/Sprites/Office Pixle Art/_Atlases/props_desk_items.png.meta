@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 2c984ca8eaea2a742b6245b24d2d5a3b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8229773482761089113
+    second: props_desk_items_0
+  - first:
+      213: -7303977038758833090
+    second: props_desk_items_1
+  - first:
+      213: -7007711350027825134
+    second: props_desk_items_2
+  - first:
+      213: -3850504924702819245
+    second: props_desk_items_3
+  - first:
+      213: -432593899062711448
+    second: props_desk_items_4
+  - first:
+      213: -1921668641535735712
+    second: props_desk_items_5
+  - first:
+      213: -6181578137939951718
+    second: props_desk_items_6
+  - first:
+      213: -6054802388720684209
+    second: props_desk_items_7
+  - first:
+      213: 4985440197135004129
+    second: props_desk_items_8
+  - first:
+      213: -383458803847515211
+    second: props_desk_items_9
+  - first:
+      213: 7237112472826377785
+    second: props_desk_items_10
+  - first:
+      213: 1130654456012260520
+    second: props_desk_items_11
+  - first:
+      213: 1986783129279471790
+    second: props_desk_items_12
+  - first:
+      213: 4526964995011092634
+    second: props_desk_items_13
+  - first:
+      213: -4319401709545195073
+    second: props_desk_items_14
+  - first:
+      213: 7361842420979142837
+    second: props_desk_items_15
+  - first:
+      213: 6709947275398395373
+    second: props_desk_items_16
+  - first:
+      213: 3852119589386263841
+    second: props_desk_items_17
+  - first:
+      213: 8268427487232947032
+    second: props_desk_items_18
+  - first:
+      213: 3039855153302969531
+    second: props_desk_items_19
+  - first:
+      213: -7868776176839884743
+    second: props_desk_items_20
+  - first:
+      213: 649622660753427464
+    second: props_desk_items_21
+  - first:
+      213: 5470841226101722346
+    second: props_desk_items_22
+  - first:
+      213: -7673327898893613989
+    second: props_desk_items_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: props_desk_items_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 11
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95077ed1167063270800000000000000
+      internalID: 8229773482761089113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_1
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 16
+        width: 11
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e349b25d49f03aa90800000000000000
+      internalID: -7303977038758833090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 18
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2105e15d7ab9fbe90800000000000000
+      internalID: -7007711350027825134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_3
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 20
+        width: 16
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c323dfb22409ac0800000000000000
+      internalID: -3850504924702819245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_4
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 20
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86bad5a042e1ff9f0800000000000000
+      internalID: -432593899062711448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_5
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 22
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 068414d4d8cd455e0800000000000000
+      internalID: -1921668641535735712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_6
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 24
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fb4c85f6f963aa0800000000000000
+      internalID: -6181578137939951718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_7
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 24
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43fd13ae4509fba0800000000000000
+      internalID: -6054802388720684209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_8
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 24
+        width: 18
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e17f2ff177df2540800000000000000
+      internalID: 4985440197135004129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_9
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 25
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b33ca2ef3eadaaf0800000000000000
+      internalID: -383458803847515211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_10
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 25
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9367d5e33736f6460800000000000000
+      internalID: 7237112472826377785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_11
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 25
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4c25ebc34e0bf00800000000000000
+      internalID: 1130654456012260520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_12
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 25
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0217acab8729b10800000000000000
+      internalID: 1986783129279471790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 26
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90a3469da203de30800000000000000
+      internalID: 4526964995011092634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_14
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 26
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9f754c7076e04c0800000000000000
+      internalID: -4319401709545195073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_15
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 27
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b01dda5da48a2660800000000000000
+      internalID: 7361842420979142837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_16
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 27
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5b8b30f758e1d50800000000000000
+      internalID: 6709947275398395373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_17
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 27
+        width: 18
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d11bd6b5a757530800000000000000
+      internalID: 3852119589386263841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_18
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 37
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853789bddfa5fb270800000000000000
+      internalID: 8268427487232947032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_19
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 38
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc9345f72cbf2a20800000000000000
+      internalID: 3039855153302969531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_20
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 40
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930076af1cd7cc290800000000000000
+      internalID: -7868776176839884743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_21
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 40
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c804c3e5ce30900800000000000000
+      internalID: 649622660753427464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec0b500c155ceb40800000000000000
+      internalID: 5470841226101722346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_desk_items_23
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 4
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b540a555eecd28590800000000000000
+      internalID: -7673327898893613989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      props_desk_items_0: 8229773482761089113
+      props_desk_items_1: -7303977038758833090
+      props_desk_items_10: 7237112472826377785
+      props_desk_items_11: 1130654456012260520
+      props_desk_items_12: 1986783129279471790
+      props_desk_items_13: 4526964995011092634
+      props_desk_items_14: -4319401709545195073
+      props_desk_items_15: 7361842420979142837
+      props_desk_items_16: 6709947275398395373
+      props_desk_items_17: 3852119589386263841
+      props_desk_items_18: 8268427487232947032
+      props_desk_items_19: 3039855153302969531
+      props_desk_items_2: -7007711350027825134
+      props_desk_items_20: -7868776176839884743
+      props_desk_items_21: 649622660753427464
+      props_desk_items_22: 5470841226101722346
+      props_desk_items_23: -7673327898893613989
+      props_desk_items_3: -3850504924702819245
+      props_desk_items_4: -432593899062711448
+      props_desk_items_5: -1921668641535735712
+      props_desk_items_6: -6181578137939951718
+      props_desk_items_7: -6054802388720684209
+      props_desk_items_8: 4985440197135004129
+      props_desk_items_9: -383458803847515211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

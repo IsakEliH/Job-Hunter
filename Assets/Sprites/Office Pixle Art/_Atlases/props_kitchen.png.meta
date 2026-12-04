@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: c8cdcc7953f02164caee5d21108b6445
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1347160119790767202
+    second: props_kitchen_0
+  - first:
+      213: 7542212018591397446
+    second: props_kitchen_1
+  - first:
+      213: 5376334480630693215
+    second: props_kitchen_2
+  - first:
+      213: -4901634952917645087
+    second: props_kitchen_3
+  - first:
+      213: -6946214955977269576
+    second: props_kitchen_4
+  - first:
+      213: -3621965135106604008
+    second: props_kitchen_5
+  - first:
+      213: 8784293283259744500
+    second: props_kitchen_6
+  - first:
+      213: 2937014490180435169
+    second: props_kitchen_7
+  - first:
+      213: -8331923007734076839
+    second: props_kitchen_8
+  - first:
+      213: -7666025118944723577
+    second: props_kitchen_9
+  - first:
+      213: 363599714811270301
+    second: props_kitchen_10
+  - first:
+      213: 5665958852671592881
+    second: props_kitchen_11
+  - first:
+      213: -4395281759712613905
+    second: props_kitchen_12
+  - first:
+      213: 689891770397833124
+    second: props_kitchen_13
+  - first:
+      213: -3983678840336294774
+    second: props_kitchen_14
+  - first:
+      213: -1268522230055583221
+    second: props_kitchen_15
+  - first:
+      213: -3017159171370961312
+    second: props_kitchen_16
+  - first:
+      213: -5279398799146079606
+    second: props_kitchen_17
+  - first:
+      213: -8191465995432640180
+    second: props_kitchen_18
+  - first:
+      213: 5876041102301963316
+    second: props_kitchen_19
+  - first:
+      213: 2234111972896441443
+    second: props_kitchen_20
+  - first:
+      213: 4985606329107824720
+    second: props_kitchen_21
+  - first:
+      213: -2652029085087784048
+    second: props_kitchen_22
+  - first:
+      213: -4036581682486154124
+    second: props_kitchen_23
+  - first:
+      213: 2963209205938848890
+    second: props_kitchen_24
+  - first:
+      213: 286507808326820306
+    second: props_kitchen_25
+  - first:
+      213: -6302824475003808256
+    second: props_kitchen_26
+  - first:
+      213: 7997826407319981239
+    second: props_kitchen_27
+  - first:
+      213: -9053119221145877307
+    second: props_kitchen_28
+  - first:
+      213: 2927636148731350365
+    second: props_kitchen_29
+  - first:
+      213: 5285333557605581803
+    second: props_kitchen_30
+  - first:
+      213: -7280423348391858789
+    second: props_kitchen_31
+  - first:
+      213: -8600264918976098113
+    second: props_kitchen_32
+  - first:
+      213: 6873058244002856552
+    second: props_kitchen_33
+  - first:
+      213: -5912371317171199154
+    second: props_kitchen_34
+  - first:
+      213: -1481897813417873631
+    second: props_kitchen_35
+  - first:
+      213: 5947223644283174206
+    second: props_kitchen_36
+  - first:
+      213: -6490670540121272022
+    second: props_kitchen_37
+  - first:
+      213: 7240528800987400484
+    second: props_kitchen_38
+  - first:
+      213: -4526239178976387039
+    second: props_kitchen_39
+  - first:
+      213: -3363042008140832587
+    second: props_kitchen_40
+  - first:
+      213: -4442392703060039866
+    second: props_kitchen_41
+  - first:
+      213: -3164568587058486298
+    second: props_kitchen_42
+  - first:
+      213: 9177902482941625475
+    second: props_kitchen_43
+  - first:
+      213: -267001540514517511
+    second: props_kitchen_44
+  - first:
+      213: -8187331516500439150
+    second: props_kitchen_45
+  - first:
+      213: 1939223755760363221
+    second: props_kitchen_46
+  - first:
+      213: -4849698080902970667
+    second: props_kitchen_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: props_kitchen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 134
+        width: 22
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c83bbcdf212b210800000000000000
+      internalID: 1347160119790767202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_1
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 134
+        width: 22
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64672dcded15ba860800000000000000
+      internalID: 7542212018591397446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 144
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d3daf99b39c9a40800000000000000
+      internalID: 5376334480630693215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 144
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e884b4faf4e9fbb0800000000000000
+      internalID: -4901634952917645087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_4
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 144
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be1877dc461a9f90800000000000000
+      internalID: -6946214955977269576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_5
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 144
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8140f1d46e13cbdc0800000000000000
+      internalID: -3621965135106604008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_6
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 144
+        width: 32
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f00c8f233418e970800000000000000
+      internalID: 8784293283259744500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_7
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 145
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec316b2e1f52c820800000000000000
+      internalID: 2937014490180435169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_8
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 145
+        width: 34
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a2b1c3b201f5c80800000000000000
+      internalID: -8331923007734076839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 145
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78df31a45cecc9590800000000000000
+      internalID: -7666025118944723577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_10
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 145
+        width: 33
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9452c1a304cb0500800000000000000
+      internalID: 363599714811270301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_11
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 145
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b958759e8781ae40800000000000000
+      internalID: 5665958852671592881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_12
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 145
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe96398d682d003c0800000000000000
+      internalID: -4395281759712613905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_13
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 145
+        width: 32
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a73704f8ecf29900800000000000000
+      internalID: 689891770397833124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_14
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 155
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cd38e733127b8c0800000000000000
+      internalID: -3983678840336294774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 77
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02c9dfa0cd456ee0800000000000000
+      internalID: -1268522230055583221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_16
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 77
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0663f9f18b5e026d0800000000000000
+      internalID: -3017159171370961312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_17
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 77
+        width: 35
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a264d73cecbb6b0800000000000000
+      internalID: -5279398799146079606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_18
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 78
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41cb80d311125e80800000000000000
+      internalID: -8191465995432640180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 78
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434ad4cff34eb8150800000000000000
+      internalID: 5876041102301963316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_20
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 78
+        width: 24
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36480f4a009210f10800000000000000
+      internalID: 2234111972896441443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_21
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 78
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050496c9a8e603540800000000000000
+      internalID: 4985606329107824720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_22
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 79
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093a6512999123bd0800000000000000
+      internalID: -2652029085087784048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_23
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 79
+        width: 34
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c6094b85e2bf7c0800000000000000
+      internalID: -4036581682486154124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_24
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 80
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a740723b21f6f1920800000000000000
+      internalID: 2963209205938848890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_25
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 80
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d122bc6551e9f300800000000000000
+      internalID: 286507808326820306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_26
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 82
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00692c5a88ed788a0800000000000000
+      internalID: -6302824475003808256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_27
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 82
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bccb8f3ebcfdfe60800000000000000
+      internalID: 7997826407319981239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_28
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 83
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4c65aa80cdc5280800000000000000
+      internalID: -9053119221145877307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_29
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 83
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d89b4e09d01a820800000000000000
+      internalID: 2927636148731350365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_30
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 83
+        width: 16
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be348842ed6495940800000000000000
+      internalID: 5285333557605581803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 26
+        width: 16
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9da4a8b98db6fa90800000000000000
+      internalID: -7280423348391858789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_32
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 35
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb01d225f98b5a880800000000000000
+      internalID: -8600264918976098113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_33
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 35
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e3c52de02026f50800000000000000
+      internalID: 6873058244002856552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_34
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 35
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e436dc3bc9903fda0800000000000000
+      internalID: -5912371317171199154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_35
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 35
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12facc54acd3f6be0800000000000000
+      internalID: -1481897813417873631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_36
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 41
+        width: 63
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d7d4d0568c88250800000000000000
+      internalID: 5947223644283174206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_37
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 41
+        width: 63
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a219af568818ce5a0800000000000000
+      internalID: -6490670540121272022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_38
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 45
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429c6d025968b7460800000000000000
+      internalID: 7240528800987400484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_39
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 45
+        width: 18
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12028a0a2719f21c0800000000000000
+      internalID: -4526239178976387039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_40
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 45
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0ac0c9c131451d0800000000000000
+      internalID: -3363042008140832587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_41
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 45
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647a1559f537952c0800000000000000
+      internalID: -4442392703060039866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_42
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 45
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3e40df2a13514d0800000000000000
+      internalID: -3164568587058486298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_43
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 45
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38449ee7ea57e5f70800000000000000
+      internalID: 9177902482941625475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_44
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 46
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd6627738b6b4cf0800000000000000
+      internalID: -267001540514517511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_45
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 46
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f81a43d51c06e80800000000000000
+      internalID: -8187331516500439150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_46
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 51
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6681e3bb189ea10800000000000000
+      internalID: 1939223755760363221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_kitchen_47
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d282eb4a4962bcb0800000000000000
+      internalID: -4849698080902970667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      props_kitchen_0: 1347160119790767202
+      props_kitchen_1: 7542212018591397446
+      props_kitchen_10: 363599714811270301
+      props_kitchen_11: 5665958852671592881
+      props_kitchen_12: -4395281759712613905
+      props_kitchen_13: 689891770397833124
+      props_kitchen_14: -3983678840336294774
+      props_kitchen_15: -1268522230055583221
+      props_kitchen_16: -3017159171370961312
+      props_kitchen_17: -5279398799146079606
+      props_kitchen_18: -8191465995432640180
+      props_kitchen_19: 5876041102301963316
+      props_kitchen_2: 5376334480630693215
+      props_kitchen_20: 2234111972896441443
+      props_kitchen_21: 4985606329107824720
+      props_kitchen_22: -2652029085087784048
+      props_kitchen_23: -4036581682486154124
+      props_kitchen_24: 2963209205938848890
+      props_kitchen_25: 286507808326820306
+      props_kitchen_26: -6302824475003808256
+      props_kitchen_27: 7997826407319981239
+      props_kitchen_28: -9053119221145877307
+      props_kitchen_29: 2927636148731350365
+      props_kitchen_3: -4901634952917645087
+      props_kitchen_30: 5285333557605581803
+      props_kitchen_31: -7280423348391858789
+      props_kitchen_32: -8600264918976098113
+      props_kitchen_33: 6873058244002856552
+      props_kitchen_34: -5912371317171199154
+      props_kitchen_35: -1481897813417873631
+      props_kitchen_36: 5947223644283174206
+      props_kitchen_37: -6490670540121272022
+      props_kitchen_38: 7240528800987400484
+      props_kitchen_39: -4526239178976387039
+      props_kitchen_4: -6946214955977269576
+      props_kitchen_40: -3363042008140832587
+      props_kitchen_41: -4442392703060039866
+      props_kitchen_42: -3164568587058486298
+      props_kitchen_43: 9177902482941625475
+      props_kitchen_44: -267001540514517511
+      props_kitchen_45: -8187331516500439150
+      props_kitchen_46: 1939223755760363221
+      props_kitchen_47: -4849698080902970667
+      props_kitchen_5: -3621965135106604008
+      props_kitchen_6: 8784293283259744500
+      props_kitchen_7: 2937014490180435169
+      props_kitchen_8: -8331923007734076839
+      props_kitchen_9: -7666025118944723577
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
