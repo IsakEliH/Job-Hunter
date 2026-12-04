@@ -60,6 +60,7 @@ public class GameManager : MonoBehaviour
 
     public void gameOver()
     {
+        Debug.Log("Game Over");
         if (!isGameRunning) return;
         isGameRunning = false;
         isGameOver = true;
@@ -167,8 +168,10 @@ public class GameManager : MonoBehaviour
     
         if (isGameRunning && enemyVision != null)
         {
+        
             if (enemyVision.CanSeePlayer)
             {
+                // Debug.Log("Time:" + timeRemainingInCone);
                 timeRemainingInCone -= Time.deltaTime;
 
                 if (timeRemainingInCone <= 0f)

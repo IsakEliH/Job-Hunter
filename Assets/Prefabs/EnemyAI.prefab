@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 891151694301092090}
   - component: {fileID: 6587103791625266860}
   - component: {fileID: 7087635764890782100}
-  - component: {fileID: -8551954715964596978}
+  - component: {fileID: -6220198491790901996}
   - component: {fileID: 7644434549506418700}
   m_Layer: 0
   m_Name: EnemyAI
@@ -141,11 +141,11 @@ MonoBehaviour:
   - 0
   - 180
   stationaryTurnSpeed: 90
-  chaseSpeed: 4
+  chaseSpeed: 5.5
   searchDuration: 3
   state: 0
---- !u!58 &-8551954715964596978
-CircleCollider2D:
+--- !u!61 &-6220198491790901996
+BoxCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -179,7 +179,17 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 0.25
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1, y: 1}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.35, y: 0.8}
+  m_EdgeRadius: 0
 --- !u!50 &7644434549506418700
 Rigidbody2D:
   serializedVersion: 5
