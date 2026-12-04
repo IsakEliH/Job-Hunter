@@ -118,7 +118,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -132,7 +132,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -196,37 +196,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_seating_0
+      name: sofa_right
       rect:
         serializedVersion: 2
-        x: 0
-        y: 85
-        width: 32
-        height: 88
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2495b0e76ed275f10800000000000000
-      internalID: 2258324206129994050
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: props_seating_1
-      rect:
-        serializedVersion: 2
-        x: 33
-        y: 85
-        width: 32
-        height: 88
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 34
+        y: 86
+        width: 30
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -243,12 +221,12 @@ TextureImporter:
       name: props_seating_2
       rect:
         serializedVersion: 2
-        x: 66
-        y: 88
-        width: 28
-        height: 85
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 67
+        y: 89
+        width: 26
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -265,12 +243,12 @@ TextureImporter:
       name: props_seating_3
       rect:
         serializedVersion: 2
-        x: 95
-        y: 88
-        width: 28
-        height: 85
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 96
+        y: 89
+        width: 26
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -284,15 +262,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_4
+      name: chairBrown_up
       rect:
         serializedVersion: 2
-        x: 124
-        y: 111
-        width: 34
-        height: 62
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 125
+        y: 112
+        width: 32
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -306,15 +284,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_5
+      name: chairBrown_right
       rect:
         serializedVersion: 2
-        x: 159
-        y: 113
-        width: 32
-        height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 114
+        width: 30
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -328,15 +306,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_6
+      name: chairBrown_left
       rect:
         serializedVersion: 2
-        x: 192
-        y: 113
-        width: 32
-        height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 193
+        y: 114
+        width: 30
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -350,15 +328,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_7
+      name: chairGray_up
       rect:
         serializedVersion: 2
-        x: 225
-        y: 115
-        width: 34
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 226
+        y: 116
+        width: 32
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -372,15 +350,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_8
+      name: chairYellow_right
       rect:
         serializedVersion: 2
-        x: 260
-        y: 117
-        width: 32
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 261
+        y: 118
+        width: 30
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -394,15 +372,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_9
+      name: chairYellow_left
       rect:
         serializedVersion: 2
-        x: 293
-        y: 117
-        width: 32
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 294
+        y: 118
+        width: 30
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -416,15 +394,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_10
+      name: chairGray_right
       rect:
         serializedVersion: 2
-        x: 326
-        y: 118
-        width: 33
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 327
+        y: 119
+        width: 31
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -438,15 +416,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_11
+      name: chairGray_left
       rect:
         serializedVersion: 2
-        x: 360
-        y: 118
-        width: 33
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 361
+        y: 119
+        width: 31
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -460,15 +438,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_12
+      name: chairYellow_up
       rect:
         serializedVersion: 2
-        x: 394
-        y: 121
-        width: 36
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 395
+        y: 122
+        width: 34
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -482,15 +460,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_13
+      name: sofa_up
       rect:
         serializedVersion: 2
-        x: 431
-        y: 121
-        width: 68
-        height: 52
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 432
+        y: 122
+        width: 66
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -507,12 +485,12 @@ TextureImporter:
       name: props_seating_14
       rect:
         serializedVersion: 2
-        x: 0
-        y: 34
-        width: 28
-        height: 50
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 35
+        width: 26
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -529,12 +507,12 @@ TextureImporter:
       name: props_seating_15
       rect:
         serializedVersion: 2
-        x: 29
-        y: 35
-        width: 29
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 30
+        y: 36
+        width: 27
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -551,12 +529,12 @@ TextureImporter:
       name: props_seating_16
       rect:
         serializedVersion: 2
-        x: 59
-        y: 35
-        width: 29
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 60
+        y: 36
+        width: 27
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -573,12 +551,12 @@ TextureImporter:
       name: props_seating_17
       rect:
         serializedVersion: 2
-        x: 89
-        y: 37
-        width: 66
-        height: 47
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 90
+        y: 38
+        width: 64
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -592,15 +570,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_18
+      name: chairYellow_down
       rect:
         serializedVersion: 2
-        x: 156
-        y: 39
-        width: 36
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 157
+        y: 40
+        width: 34
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -614,15 +592,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_19
+      name: sofa_down
       rect:
         serializedVersion: 2
-        x: 193
-        y: 39
-        width: 68
-        height: 45
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 194
+        y: 40
+        width: 66
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -636,15 +614,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_20
+      name: chairBrown_down
       rect:
         serializedVersion: 2
-        x: 262
-        y: 40
-        width: 34
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 263
+        y: 41
+        width: 32
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -658,15 +636,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_21
+      name: chairWood_up
       rect:
         serializedVersion: 2
-        x: 297
-        y: 41
-        width: 24
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 298
+        y: 42
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -680,15 +658,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_22
+      name: chairWood_right
       rect:
         serializedVersion: 2
-        x: 322
-        y: 41
-        width: 24
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 323
+        y: 42
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -702,15 +680,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_23
+      name: chairWood_left
       rect:
         serializedVersion: 2
-        x: 347
-        y: 41
-        width: 24
-        height: 43
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 348
+        y: 42
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -724,15 +702,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_24
+      name: chairGray_down
       rect:
         serializedVersion: 2
-        x: 372
-        y: 42
-        width: 34
-        height: 42
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 373
+        y: 43
+        width: 32
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -749,12 +727,12 @@ TextureImporter:
       name: props_seating_25
       rect:
         serializedVersion: 2
-        x: 407
-        y: 43
-        width: 28
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 408
+        y: 44
+        width: 26
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -771,12 +749,12 @@ TextureImporter:
       name: props_seating_26
       rect:
         serializedVersion: 2
-        x: 436
-        y: 43
-        width: 66
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 437
+        y: 44
+        width: 64
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -790,15 +768,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_seating_27
+      name: chairWood_down
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 24
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 1
+        width: 22
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -811,11 +789,33 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: sofa_left
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 86
+        width: 30
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c7a5cd11356e34b980cf78c9b97946
+      internalID: -1736486155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c932823cefa3cbb49af36b62446cd092
     internalID: 0
     vertices: []
     indices: 
@@ -823,36 +823,39 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_seating_0: 2258324206129994050
-      props_seating_1: -1681892814939865250
-      props_seating_10: -7759760490888331430
-      props_seating_11: 2375931668677197084
-      props_seating_12: -5250907757922864110
-      props_seating_13: 652810095985978613
+      chairBrown_down: 2064661806578369421
+      chairBrown_left: 355814097036913892
+      chairBrown_right: -7800392339815390287
+      chairBrown_up: 6806666065566025758
+      chairGray_down: -6041997581502388340
+      chairGray_left: 2375931668677197084
+      chairGray_p: 5865887156843946840
+      chairGray_right: -7759760490888331430
+      chairGray_up: -4670980955143046356
+      chairWood_down: -673464745356186109
+      chairWood_left: 7290447821931992073
+      chairWood_right: -7033134650475361833
+      chairWood_up: 7039715918974546299
+      chairYellow_down: -1377836353264314689
+      chairYellow_left: 8883146567491128915
+      chairYellow_right: 5865887156843946840
+      chairYellow_up: -5250907757922864110
       props_seating_14: -2505512038778726419
       props_seating_15: 2074601389296877205
       props_seating_16: -2941329496675176945
       props_seating_17: 8465204648613004194
-      props_seating_18: -1377836353264314689
-      props_seating_19: -7757856050805241002
       props_seating_2: 2473846810979109282
-      props_seating_20: 2064661806578369421
-      props_seating_21: 7039715918974546299
-      props_seating_22: -7033134650475361833
-      props_seating_23: 7290447821931992073
-      props_seating_24: -6041997581502388340
       props_seating_25: -1119644432703896384
       props_seating_26: 8049655626450241868
-      props_seating_27: -673464745356186109
       props_seating_3: -1714999221721296345
-      props_seating_4: 6806666065566025758
-      props_seating_5: -7800392339815390287
-      props_seating_6: 355814097036913892
-      props_seating_7: -4670980955143046356
-      props_seating_8: 5865887156843946840
-      props_seating_9: 8883146567491128915
+      sofa_down: -7757856050805241002
+      sofa_left: -1736486155
+      sofa_right: -1681892814939865250
+      sofa_up: 652810095985978613
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

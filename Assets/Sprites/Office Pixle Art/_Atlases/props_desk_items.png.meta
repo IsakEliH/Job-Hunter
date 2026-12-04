@@ -106,7 +106,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -120,7 +120,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -184,15 +184,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_desk_items_0
+      name: managerName_left
       rect:
         serializedVersion: 2
-        x: 0
-        y: 16
-        width: 11
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 17
+        width: 9
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,15 +206,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_1
+      name: managerName_right
       rect:
         serializedVersion: 2
-        x: 12
-        y: 16
-        width: 11
-        height: 41
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 13
+        y: 17
+        width: 9
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,15 +228,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_2
+      name: stuff_right
       rect:
         serializedVersion: 2
-        x: 24
-        y: 18
-        width: 30
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 25
+        y: 19
+        width: 28
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,15 +250,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_3
+      name: lamp_up
       rect:
         serializedVersion: 2
-        x: 55
-        y: 20
-        width: 16
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 56
+        y: 21
+        width: 14
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -272,15 +272,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_4
+      name: stuff_down
       rect:
         serializedVersion: 2
-        x: 72
-        y: 20
-        width: 30
-        height: 37
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 73
+        y: 21
+        width: 28
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -294,15 +294,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_5
+      name: stuff_left
       rect:
         serializedVersion: 2
-        x: 103
-        y: 22
-        width: 30
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 104
+        y: 23
+        width: 28
+        height: 33
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -316,15 +316,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_6
+      name: lamp_right
       rect:
         serializedVersion: 2
-        x: 134
-        y: 24
-        width: 26
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 135
+        y: 25
+        width: 24
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -338,15 +338,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_7
+      name: lamp_left
       rect:
         serializedVersion: 2
-        x: 161
-        y: 24
-        width: 26
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 162
+        y: 25
+        width: 24
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -363,12 +363,12 @@ TextureImporter:
       name: props_desk_items_8
       rect:
         serializedVersion: 2
-        x: 188
-        y: 24
-        width: 18
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 189
+        y: 25
+        width: 16
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,15 +382,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_9
+      name: lamp_dow
       rect:
         serializedVersion: 2
-        x: 207
-        y: 25
-        width: 16
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 208
+        y: 26
+        width: 14
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -404,15 +404,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_10
+      name: stuff_up
       rect:
         serializedVersion: 2
-        x: 224
-        y: 25
-        width: 30
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 225
+        y: 26
+        width: 28
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -426,15 +426,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_11
+      name: file_down
       rect:
         serializedVersion: 2
-        x: 255
-        y: 25
-        width: 28
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 256
+        y: 26
+        width: 26
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,15 +448,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_12
+      name: file_up
       rect:
         serializedVersion: 2
-        x: 284
-        y: 25
-        width: 28
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 285
+        y: 26
+        width: 26
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -470,15 +470,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_13
+      name: file_left
       rect:
         serializedVersion: 2
-        x: 313
-        y: 26
-        width: 30
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 314
+        y: 27
+        width: 28
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -492,15 +492,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_14
+      name: cactus_side
       rect:
         serializedVersion: 2
-        x: 344
-        y: 26
-        width: 18
-        height: 31
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 345
+        y: 27
+        width: 16
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -514,15 +514,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_15
+      name: file_right
       rect:
         serializedVersion: 2
-        x: 363
-        y: 27
-        width: 30
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 364
+        y: 28
+        width: 28
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -536,15 +536,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_16
+      name: cactus_up
       rect:
         serializedVersion: 2
-        x: 394
-        y: 27
-        width: 18
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 395
+        y: 28
+        width: 16
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -561,12 +561,12 @@ TextureImporter:
       name: props_desk_items_17
       rect:
         serializedVersion: 2
-        x: 413
-        y: 27
-        width: 18
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 414
+        y: 28
+        width: 16
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -580,15 +580,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_18
+      name: coffee_right
       rect:
         serializedVersion: 2
-        x: 432
-        y: 37
-        width: 12
-        height: 20
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 433
+        y: 38
+        width: 10
+        height: 18
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -602,15 +602,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_19
+      name: coffee_left
       rect:
         serializedVersion: 2
-        x: 445
-        y: 38
-        width: 12
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 446
+        y: 39
+        width: 10
+        height: 17
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -624,15 +624,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_20
+      name: coffee_up
       rect:
         serializedVersion: 2
-        x: 458
-        y: 40
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 459
+        y: 41
+        width: 13
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -646,15 +646,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_21
+      name: coffee_down
       rect:
         serializedVersion: 2
-        x: 474
-        y: 40
-        width: 15
-        height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 475
+        y: 41
+        width: 13
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -668,15 +668,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_22
+      name: managerName_down
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 36
-        height: 15
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 1
+        width: 34
+        height: 13
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -690,15 +690,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_desk_items_23
+      name: mangerName_up
       rect:
         serializedVersion: 2
-        x: 37
-        y: 4
-        width: 36
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 38
+        y: 5
+        width: 34
+        height: 9
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -715,7 +715,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c78060ac800f11b48a96c32f05a28015
     internalID: 0
     vertices: []
     indices: 
@@ -723,32 +723,35 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_desk_items_0: 8229773482761089113
-      props_desk_items_1: -7303977038758833090
-      props_desk_items_10: 7237112472826377785
-      props_desk_items_11: 1130654456012260520
-      props_desk_items_12: 1986783129279471790
-      props_desk_items_13: 4526964995011092634
-      props_desk_items_14: -4319401709545195073
-      props_desk_items_15: 7361842420979142837
-      props_desk_items_16: 6709947275398395373
+      cactus_side: -4319401709545195073
+      cactus_up: 6709947275398395373
+      coffee_down: 649622660753427464
+      coffee_left: 3039855153302969531
+      coffee_right: 8268427487232947032
+      coffee_up: -7868776176839884743
+      file_down: 1130654456012260520
+      file_left: 4526964995011092634
+      file_right: 7361842420979142837
+      file_up: 1986783129279471790
+      lamp_dow: -383458803847515211
+      lamp_down: -383458803847515211
+      lamp_left: -6054802388720684209
+      lamp_right: -6181578137939951718
+      lamp_up: -3850504924702819245
+      managerName_down: 5470841226101722346
+      managerName_left: 8229773482761089113
+      managerName_right: -7303977038758833090
+      mangerName_up: -7673327898893613989
       props_desk_items_17: 3852119589386263841
-      props_desk_items_18: 8268427487232947032
-      props_desk_items_19: 3039855153302969531
-      props_desk_items_2: -7007711350027825134
-      props_desk_items_20: -7868776176839884743
-      props_desk_items_21: 649622660753427464
-      props_desk_items_22: 5470841226101722346
-      props_desk_items_23: -7673327898893613989
-      props_desk_items_3: -3850504924702819245
-      props_desk_items_4: -432593899062711448
-      props_desk_items_5: -1921668641535735712
-      props_desk_items_6: -6181578137939951718
-      props_desk_items_7: -6054802388720684209
       props_desk_items_8: 4985440197135004129
-      props_desk_items_9: -383458803847515211
+      stuff_down: -432593899062711448
+      stuff_left: -1921668641535735712
+      stuff_right: -7007711350027825134
+      stuff_up: 7237112472826377785
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -142,7 +142,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -156,7 +156,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -223,12 +223,12 @@ TextureImporter:
       name: props_storage_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 107
-        width: 24
-        height: 105
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 108
+        width: 22
+        height: 103
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -242,15 +242,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_1
+      name: bookshelf_side
       rect:
         serializedVersion: 2
-        x: 25
-        y: 107
-        width: 24
-        height: 105
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 26
+        y: 108
+        width: 22
+        height: 103
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -264,15 +264,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_2
+      name: shelfCabinet_left
       rect:
         serializedVersion: 2
-        x: 50
-        y: 141
-        width: 29
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 51
+        y: 142
+        width: 27
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -286,15 +286,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_3
+      name: shelfCabinet_right
       rect:
         serializedVersion: 2
-        x: 80
-        y: 141
-        width: 29
-        height: 71
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 81
+        y: 142
+        width: 27
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -308,15 +308,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_4
+      name: shelf_left
       rect:
         serializedVersion: 2
-        x: 110
-        y: 143
-        width: 20
-        height: 69
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 111
+        y: 144
+        width: 18
+        height: 67
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -330,15 +330,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_5
+      name: shelf_right
       rect:
         serializedVersion: 2
-        x: 131
-        y: 143
-        width: 20
-        height: 69
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 132
+        y: 144
+        width: 18
+        height: 67
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -352,15 +352,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_6
+      name: storage_left
       rect:
         serializedVersion: 2
-        x: 152
-        y: 146
-        width: 32
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 153
+        y: 147
+        width: 30
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -374,15 +374,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_7
+      name: storage_right
       rect:
         serializedVersion: 2
-        x: 185
-        y: 146
-        width: 33
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 186
+        y: 147
+        width: 31
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -396,15 +396,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_8
+      name: storage_up
       rect:
         serializedVersion: 2
-        x: 219
-        y: 148
-        width: 33
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 220
+        y: 149
+        width: 31
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -418,15 +418,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_9
+      name: storage_down
       rect:
         serializedVersion: 2
-        x: 253
-        y: 148
-        width: 33
-        height: 64
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 254
+        y: 149
+        width: 31
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -440,15 +440,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_10
+      name: shelfCabinet_up
       rect:
         serializedVersion: 2
-        x: 287
-        y: 149
-        width: 38
-        height: 63
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 288
+        y: 150
+        width: 36
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -462,15 +462,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_11
+      name: bookshelf_up
       rect:
         serializedVersion: 2
-        x: 326
-        y: 151
-        width: 68
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 327
+        y: 152
+        width: 66
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -484,15 +484,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_12
+      name: bookshelf_down
       rect:
         serializedVersion: 2
-        x: 395
-        y: 151
-        width: 68
-        height: 61
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 396
+        y: 152
+        width: 66
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -506,15 +506,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_13
+      name: fileCabinet_up
       rect:
         serializedVersion: 2
-        x: 464
-        y: 153
-        width: 31
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 465
+        y: 154
+        width: 29
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -528,15 +528,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_14
+      name: fileCabinet_down
       rect:
         serializedVersion: 2
-        x: 0
-        y: 47
-        width: 31
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 48
+        width: 29
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -550,15 +550,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_15
+      name: fileCabinet_left
       rect:
         serializedVersion: 2
-        x: 32
-        y: 48
-        width: 33
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 33
+        y: 49
+        width: 31
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -572,15 +572,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_16
+      name: fileCabinet_right
       rect:
         serializedVersion: 2
-        x: 66
-        y: 48
-        width: 34
-        height: 58
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 67
+        y: 49
+        width: 32
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -594,15 +594,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_17
+      name: shelf_up
       rect:
         serializedVersion: 2
-        x: 101
-        y: 51
-        width: 34
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 102
+        y: 52
+        width: 32
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -616,15 +616,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_18
+      name: shelf_down
       rect:
         serializedVersion: 2
-        x: 136
-        y: 51
-        width: 34
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 137
+        y: 52
+        width: 32
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -638,15 +638,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_19
+      name: shelfCabinet_down
       rect:
         serializedVersion: 2
-        x: 171
-        y: 52
-        width: 38
-        height: 54
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 172
+        y: 53
+        width: 36
+        height: 52
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -660,15 +660,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_20
+      name: coatHanger_up
       rect:
         serializedVersion: 2
-        x: 210
-        y: 57
-        width: 22
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 211
+        y: 58
+        width: 20
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -682,15 +682,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_21
+      name: coatHanger_left
       rect:
         serializedVersion: 2
-        x: 233
-        y: 57
-        width: 20
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 234
+        y: 58
+        width: 18
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -704,15 +704,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_22
+      name: coatHanger_down
       rect:
         serializedVersion: 2
-        x: 254
-        y: 57
-        width: 22
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 255
+        y: 58
+        width: 20
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -726,15 +726,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_23
+      name: coatHanger_right
       rect:
         serializedVersion: 2
-        x: 277
-        y: 57
-        width: 20
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 278
+        y: 58
+        width: 18
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -751,12 +751,12 @@ TextureImporter:
       name: props_storage_24
       rect:
         serializedVersion: 2
-        x: 298
-        y: 58
-        width: 24
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 299
+        y: 59
+        width: 22
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -770,15 +770,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_storage_25
+      name: boxes
       rect:
         serializedVersion: 2
-        x: 323
-        y: 58
-        width: 34
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 324
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -795,12 +795,12 @@ TextureImporter:
       name: props_storage_26
       rect:
         serializedVersion: 2
-        x: 358
-        y: 58
-        width: 34
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 359
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -817,12 +817,12 @@ TextureImporter:
       name: props_storage_27
       rect:
         serializedVersion: 2
-        x: 393
-        y: 58
-        width: 34
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 394
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -839,12 +839,12 @@ TextureImporter:
       name: props_storage_28
       rect:
         serializedVersion: 2
-        x: 428
-        y: 58
-        width: 34
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 429
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -861,12 +861,12 @@ TextureImporter:
       name: props_storage_29
       rect:
         serializedVersion: 2
-        x: 463
-        y: 60
-        width: 30
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 464
+        y: 61
+        width: 28
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -883,12 +883,12 @@ TextureImporter:
       name: props_storage_30
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 32
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 1
+        width: 30
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -905,12 +905,12 @@ TextureImporter:
       name: props_storage_31
       rect:
         serializedVersion: 2
-        x: 33
-        y: 0
-        width: 30
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 34
+        y: 1
+        width: 28
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -927,12 +927,12 @@ TextureImporter:
       name: props_storage_32
       rect:
         serializedVersion: 2
-        x: 64
-        y: 0
-        width: 31
-        height: 46
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 65
+        y: 1
+        width: 29
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -949,12 +949,12 @@ TextureImporter:
       name: props_storage_33
       rect:
         serializedVersion: 2
-        x: 96
-        y: 7
-        width: 33
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 97
+        y: 8
+        width: 31
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -971,12 +971,12 @@ TextureImporter:
       name: props_storage_34
       rect:
         serializedVersion: 2
-        x: 130
-        y: 7
-        width: 24
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 131
+        y: 8
+        width: 22
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -993,12 +993,12 @@ TextureImporter:
       name: props_storage_35
       rect:
         serializedVersion: 2
-        x: 155
-        y: 7
-        width: 33
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 156
+        y: 8
+        width: 31
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1015,7 +1015,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a8b0906ac9b3dd047abe9002b608787e
     internalID: 0
     vertices: []
     indices: 
@@ -1023,44 +1023,47 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      bookshelf_down: -5465310716847985248
+      bookshelf_side: 5480067163210858047
+      bookshelf_up: 4226413635236177374
+      boxes: -3910363013754168215
+      coatHanger_down: 3153376391398307315
+      coatHanger_left: 2472170215313200990
+      coatHanger_right: 4009234156993325089
+      coatHanger_up: 4001651859991219576
+      fileCabinet_down: -4254238579444792737
+      fileCabinet_left: 4470652253049167186
+      fileCabinet_right: -4658508307739671576
+      fileCabinet_up: -322304165125899051
       props_storage_0: 8393660021456758049
-      props_storage_1: 5480067163210858047
-      props_storage_10: -766614859021336691
-      props_storage_11: 4226413635236177374
-      props_storage_12: -5465310716847985248
-      props_storage_13: -322304165125899051
-      props_storage_14: -4254238579444792737
-      props_storage_15: 4470652253049167186
-      props_storage_16: -4658508307739671576
-      props_storage_17: -1823401930096581770
-      props_storage_18: 4755415611164663266
-      props_storage_19: 2233158324783062631
-      props_storage_2: 3303646731022428575
-      props_storage_20: 4001651859991219576
-      props_storage_21: 2472170215313200990
-      props_storage_22: 3153376391398307315
-      props_storage_23: 4009234156993325089
+      props_storage_1: 1323664450
       props_storage_24: -9094357770527527209
-      props_storage_25: -3910363013754168215
       props_storage_26: 1578979814678029178
       props_storage_27: -7631248972718850820
       props_storage_28: -6671462870858235188
       props_storage_29: 146408774391804161
-      props_storage_3: 2474500520706075990
       props_storage_30: -1935023390841196418
       props_storage_31: 1706419180158414584
       props_storage_32: 5363757843624698126
       props_storage_33: -5005980109741598540
       props_storage_34: -3807418584527226573
       props_storage_35: -1002622266788420984
-      props_storage_4: 8535516956890771922
-      props_storage_5: -2809668147244524332
-      props_storage_6: -6928389630920430879
-      props_storage_7: -7315628525564099778
-      props_storage_8: 2474485815645766362
-      props_storage_9: 7419031458176266399
+      shelfCabinet_down: 2233158324783062631
+      shelfCabinet_left: 3303646731022428575
+      shelfCabinet_right: 2474500520706075990
+      shelfCabinet_up: -766614859021336691
+      shelf_down: 4755415611164663266
+      shelf_left: 8535516956890771922
+      shelf_right: -2809668147244524332
+      shelf_up: -1823401930096581770
+      storage_down: 7419031458176266399
+      storage_left: -6928389630920430879
+      storage_right: -7315628525564099778
+      storage_up: 2474485815645766362
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

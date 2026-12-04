@@ -163,7 +163,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -177,7 +177,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 32
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -241,15 +241,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: props_decor_0
+      name: carpet_up
       rect:
         serializedVersion: 2
-        x: 0
+        x: 1
         y: 118
-        width: 68
-        height: 101
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 66
+        height: 99
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -266,12 +266,12 @@ TextureImporter:
       name: props_decor_1
       rect:
         serializedVersion: 2
-        x: 69
-        y: 118
-        width: 68
-        height: 101
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 70
+        y: 119
+        width: 66
+        height: 99
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -288,12 +288,12 @@ TextureImporter:
       name: props_decor_2
       rect:
         serializedVersion: 2
-        x: 138
-        y: 132
-        width: 7
-        height: 87
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 139
+        y: 133
+        width: 5
+        height: 85
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -310,12 +310,12 @@ TextureImporter:
       name: props_decor_3
       rect:
         serializedVersion: 2
-        x: 146
-        y: 132
-        width: 7
-        height: 87
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 147
+        y: 133
+        width: 5
+        height: 85
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -332,12 +332,12 @@ TextureImporter:
       name: props_decor_4
       rect:
         serializedVersion: 2
-        x: 154
-        y: 142
-        width: 6
-        height: 77
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 155
+        y: 143
+        width: 4
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -354,12 +354,12 @@ TextureImporter:
       name: props_decor_5
       rect:
         serializedVersion: 2
-        x: 161
-        y: 142
-        width: 7
-        height: 77
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 162
+        y: 143
+        width: 5
+        height: 75
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -376,12 +376,12 @@ TextureImporter:
       name: props_decor_6
       rect:
         serializedVersion: 2
-        x: 169
-        y: 149
-        width: 8
-        height: 70
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 170
+        y: 150
+        width: 6
+        height: 68
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -398,12 +398,12 @@ TextureImporter:
       name: props_decor_7
       rect:
         serializedVersion: 2
-        x: 178
-        y: 149
-        width: 8
-        height: 70
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 179
+        y: 150
+        width: 6
+        height: 68
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -417,15 +417,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_8
+      name: carpet_side
       rect:
         serializedVersion: 2
-        x: 187
-        y: 150
-        width: 100
-        height: 69
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 188
+        y: 151
+        width: 98
+        height: 67
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -442,12 +442,12 @@ TextureImporter:
       name: props_decor_9
       rect:
         serializedVersion: 2
-        x: 288
-        y: 150
-        width: 100
-        height: 69
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 289
+        y: 151
+        width: 98
+        height: 67
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -464,12 +464,12 @@ TextureImporter:
       name: props_decor_10
       rect:
         serializedVersion: 2
-        x: 389
-        y: 159
-        width: 26
-        height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 390
+        y: 160
+        width: 24
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -483,15 +483,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_11
+      name: plant_1
       rect:
         serializedVersion: 2
-        x: 416
-        y: 159
-        width: 28
-        height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 417
+        y: 160
+        width: 26
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -505,15 +505,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_12
+      name: coffeeTable_up
       rect:
         serializedVersion: 2
-        x: 445
-        y: 159
-        width: 24
-        height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 446
+        y: 160
+        width: 22
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -530,12 +530,12 @@ TextureImporter:
       name: props_decor_13
       rect:
         serializedVersion: 2
-        x: 470
-        y: 159
-        width: 24
-        height: 60
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 471
+        y: 160
+        width: 22
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -552,12 +552,12 @@ TextureImporter:
       name: props_decor_14
       rect:
         serializedVersion: 2
-        x: 0
-        y: 58
-        width: 26
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 59
+        width: 24
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -574,12 +574,12 @@ TextureImporter:
       name: props_decor_15
       rect:
         serializedVersion: 2
-        x: 27
-        y: 60
-        width: 35
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 28
+        y: 61
+        width: 33
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -593,15 +593,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_16
+      name: plant_2
       rect:
         serializedVersion: 2
-        x: 63
-        y: 60
-        width: 36
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 64
+        y: 61
+        width: 34
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -618,12 +618,12 @@ TextureImporter:
       name: props_decor_17
       rect:
         serializedVersion: 2
-        x: 100
-        y: 60
-        width: 28
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 101
+        y: 61
+        width: 26
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -640,12 +640,12 @@ TextureImporter:
       name: props_decor_18
       rect:
         serializedVersion: 2
-        x: 129
-        y: 61
-        width: 35
-        height: 56
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 130
+        y: 62
+        width: 33
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -663,11 +663,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 165
-        y: 62
-        width: 36
-        height: 55
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 63
+        width: 34
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -684,12 +684,12 @@ TextureImporter:
       name: props_decor_20
       rect:
         serializedVersion: 2
-        x: 202
-        y: 64
-        width: 32
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 203
+        y: 65
+        width: 30
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -706,12 +706,12 @@ TextureImporter:
       name: props_decor_21
       rect:
         serializedVersion: 2
-        x: 235
-        y: 64
-        width: 32
-        height: 53
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 236
+        y: 65
+        width: 30
+        height: 51
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -728,12 +728,12 @@ TextureImporter:
       name: props_decor_22
       rect:
         serializedVersion: 2
-        x: 268
-        y: 69
-        width: 13
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 269
+        y: 70
+        width: 11
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -750,12 +750,12 @@ TextureImporter:
       name: props_decor_23
       rect:
         serializedVersion: 2
-        x: 282
-        y: 69
-        width: 13
-        height: 48
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 283
+        y: 70
+        width: 11
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -772,12 +772,12 @@ TextureImporter:
       name: props_decor_24
       rect:
         serializedVersion: 2
-        x: 296
-        y: 73
-        width: 8
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 297
+        y: 74
+        width: 6
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -794,12 +794,12 @@ TextureImporter:
       name: props_decor_25
       rect:
         serializedVersion: 2
-        x: 305
-        y: 73
-        width: 8
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 306
+        y: 74
+        width: 6
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -816,12 +816,12 @@ TextureImporter:
       name: props_decor_26
       rect:
         serializedVersion: 2
-        x: 314
-        y: 73
-        width: 12
-        height: 44
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 315
+        y: 74
+        width: 10
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -835,15 +835,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_27
+      name: picture_1
       rect:
         serializedVersion: 2
-        x: 327
-        y: 79
-        width: 46
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 328
+        y: 80
+        width: 44
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -860,12 +860,12 @@ TextureImporter:
       name: props_decor_28
       rect:
         serializedVersion: 2
-        x: 374
-        y: 79
-        width: 46
-        height: 38
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 375
+        y: 80
+        width: 44
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -882,12 +882,12 @@ TextureImporter:
       name: props_decor_29
       rect:
         serializedVersion: 2
-        x: 421
-        y: 84
-        width: 52
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 422
+        y: 85
+        width: 50
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -904,12 +904,12 @@ TextureImporter:
       name: props_decor_30
       rect:
         serializedVersion: 2
-        x: 0
-        y: 24
-        width: 52
-        height: 33
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 25
+        width: 50
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -923,15 +923,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_31
+      name: coffeeTable_side
       rect:
         serializedVersion: 2
-        x: 53
-        y: 25
-        width: 52
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 54
+        y: 26
+        width: 50
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -948,12 +948,12 @@ TextureImporter:
       name: props_decor_32
       rect:
         serializedVersion: 2
-        x: 106
-        y: 25
-        width: 52
-        height: 32
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 107
+        y: 26
+        width: 50
+        height: 30
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -967,15 +967,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_33
+      name: picture_2
       rect:
         serializedVersion: 2
-        x: 159
-        y: 31
-        width: 52
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 160
+        y: 32
+        width: 50
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -992,12 +992,12 @@ TextureImporter:
       name: props_decor_34
       rect:
         serializedVersion: 2
-        x: 212
-        y: 31
-        width: 52
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 213
+        y: 32
+        width: 50
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1011,15 +1011,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_35
+      name: calander
       rect:
         serializedVersion: 2
-        x: 265
-        y: 31
-        width: 24
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 266
+        y: 32
+        width: 22
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1036,12 +1036,12 @@ TextureImporter:
       name: props_decor_36
       rect:
         serializedVersion: 2
-        x: 290
-        y: 31
-        width: 24
-        height: 26
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 291
+        y: 32
+        width: 22
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1058,12 +1058,12 @@ TextureImporter:
       name: props_decor_37
       rect:
         serializedVersion: 2
-        x: 315
-        y: 32
-        width: 68
-        height: 25
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 316
+        y: 33
+        width: 66
+        height: 23
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1080,12 +1080,12 @@ TextureImporter:
       name: props_decor_38
       rect:
         serializedVersion: 2
-        x: 384
-        y: 33
-        width: 68
-        height: 24
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 385
+        y: 34
+        width: 66
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1099,15 +1099,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_39
+      name: clock
       rect:
         serializedVersion: 2
-        x: 453
-        y: 34
-        width: 32
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 454
+        y: 35
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1124,12 +1124,12 @@ TextureImporter:
       name: props_decor_40
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 32
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 1
+        y: 1
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1143,15 +1143,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: props_decor_41
+      name: dartbord
       rect:
         serializedVersion: 2
-        x: 33
-        y: 0
-        width: 32
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 34
+        y: 1
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1168,12 +1168,12 @@ TextureImporter:
       name: props_decor_42
       rect:
         serializedVersion: 2
-        x: 66
-        y: 0
-        width: 32
-        height: 23
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 67
+        y: 1
+        width: 30
+        height: 21
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1190,7 +1190,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 19987b4d66682bb45a4918f5551be64b
     internalID: 0
     vertices: []
     indices: 
@@ -1198,17 +1198,27 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      props_decor_0: 3803915337109786889
+      calander: -843276777588787355
+      carpet_side: -6453405127635489114
+      carpet_up: 3803915337109786889
+      clock: 3411930450840975620
+      coffeeTable_side: -8840898698017949138
+      coffeeTable_up: -2090406968978861930
+      dartbord: -1361956172806771721
+      e: -2090406968978861930
+      picture_1: 6833815222821925678
+      picture_2: 7881778441333186620
+      plant_1: 6002991466414658912
+      plant_2: 2477648448091368897
       props_decor_1: 9110389151673222300
       props_decor_10: -6221783639891856690
-      props_decor_11: 6002991466414658912
-      props_decor_12: -2090406968978861930
       props_decor_13: 3222925643738771076
       props_decor_14: 942690853323579509
       props_decor_15: 572839863773717905
-      props_decor_16: 2477648448091368897
       props_decor_17: -191194056988646981
       props_decor_18: 8057845178173140640
       props_decor_19: -4227747191019324056
@@ -1220,28 +1230,21 @@ TextureImporter:
       props_decor_24: 7928586024498358161
       props_decor_25: 3051285783912496936
       props_decor_26: -5895867960136320984
-      props_decor_27: 6833815222821925678
       props_decor_28: 7664377257866673968
       props_decor_29: -5925682117350324362
       props_decor_3: 510313676638746076
       props_decor_30: -6662242071898456441
-      props_decor_31: -8840898698017949138
       props_decor_32: 8193216825204428107
-      props_decor_33: 7881778441333186620
       props_decor_34: 8841150354318009067
-      props_decor_35: -843276777588787355
       props_decor_36: 1245340249635129498
       props_decor_37: 7664581057586752817
       props_decor_38: 4585550365508528086
-      props_decor_39: 3411930450840975620
       props_decor_4: 2305604862589151399
       props_decor_40: -8883716316249225770
-      props_decor_41: -1361956172806771721
       props_decor_42: 8291113590381114141
       props_decor_5: -4725331097573066130
       props_decor_6: -5880300172553176560
       props_decor_7: -5930007026097877407
-      props_decor_8: -6453405127635489114
       props_decor_9: 9165235950156226297
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
