@@ -2473,6 +2473,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8fc0b702ab2295f4f92642ae142c5726, type: 3}
+--- !u!114 &945237553 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7978995794311485800, guid: 4fe950587010c214a88286bbc0e5ad02, type: 3}
+  m_PrefabInstance: {fileID: 101191196}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 641aaa580afedee4d9e2887e4359599e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KeycardPickup
 --- !u!4 &945810308 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 329521102326789813, guid: f38ad825c3959aa479397c32d9dd9d42, type: 3}
@@ -16593,6 +16604,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
+      propertyPath: requiredKey.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
+      propertyPath: 'requiredKey.Array.data[0]'
+      value: 
+      objectReference: {fileID: 945237553}
     - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: onLevelCompleted.m_PersistentCalls.m_Calls.Array.size
       value: 1
