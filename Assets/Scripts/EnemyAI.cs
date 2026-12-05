@@ -43,6 +43,9 @@ public class EnemyAI : MonoBehaviour
     public bool isStationary = false;
     public LookAround stationaryLookAround = LookAround.LeftToRight;
 
+    [Header("Camera")]
+    public bool isCamera = false;
+
     [Min(0.1f)]
     public float stationaryLookTime = 4f;
 
@@ -92,7 +95,7 @@ public class EnemyAI : MonoBehaviour
         agent.updateRotation = false;
         agent.updateUpAxis = false;
 
-        // agent.SetDestination(patrolStops[currentPointIndex].point.position);
+
         startPosition = transform.position;
         startAngle = transform.eulerAngles.z;
 
@@ -151,7 +154,7 @@ public class EnemyAI : MonoBehaviour
         {
             case State.Patrol:
                 agent.speed = patrolSpeed;
-                // agent.SetDestination(patrolStops[currentPointIndex].point.position);
+
                 GoToCurrentPoint();
                 break;
 
@@ -406,7 +409,7 @@ public class EnemyAI : MonoBehaviour
     }
 
 
-    
+
 
 
     private GameObject distractionToken;
@@ -466,7 +469,7 @@ public class EnemyAI : MonoBehaviour
         {
             if (!HasArrived()) return;
 
-            agent.isStopped = true;       
+            agent.isStopped = true;
         }
 
         distractionTimeLeft -= Time.deltaTime;
