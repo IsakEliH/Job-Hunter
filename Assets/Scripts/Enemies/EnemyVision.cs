@@ -64,7 +64,6 @@ public class EnemyVision : MonoBehaviour
             CanSeePlayer = detected;
             Debug.Log("Player detected: " + CanSeePlayer);
         }
-        
-        Debug.Log($"dist {distance:F1}/{viewDistance}  angle {angle:F1}/{viewAngle / 2f}  blocked {blocked}");
+
     }
 }
