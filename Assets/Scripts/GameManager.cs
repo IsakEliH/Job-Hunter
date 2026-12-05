@@ -32,6 +32,8 @@ public class GameManager : MonoBehaviour
 
     public TimeManager timeManager;
     public SaveManager saveManager;
+    public GameOverManager gameOverManager;
+
 
     void Awake()
     {
@@ -57,20 +59,19 @@ public class GameManager : MonoBehaviour
         timeRemainingInCone = timeAllowedInCone;
 
     }
-
     public void gameOver()
     {
         Debug.Log("Game Over");
         if (!isGameRunning) return;
         isGameRunning = false;
         isGameOver = true;
-        isPaused = false;
+        isPaused = false; // TODO: Should be true maybe
         isGameWon = false;
 
         timeManager.stopTimer();
-        Time.timeScale = 0f;
-
-
+        // Time.timeScale = 0f;
+        gameOverManager.GameOver();
+        Debug.Log("GameOver Overlay is active");
     }
 
     public void restartGame()
