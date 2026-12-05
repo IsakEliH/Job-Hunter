@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
+using Unity.GraphToolkit.Editor.GraphVisualization;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -8,6 +9,8 @@ public class PlayerMovement : MonoBehaviour
     public float moveSpeed = 5f;
     public float sprintSpeed = 8f;
     private float currentSpeed;
+
+    private Animator animator;
 
 
     public Image StaminaBar;
@@ -24,6 +27,7 @@ public class PlayerMovement : MonoBehaviour
 
     void Start()
     {
+        animator = GetComponent<Animator>();
         Stamina = MaxStamina;
 
         float markerPosition = recoverThreshold / MaxStamina;
@@ -80,5 +84,34 @@ public class PlayerMovement : MonoBehaviour
     void FixedUpdate()
     {
         rb.linearVelocity = moveInput * currentSpeed;
+
+        bool isWalking = moveInput != Vector2.zero;
+        animator.SetBool("isWalking", isWalking);
+
+        animator.SetFloat("InputX", moveInput.x);
+        animator.SetFloat("InputY", moveInput.y);
+
+        if (isWalking)
+        {
+            animator.SetFloat("LastInputX", moveInput.x);
+            animator.SetFloat("LastInputY", moveInput.y);
+        }
     }
 }
+
+    // void FixedUpdate()
+    // {
+    //     animator.SetBool("isWalking", true);
+
+    //     if (context.canceled)
+    //     {
+    //         animator.SetBool("isBool", false);
+    //         animator.SetFloat("LastInputX", moveInput.x);
+    //         animator.SetFloat("LastInputY", moveInput.y);
+    //     }
+
+    //     rb.linearVelocity = moveInput * currentSpeed;
+
+    //     animator.SetFloat("InputX", moveInput.x);
+    //     animator.SetFloat("InputY", moveInput.y);
+    // }
