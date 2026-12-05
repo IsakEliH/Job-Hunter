@@ -90,4 +90,15 @@ public class EnemyVision : MonoBehaviour
         }
 
     }
+
+    private bool isDistracted;
+
+    
+    public void setDistracted(bool distracted)
+    {
+        isDistracted = distracted;
+
+        if (distracted)
+            CanSeePlayer = false;
+    }
 }
