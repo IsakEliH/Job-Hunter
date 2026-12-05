@@ -10,10 +10,9 @@ public class KeycardPickup : MonoBehaviour
     [SerializeField]
     private TMP_Text pickUpText;
 
-    [SerializeField]
-    private Elevator elevator;
-
     private bool pickUpAllowed;
+
+    public bool isCollected { get; private set; }
 
 
 
@@ -52,7 +51,7 @@ public class KeycardPickup : MonoBehaviour
     public void PickUp()
     {
         Debug.Log("Keycard collected!");
-        elevator.Unlock();
+        isCollected = true;
         gameObject.SetActive(false);
     }
 

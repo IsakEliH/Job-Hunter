@@ -1,44 +1,69 @@
+using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 
 public class Elevator : MonoBehaviour
 {
-    [SerializeField] private string nextSceneName;
-    [SerializeField] private UnityEvent onLevelCompleted = new UnityEvent();
+    [SerializeField] private TMP_Text requirements;
+    [SerializeField] private TMP_Text enterElevator;
 
-    public bool IsUnlocked { get; private set; }
+    [SerializeField] private KeycardPickup[] requiredKey;
 
-    private bool completed;
+    private bool playerInArea;
 
-    public void Unlock()
+    private bool doorOpen;
+
+    public bool HasAllKeys()
     {
-        IsUnlocked = true;
-        Debug.Log("Elevator unlocked!");
+        foreach (KeycardPickup key in requiredKey)
+        {
+            if (!key.isCollected) return false;
+        }
+        return true;
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
     {
-        if (!other.CompareTag("Player"))
-            return;
+        requirements.gameObject.SetActive(false);
+        enterElevator.gameObject.SetActive(false);
+    }
 
-        if (completed)
-            return;
-
-        if (!IsUnlocked)
+    // Update is called once per frame
+    void Update()
+    {
+        if (HasAllKeys() && playerInArea && Keyboard.current.eKey.isPressed)
         {
-            Debug.Log("Elevator locked. Find the keycard!");
-            return;
-        }
-
-        completed = true;
-
-        Debug.Log("Level completed!");
-        onLevelCompleted.Invoke();
-
-        if (!string.IsNullOrEmpty(nextSceneName))
-        {
-            SceneManager.LoadSceneAsync(nextSceneName);
+            levelComplete();
         }
     }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            playerInArea = true;
+
+            if (HasAllKeys()) enterElevator.gameObject.SetActive(true);
+            else requirements.gameObject.SetActive(true);
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        enterElevator.gameObject.SetActive(false);
+        requirements.gameObject.SetActive(false);
+    }
+
+    private void levelComplete()
+    {
+        if (!doorOpen)
+        {
+        Debug.Log("Level Complete");
+        doorOpen = true;
+        }
+    }
+
+
 }
