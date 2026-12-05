@@ -2,7 +2,9 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections;
 using TMPro;
+using System.Collections.Generic;
 using System.Linq;
+using UnityEngine.AI;
 
 
 public class TokenPlacer : MonoBehaviour
@@ -13,6 +15,8 @@ public class TokenPlacer : MonoBehaviour
     [SerializeField] private TMP_Text tokenText;
     private bool isShaking;
     [SerializeField] private EnemyAI[] enemies;
+    private List<GameObject> waitingTokens = new List<GameObject>();
+    private float timeUntilNextCheck;
 
     void Start()
     {
@@ -36,47 +40,63 @@ public class TokenPlacer : MonoBehaviour
             return;
         }
         
-
-
-        //Vector3 dropPosition = transform.position + Vector3.right * 0.5f;
-        //GameObject token = Instantiate(tokenPrefab, dropPosition, Quaternion.identity);
         
         //Drops a token,  at this position,  with no rotation.
         GameObject token = Instantiate(tokenPrefab, transform.position, Quaternion.identity);
-        
-        
+        waitingTokens.Add(token);
+        numOfTokens --;
+        updateCounter();
+        checkWaitingTokens();
 
-        // Skip empty enemy slots and sort the enemies by distance to the token.
-        var closestFirst = enemies
-            .Where(enemy => enemy != null)
-            .OrderBy(enemy => (enemy.transform.position - token.transform.position).sqrMagnitude);
-
-
-        // Give the closest enemy the first chance to take the token.
-        foreach (EnemyAI enemy in closestFirst)
-        {
-            if (enemy.tryDistract(token))
-            {
-                numOfTokens--;
-                updateCounter();
-                return;
-            }
-        }
-
-
-
-        // Remove the placed token if no enemy accepted it.
-        Destroy(token);
     }
 
     void Update()
     {
+        if (Time.timeScale == 0f)
+        {
+            return;
+        }
+
         if (Keyboard.current.kKey.wasPressedThisFrame)
         {
             dropToken();
-        }
 
+        }
+        
+        timeUntilNextCheck -= Time.deltaTime;
+
+        if (waitingTokens.Count > 0 && timeUntilNextCheck <= 0f)
+        {
+            checkWaitingTokens();
+            timeUntilNextCheck = 0.2f;
+        }
     }
+
+    private void checkWaitingTokens()
+    {
+        for (int i = waitingTokens.Count - 1; i >= 0; i--)
+        {
+            GameObject token = waitingTokens[i];
+
+            // Skip empty enemy slots and sort the enemies by distance to the token.
+            var closestFirst = enemies
+                .Where(enemy => enemy != null)
+                .OrderBy(enemy => (enemy.transform.position - token.transform.position).sqrMagnitude);
+
+            foreach (EnemyAI enemy in closestFirst)
+            {
+                if (enemy.tryDistract(token))
+                {
+                    waitingTokens.RemoveAt(i);
+                    i--;
+                    break;
+
+                }
+            }
+        }
+    }
+
+
 
     private IEnumerator shakeText()
     {

@@ -53,7 +53,7 @@ public class EnemyVision : MonoBehaviour
 
     private void Update()
     {
-        if (player == null)
+        if (player == null ||isDistracted)
         {
             CanSeePlayer = false;
             return;
@@ -100,5 +100,13 @@ public class EnemyVision : MonoBehaviour
 
         if (distracted)
             CanSeePlayer = false;
+
+        MeshRenderer coneRenderer = GetComponent<MeshRenderer>();
+        
+        if (coneRenderer != null)
+        {
+            coneRenderer.enabled = !distracted;
+        }
     }
+
 }

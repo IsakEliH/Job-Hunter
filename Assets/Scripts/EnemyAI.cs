@@ -411,12 +411,19 @@ public class EnemyAI : MonoBehaviour
 
     private GameObject distractionToken;
     private float distractionTimeLeft;
+    [SerializeField] private float tokenDetectionRange = 5f;
 
 
     public bool tryDistract(GameObject token)
     {
-        //Is enemy AI enabled and ready to move
-        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh)
+        //Is enemy AI enabled and ready to move, and if enemy is already going to a token
+        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh || state == State.Distracted)
+            return false;
+
+
+        float distanceToToken = Vector2.Distance(transform.position, token.transform.position);
+
+        if (distanceToToken > tokenDetectionRange)
             return false;
 
 
@@ -435,6 +442,8 @@ public class EnemyAI : MonoBehaviour
         //Did the agent accept the route
         if (!agent.SetPath(path))
             return false;
+
+
 
 
 
