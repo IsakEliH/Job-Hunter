@@ -1,0 +1,510 @@
+{
+ "image": "props_tech.png",
+ "tile": 32,
+ "frames": {
+  "wall_tv_left": {
+   "x": 0,
+   "y": 0,
+   "w": 7,
+   "h": 78,
+   "anchor": {
+    "x": -13,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "wall_tv_right": {
+   "x": 8,
+   "y": 0,
+   "w": 7,
+   "h": 78,
+   "anchor": {
+    "x": -12,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "air_conditioner_left": {
+   "x": 16,
+   "y": 0,
+   "w": 12,
+   "h": 69,
+   "anchor": {
+    "x": -10,
+    "y": 8
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "air_conditioner_right": {
+   "x": 29,
+   "y": 0,
+   "w": 12,
+   "h": 69,
+   "anchor": {
+    "x": -10,
+    "y": 8
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "dual_monitor_left": {
+   "x": 42,
+   "y": 0,
+   "w": 24,
+   "h": 58,
+   "anchor": {
+    "x": -4,
+    "y": 7
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "dual_monitor_right": {
+   "x": 67,
+   "y": 0,
+   "w": 24,
+   "h": 58,
+   "anchor": {
+    "x": -4,
+    "y": 7
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "copier_front": {
+   "x": 92,
+   "y": 0,
+   "w": 37,
+   "h": 53,
+   "anchor": {
+    "x": 3,
+    "y": 24
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "copier_back": {
+   "x": 130,
+   "y": 0,
+   "w": 37,
+   "h": 53,
+   "anchor": {
+    "x": 2,
+    "y": 21
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "copier_left": {
+   "x": 168,
+   "y": 0,
+   "w": 36,
+   "h": 52,
+   "anchor": {
+    "x": 2,
+    "y": 20
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "copier_right": {
+   "x": 205,
+   "y": 0,
+   "w": 36,
+   "h": 52,
+   "anchor": {
+    "x": 2,
+    "y": 24
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "time_clock_right": {
+   "x": 242,
+   "y": 0,
+   "w": 10,
+   "h": 50,
+   "anchor": {
+    "x": -11,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "time_clock_left": {
+   "x": 253,
+   "y": 0,
+   "w": 10,
+   "h": 49,
+   "anchor": {
+    "x": -11,
+    "y": 18
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "computer_right": {
+   "x": 264,
+   "y": 0,
+   "w": 24,
+   "h": 48,
+   "anchor": {
+    "x": -4,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "computer_left": {
+   "x": 289,
+   "y": 0,
+   "w": 24,
+   "h": 47,
+   "anchor": {
+    "x": -4,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "shredder_left": {
+   "x": 314,
+   "y": 0,
+   "w": 22,
+   "h": 43,
+   "anchor": {
+    "x": -5,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "shredder_right": {
+   "x": 337,
+   "y": 0,
+   "w": 22,
+   "h": 43,
+   "anchor": {
+    "x": -5,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "shredder_back": {
+   "x": 360,
+   "y": 0,
+   "w": 26,
+   "h": 38,
+   "anchor": {
+    "x": -3,
+    "y": 12
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "dual_monitor_back": {
+   "x": 387,
+   "y": 0,
+   "w": 50,
+   "h": 37,
+   "anchor": {
+    "x": -7,
+    "y": 9
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "shredder_front": {
+   "x": 438,
+   "y": 0,
+   "w": 26,
+   "h": 37,
+   "anchor": {
+    "x": -3,
+    "y": 11
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "computer_front": {
+   "x": 465,
+   "y": 0,
+   "w": 32,
+   "h": 34,
+   "anchor": {
+    "x": 0,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "dual_monitor_front": {
+   "x": 0,
+   "y": 79,
+   "w": 50,
+   "h": 32,
+   "anchor": {
+    "x": -7,
+    "y": 4
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "laptop_left": {
+   "x": 51,
+   "y": 79,
+   "w": 23,
+   "h": 32,
+   "anchor": {
+    "x": -4,
+    "y": 4
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "laptop_right": {
+   "x": 75,
+   "y": 79,
+   "w": 23,
+   "h": 32,
+   "anchor": {
+    "x": -5,
+    "y": 4
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "laptop_front": {
+   "x": 99,
+   "y": 79,
+   "w": 24,
+   "h": 31,
+   "anchor": {
+    "x": -4,
+    "y": 3
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "computer_back": {
+   "x": 124,
+   "y": 79,
+   "w": 32,
+   "h": 30,
+   "anchor": {
+    "x": 0,
+    "y": 2
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "desk_phone_left": {
+   "x": 157,
+   "y": 79,
+   "w": 22,
+   "h": 28,
+   "anchor": {
+    "x": -5,
+    "y": 0
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "time_clock_back": {
+   "x": 180,
+   "y": 79,
+   "w": 34,
+   "h": 27,
+   "anchor": {
+    "x": 1,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "desk_phone_right": {
+   "x": 215,
+   "y": 79,
+   "w": 22,
+   "h": 26,
+   "anchor": {
+    "x": -5,
+    "y": -3
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_tv_front": {
+   "x": 238,
+   "y": 79,
+   "w": 60,
+   "h": 26,
+   "anchor": {
+    "x": -2,
+    "y": 7
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "desk_phone_front": {
+   "x": 299,
+   "y": 79,
+   "w": 25,
+   "h": 25,
+   "anchor": {
+    "x": -3,
+    "y": -2
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_tv_back": {
+   "x": 325,
+   "y": 79,
+   "w": 60,
+   "h": 25,
+   "anchor": {
+    "x": -2,
+    "y": 6
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "time_clock_front": {
+   "x": 386,
+   "y": 79,
+   "w": 34,
+   "h": 25,
+   "anchor": {
+    "x": 1,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "desk_phone_back": {
+   "x": 421,
+   "y": 79,
+   "w": 25,
+   "h": 24,
+   "anchor": {
+    "x": -4,
+    "y": -3
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "air_conditioner_front": {
+   "x": 447,
+   "y": 79,
+   "w": 60,
+   "h": 21,
+   "anchor": {
+    "x": -2,
+    "y": 0
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "air_conditioner_back": {
+   "x": 0,
+   "y": 112,
+   "w": 60,
+   "h": 20,
+   "anchor": {
+    "x": -2,
+    "y": -1
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "laptop_back": {
+   "x": 61,
+   "y": 112,
+   "w": 24,
+   "h": 19,
+   "anchor": {
+    "x": -4,
+    "y": -3
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  }
+ }
+}

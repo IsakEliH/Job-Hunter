@@ -1,0 +1,1071 @@
+fileFormatVersion: 2
+guid: ec9c4f422c3af87418dc13b8179788e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8393660021456758049
+    second: props_storage_0
+  - first:
+      213: 5480067163210858047
+    second: props_storage_1
+  - first:
+      213: 3303646731022428575
+    second: props_storage_2
+  - first:
+      213: 2474500520706075990
+    second: props_storage_3
+  - first:
+      213: 8535516956890771922
+    second: props_storage_4
+  - first:
+      213: -2809668147244524332
+    second: props_storage_5
+  - first:
+      213: -6928389630920430879
+    second: props_storage_6
+  - first:
+      213: -7315628525564099778
+    second: props_storage_7
+  - first:
+      213: 2474485815645766362
+    second: props_storage_8
+  - first:
+      213: 7419031458176266399
+    second: props_storage_9
+  - first:
+      213: -766614859021336691
+    second: props_storage_10
+  - first:
+      213: 4226413635236177374
+    second: props_storage_11
+  - first:
+      213: -5465310716847985248
+    second: props_storage_12
+  - first:
+      213: -322304165125899051
+    second: props_storage_13
+  - first:
+      213: -4254238579444792737
+    second: props_storage_14
+  - first:
+      213: 4470652253049167186
+    second: props_storage_15
+  - first:
+      213: -4658508307739671576
+    second: props_storage_16
+  - first:
+      213: -1823401930096581770
+    second: props_storage_17
+  - first:
+      213: 4755415611164663266
+    second: props_storage_18
+  - first:
+      213: 2233158324783062631
+    second: props_storage_19
+  - first:
+      213: 4001651859991219576
+    second: props_storage_20
+  - first:
+      213: 2472170215313200990
+    second: props_storage_21
+  - first:
+      213: 3153376391398307315
+    second: props_storage_22
+  - first:
+      213: 4009234156993325089
+    second: props_storage_23
+  - first:
+      213: -9094357770527527209
+    second: props_storage_24
+  - first:
+      213: -3910363013754168215
+    second: props_storage_25
+  - first:
+      213: 1578979814678029178
+    second: props_storage_26
+  - first:
+      213: -7631248972718850820
+    second: props_storage_27
+  - first:
+      213: -6671462870858235188
+    second: props_storage_28
+  - first:
+      213: 146408774391804161
+    second: props_storage_29
+  - first:
+      213: -1935023390841196418
+    second: props_storage_30
+  - first:
+      213: 1706419180158414584
+    second: props_storage_31
+  - first:
+      213: 5363757843624698126
+    second: props_storage_32
+  - first:
+      213: -5005980109741598540
+    second: props_storage_33
+  - first:
+      213: -3807418584527226573
+    second: props_storage_34
+  - first:
+      213: -1002622266788420984
+    second: props_storage_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: props_storage_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 108
+        width: 22
+        height: 103
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125e35861554c7470800000000000000
+      internalID: 8393660021456758049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bookshelf_side
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 108
+        width: 22
+        height: 103
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e3770ec0c1d0c40800000000000000
+      internalID: 5480067163210858047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelfCabinet_left
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 142
+        width: 27
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99e8f9c239e8dd20800000000000000
+      internalID: 3303646731022428575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelfCabinet_right
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 142
+        width: 27
+        height: 69
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d6435fc11375220800000000000000
+      internalID: 2474500520706075990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelf_left
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 144
+        width: 18
+        height: 67
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d13ccdf27f347670800000000000000
+      internalID: 8535516956890771922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelf_right
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 144
+        width: 18
+        height: 67
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc92c2d4bd0209d0800000000000000
+      internalID: -2809668147244524332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storage_left
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 147
+        width: 30
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eaec7fb65a69df90800000000000000
+      internalID: -6928389630920430879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storage_right
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 147
+        width: 31
+        height: 64
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e338909ad9aa97a90800000000000000
+      internalID: -7315628525564099778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storage_up
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 149
+        width: 31
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad20f4b2db3275220800000000000000
+      internalID: 2474485815645766362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: storage_down
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 149
+        width: 31
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f907b02bdc1b5f660800000000000000
+      internalID: 7419031458176266399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelfCabinet_up
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 150
+        width: 36
+        height: 61
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f3f70f8df6c55f0800000000000000
+      internalID: -766614859021336691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bookshelf_up
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 152
+        width: 66
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5ae1a0fcc37aa30800000000000000
+      internalID: 4226413635236177374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bookshelf_down
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 152
+        width: 66
+        height: 59
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ade3270cd05724b0800000000000000
+      internalID: -5465310716847985248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fileCabinet_up
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 154
+        width: 29
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcba08c112f68bf0800000000000000
+      internalID: -322304165125899051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fileCabinet_down
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 48
+        width: 29
+        height: 57
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f524e6a4d88e5f4c0800000000000000
+      internalID: -4254238579444792737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fileCabinet_left
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 49
+        width: 31
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d9b41a982fa0e30800000000000000
+      internalID: 4470652253049167186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fileCabinet_right
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 49
+        width: 32
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e388fd3067a95fb0800000000000000
+      internalID: -4658508307739671576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelf_up
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 52
+        width: 32
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673e4d9fa99f1b6e0800000000000000
+      internalID: -1823401930096581770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelf_down
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 52
+        width: 32
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed11d69d41aef140800000000000000
+      internalID: 4755415611164663266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shelfCabinet_down
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 53
+        width: 36
+        height: 52
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e96e32aa5cdfe10800000000000000
+      internalID: 2233158324783062631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coatHanger_up
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 58
+        width: 20
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dce8d3a29b88730800000000000000
+      internalID: 4001651859991219576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coatHanger_left
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 58
+        width: 18
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e575b0476b9ee4220800000000000000
+      internalID: 2472170215313200990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coatHanger_down
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 58
+        width: 20
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f53664ee1b03cb20800000000000000
+      internalID: 3153376391398307315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coatHanger_right
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 58
+        width: 18
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12823f45939a3a730800000000000000
+      internalID: 4009234156993325089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_24
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 59
+        width: 22
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dea46baac95ac180800000000000000
+      internalID: -9094357770527527209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boxes
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c5b569e899bb9c0800000000000000
+      internalID: -3910363013754168215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_26
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73656196c9a9e510800000000000000
+      internalID: 1578979814678029178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_27
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc378ccd7b581690800000000000000
+      internalID: -7631248972718850820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_28
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 59
+        width: 32
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2894aadd33a63a0800000000000000
+      internalID: -6671462870858235188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_29
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 61
+        width: 28
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101bf9d2106280200800000000000000
+      internalID: 146408774391804161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 30
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70b6dc6a7a6525e0800000000000000
+      internalID: -1935023390841196418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_31
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1
+        width: 28
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe614f043b6ea710800000000000000
+      internalID: 1706419180158414584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_32
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1
+        width: 29
+        height: 44
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0127722755ef6a40800000000000000
+      internalID: 5363757843624698126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_33
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 8
+        width: 31
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b85e2eec9f278ab0800000000000000
+      internalID: -5005980109741598540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_34
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 8
+        width: 22
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339b80e48f4592bc0800000000000000
+      internalID: -3807418584527226573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_storage_35
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 8
+        width: 31
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882ed284c58f512f0800000000000000
+      internalID: -1002622266788420984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a8b0906ac9b3dd047abe9002b608787e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      bookshelf_down: -5465310716847985248
+      bookshelf_side: 5480067163210858047
+      bookshelf_up: 4226413635236177374
+      boxes: -3910363013754168215
+      coatHanger_down: 3153376391398307315
+      coatHanger_left: 2472170215313200990
+      coatHanger_right: 4009234156993325089
+      coatHanger_up: 4001651859991219576
+      fileCabinet_down: -4254238579444792737
+      fileCabinet_left: 4470652253049167186
+      fileCabinet_right: -4658508307739671576
+      fileCabinet_up: -322304165125899051
+      props_storage_0: 8393660021456758049
+      props_storage_1: 1323664450
+      props_storage_24: -9094357770527527209
+      props_storage_26: 1578979814678029178
+      props_storage_27: -7631248972718850820
+      props_storage_28: -6671462870858235188
+      props_storage_29: 146408774391804161
+      props_storage_30: -1935023390841196418
+      props_storage_31: 1706419180158414584
+      props_storage_32: 5363757843624698126
+      props_storage_33: -5005980109741598540
+      props_storage_34: -3807418584527226573
+      props_storage_35: -1002622266788420984
+      shelfCabinet_down: 2233158324783062631
+      shelfCabinet_left: 3303646731022428575
+      shelfCabinet_right: 2474500520706075990
+      shelfCabinet_up: -766614859021336691
+      shelf_down: 4755415611164663266
+      shelf_left: 8535516956890771922
+      shelf_right: -2809668147244524332
+      shelf_up: -1823401930096581770
+      storage_down: 7419031458176266399
+      storage_left: -6928389630920430879
+      storage_right: -7315628525564099778
+      storage_up: 2474485815645766362
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

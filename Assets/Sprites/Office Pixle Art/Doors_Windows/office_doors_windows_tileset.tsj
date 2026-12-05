@@ -1,0 +1,13 @@
+{
+ "type": "tileset",
+ "name": "office_doors_windows_tileset",
+ "tilewidth": 32,
+ "tileheight": 32,
+ "columns": 8,
+ "tilecount": 80,
+ "image": "office_doors_windows_tileset.png",
+ "imagewidth": 256,
+ "imageheight": 320,
+ "margin": 0,
+ "spacing": 0
+}

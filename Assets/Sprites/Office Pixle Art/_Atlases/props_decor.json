@@ -1,0 +1,622 @@
+{
+ "image": "props_decor.png",
+ "tile": 32,
+ "frames": {
+  "rug_left": {
+   "x": 0,
+   "y": 0,
+   "w": 68,
+   "h": 101,
+   "anchor": {
+    "x": 2,
+    "y": 3
+   },
+   "footprint": [
+    2,
+    3
+   ]
+  },
+  "rug_right": {
+   "x": 69,
+   "y": 0,
+   "w": 68,
+   "h": 101,
+   "anchor": {
+    "x": 2,
+    "y": 3
+   },
+   "footprint": [
+    2,
+    3
+   ]
+  },
+  "company_sign_left": {
+   "x": 138,
+   "y": 0,
+   "w": 7,
+   "h": 87,
+   "anchor": {
+    "x": -13,
+    "y": 21
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "company_sign_right": {
+   "x": 146,
+   "y": 0,
+   "w": 7,
+   "h": 87,
+   "anchor": {
+    "x": -12,
+    "y": 20
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "motivational_poster_left": {
+   "x": 154,
+   "y": 0,
+   "w": 6,
+   "h": 77,
+   "anchor": {
+    "x": -13,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "motivational_poster_right": {
+   "x": 161,
+   "y": 0,
+   "w": 7,
+   "h": 77,
+   "anchor": {
+    "x": -12,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "framed_picture_left": {
+   "x": 169,
+   "y": 0,
+   "w": 8,
+   "h": 70,
+   "anchor": {
+    "x": -12,
+    "y": 12
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "framed_picture_right": {
+   "x": 178,
+   "y": 0,
+   "w": 8,
+   "h": 70,
+   "anchor": {
+    "x": -12,
+    "y": 12
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "rug_front": {
+   "x": 187,
+   "y": 0,
+   "w": 100,
+   "h": 69,
+   "anchor": {
+    "x": 2,
+    "y": 3
+   },
+   "footprint": [
+    3,
+    2
+   ]
+  },
+  "rug_back": {
+   "x": 288,
+   "y": 0,
+   "w": 100,
+   "h": 69,
+   "anchor": {
+    "x": 2,
+    "y": 3
+   },
+   "footprint": [
+    3,
+    2
+   ]
+  },
+  "tall_plant_back": {
+   "x": 389,
+   "y": 0,
+   "w": 26,
+   "h": 60,
+   "anchor": {
+    "x": -2,
+    "y": 33
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "tall_plant_right": {
+   "x": 416,
+   "y": 0,
+   "w": 28,
+   "h": 60,
+   "anchor": {
+    "x": -2,
+    "y": 33
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coffee_table_left": {
+   "x": 445,
+   "y": 0,
+   "w": 24,
+   "h": 60,
+   "anchor": {
+    "x": -4,
+    "y": 3
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "coffee_table_right": {
+   "x": 470,
+   "y": 0,
+   "w": 24,
+   "h": 60,
+   "anchor": {
+    "x": -4,
+    "y": 3
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "tall_plant_front": {
+   "x": 0,
+   "y": 102,
+   "w": 26,
+   "h": 59,
+   "anchor": {
+    "x": -4,
+    "y": 32
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "office_plant_front": {
+   "x": 27,
+   "y": 102,
+   "w": 35,
+   "h": 57,
+   "anchor": {
+    "x": 1,
+    "y": 31
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "office_plant_left": {
+   "x": 63,
+   "y": 102,
+   "w": 36,
+   "h": 57,
+   "anchor": {
+    "x": 2,
+    "y": 31
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "tall_plant_left": {
+   "x": 100,
+   "y": 102,
+   "w": 28,
+   "h": 57,
+   "anchor": {
+    "x": -2,
+    "y": 30
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "office_plant_back": {
+   "x": 129,
+   "y": 102,
+   "w": 35,
+   "h": 56,
+   "anchor": {
+    "x": 2,
+    "y": 30
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "office_plant_right": {
+   "x": 165,
+   "y": 102,
+   "w": 36,
+   "h": 55,
+   "anchor": {
+    "x": 2,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "welcome_mat_left": {
+   "x": 202,
+   "y": 102,
+   "w": 32,
+   "h": 53,
+   "anchor": {
+    "x": 0,
+    "y": -5
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "welcome_mat_right": {
+   "x": 235,
+   "y": 102,
+   "w": 32,
+   "h": 53,
+   "anchor": {
+    "x": 0,
+    "y": -5
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "dartboard_left": {
+   "x": 268,
+   "y": 102,
+   "w": 13,
+   "h": 48,
+   "anchor": {
+    "x": -10,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "dartboard_right": {
+   "x": 282,
+   "y": 102,
+   "w": 13,
+   "h": 48,
+   "anchor": {
+    "x": -9,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_clock_left": {
+   "x": 296,
+   "y": 102,
+   "w": 8,
+   "h": 44,
+   "anchor": {
+    "x": -13,
+    "y": 14
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_clock_right": {
+   "x": 305,
+   "y": 102,
+   "w": 8,
+   "h": 44,
+   "anchor": {
+    "x": -11,
+    "y": 14
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_calendar_left": {
+   "x": 314,
+   "y": 102,
+   "w": 6,
+   "h": 44,
+   "anchor": {
+    "x": -13,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_calendar_right": {
+   "x": 321,
+   "y": 102,
+   "w": 5,
+   "h": 44,
+   "anchor": {
+    "x": -13,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "motivational_poster_front": {
+   "x": 327,
+   "y": 102,
+   "w": 46,
+   "h": 38,
+   "anchor": {
+    "x": -9,
+    "y": 19
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "motivational_poster_back": {
+   "x": 374,
+   "y": 102,
+   "w": 46,
+   "h": 38,
+   "anchor": {
+    "x": -9,
+    "y": 18
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "welcome_mat_front": {
+   "x": 421,
+   "y": 102,
+   "w": 52,
+   "h": 33,
+   "anchor": {
+    "x": -6,
+    "y": 1
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "welcome_mat_back": {
+   "x": 0,
+   "y": 162,
+   "w": 52,
+   "h": 33,
+   "anchor": {
+    "x": -6,
+    "y": 1
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "coffee_table_front": {
+   "x": 53,
+   "y": 162,
+   "w": 52,
+   "h": 32,
+   "anchor": {
+    "x": -6,
+    "y": 5
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "coffee_table_back": {
+   "x": 106,
+   "y": 162,
+   "w": 52,
+   "h": 32,
+   "anchor": {
+    "x": -6,
+    "y": 5
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "framed_picture_front": {
+   "x": 159,
+   "y": 162,
+   "w": 52,
+   "h": 26,
+   "anchor": {
+    "x": -6,
+    "y": 6
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "framed_picture_back": {
+   "x": 212,
+   "y": 162,
+   "w": 52,
+   "h": 26,
+   "anchor": {
+    "x": -6,
+    "y": 6
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "wall_calendar_front": {
+   "x": 265,
+   "y": 162,
+   "w": 24,
+   "h": 26,
+   "anchor": {
+    "x": -4,
+    "y": 8
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_calendar_back": {
+   "x": 290,
+   "y": 162,
+   "w": 24,
+   "h": 26,
+   "anchor": {
+    "x": -4,
+    "y": 7
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "company_sign_back": {
+   "x": 315,
+   "y": 162,
+   "w": 68,
+   "h": 25,
+   "anchor": {
+    "x": 2,
+    "y": 5
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "company_sign_front": {
+   "x": 384,
+   "y": 162,
+   "w": 68,
+   "h": 24,
+   "anchor": {
+    "x": 3,
+    "y": 6
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "wall_clock_front": {
+   "x": 453,
+   "y": 162,
+   "w": 32,
+   "h": 23,
+   "anchor": {
+    "x": 0,
+    "y": 5
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "wall_clock_back": {
+   "x": 0,
+   "y": 196,
+   "w": 32,
+   "h": 23,
+   "anchor": {
+    "x": 0,
+    "y": 2
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "dartboard_front": {
+   "x": 33,
+   "y": 196,
+   "w": 32,
+   "h": 23,
+   "anchor": {
+    "x": 0,
+    "y": 7
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "dartboard_back": {
+   "x": 66,
+   "y": 196,
+   "w": 32,
+   "h": 23,
+   "anchor": {
+    "x": 0,
+    "y": 0
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "image": "props_meeting.png",
+ "tile": 32,
+ "frames": {
+  "conference_table_left": {
+   "x": 0,
+   "y": 0,
+   "w": 68,
+   "h": 110,
+   "anchor": {
+    "x": 2,
+    "y": 20
+   },
+   "footprint": [
+    2,
+    3
+   ]
+  },
+  "conference_table_right": {
+   "x": 69,
+   "y": 0,
+   "w": 68,
+   "h": 110,
+   "anchor": {
+    "x": 2,
+    "y": 20
+   },
+   "footprint": [
+    2,
+    3
+   ]
+  },
+  "oval_conference_table_left": {
+   "x": 138,
+   "y": 0,
+   "w": 60,
+   "h": 106,
+   "anchor": {
+    "x": -2,
+    "y": 20
+   },
+   "footprint": [
+    2,
+    3
+   ]
+  },
+  "oval_conference_table_right": {
+   "x": 199,
+   "y": 0,
+   "w": 60,
+   "h": 102,
+   "anchor": {
+    "x": -2,
+    "y": 20
+   },
+   "footprint": [
+    2,
+    3
+   ]
+  },
+  "whiteboard_left": {
+   "x": 260,
+   "y": 0,
+   "w": 13,
+   "h": 93,
+   "anchor": {
+    "x": -10,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "whiteboard_right": {
+   "x": 274,
+   "y": 0,
+   "w": 13,
+   "h": 93,
+   "anchor": {
+    "x": -9,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "bulletin_board_left": {
+   "x": 288,
+   "y": 0,
+   "w": 8,
+   "h": 93,
+   "anchor": {
+    "x": -12,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "bulletin_board_right": {
+   "x": 297,
+   "y": 0,
+   "w": 8,
+   "h": 93,
+   "anchor": {
+    "x": -12,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "projector_screen_left": {
+   "x": 306,
+   "y": 0,
+   "w": 10,
+   "h": 90,
+   "anchor": {
+    "x": -11,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "projector_screen_right": {
+   "x": 317,
+   "y": 0,
+   "w": 9,
+   "h": 90,
+   "anchor": {
+    "x": -11,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "conference_table_front": {
+   "x": 327,
+   "y": 0,
+   "w": 100,
+   "h": 76,
+   "anchor": {
+    "x": 2,
+    "y": 20
+   },
+   "footprint": [
+    3,
+    2
+   ]
+  },
+  "conference_table_back": {
+   "x": 0,
+   "y": 111,
+   "w": 100,
+   "h": 76,
+   "anchor": {
+    "x": 2,
+    "y": 20
+   },
+   "footprint": [
+    3,
+    2
+   ]
+  },
+  "oval_conference_table_front": {
+   "x": 101,
+   "y": 111,
+   "w": 100,
+   "h": 64,
+   "anchor": {
+    "x": 2,
+    "y": 16
+   },
+   "footprint": [
+    3,
+    2
+   ]
+  },
+  "oval_conference_table_back": {
+   "x": 202,
+   "y": 111,
+   "w": 100,
+   "h": 64,
+   "anchor": {
+    "x": 2,
+    "y": 16
+   },
+   "footprint": [
+    3,
+    2
+   ]
+  },
+  "flip_chart_back": {
+   "x": 303,
+   "y": 111,
+   "w": 28,
+   "h": 58,
+   "anchor": {
+    "x": -2,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "flip_chart_left": {
+   "x": 332,
+   "y": 111,
+   "w": 30,
+   "h": 57,
+   "anchor": {
+    "x": -1,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "flip_chart_right": {
+   "x": 363,
+   "y": 111,
+   "w": 30,
+   "h": 57,
+   "anchor": {
+    "x": -1,
+    "y": 29
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "whiteboard_front": {
+   "x": 394,
+   "y": 111,
+   "w": 68,
+   "h": 38,
+   "anchor": {
+    "x": 2,
+    "y": 16
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "flip_chart_front": {
+   "x": 463,
+   "y": 111,
+   "w": 28,
+   "h": 37,
+   "anchor": {
+    "x": -2,
+    "y": 9
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "whiteboard_back": {
+   "x": 0,
+   "y": 188,
+   "w": 68,
+   "h": 33,
+   "anchor": {
+    "x": 2,
+    "y": 10
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "bulletin_board_front": {
+   "x": 69,
+   "y": 188,
+   "w": 68,
+   "h": 33,
+   "anchor": {
+    "x": 2,
+    "y": 13
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "bulletin_board_back": {
+   "x": 138,
+   "y": 188,
+   "w": 68,
+   "h": 33,
+   "anchor": {
+    "x": 2,
+    "y": 13
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "projector_screen_front": {
+   "x": 207,
+   "y": 188,
+   "w": 70,
+   "h": 31,
+   "anchor": {
+    "x": 3,
+    "y": 13
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "projector_screen_back": {
+   "x": 278,
+   "y": 188,
+   "w": 70,
+   "h": 31,
+   "anchor": {
+    "x": 3,
+    "y": 12
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  }
+ }
+}
