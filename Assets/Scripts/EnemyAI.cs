@@ -31,6 +31,8 @@ public class EnemyAI : MonoBehaviour
         public LookAround lookAround;
     }
 
+    [Header("References")]
+    [SerializeField] private Transform eyes;
 
     [Header("Patrol")]
     public PatrolStop[] patrolStops;
@@ -94,11 +96,12 @@ public class EnemyAI : MonoBehaviour
 
         // agent.SetDestination(patrolStops[currentPointIndex].point.position);
         startPosition = transform.position;
-        startAngle = transform.eulerAngles.z;
 
         patrolSpeed = agent.speed;
 
         vision = GetComponentInChildren<EnemyVision>();
+        if (eyes == null) eyes = vision.transform;
+        startAngle = eyes.eulerAngles.z;
 
         GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
         player = playerObject.transform;
@@ -198,7 +201,7 @@ public class EnemyAI : MonoBehaviour
                 isWaiting = true;
                 waitTimer = waitTime;
                 waitDuration = waitTime;
-                arrivalAngle = transform.eulerAngles.z;
+                arrivalAngle = eyes.eulerAngles.z;
             }
             else
             {
@@ -235,10 +238,10 @@ public class EnemyAI : MonoBehaviour
             Quaternion facingRotation = Quaternion.Euler(0f, 0f, facingAngle);
 
             // Turn on the spot until he faces the current direction
-            if (Quaternion.Angle(transform.rotation, facingRotation) > 0.5f)
+            if (Quaternion.Angle(eyes.rotation, facingRotation) > 0.5f)
             {
-                transform.rotation = Quaternion.RotateTowards(
-                    transform.rotation,
+                eyes.rotation = Quaternion.RotateTowards(
+                    eyes.rotation,
                     facingRotation,
                     stationaryTurnSpeed * Time.deltaTime
                 );
@@ -330,7 +333,7 @@ public class EnemyAI : MonoBehaviour
 
         float angle = arrivalAngle + sweep * lookAngle * direction;
 
-        transform.rotation = Quaternion.Euler(0f, 0f, angle);
+        eyes.rotation = Quaternion.Euler(0f, 0f, angle);
     }
 
     void UpdateChase(bool CanSeePlayer)
@@ -388,8 +391,8 @@ public class EnemyAI : MonoBehaviour
         Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
 
         // Uses the Angular Speed from the Nav Mesh Agent (degrees per second)
-        transform.rotation = Quaternion.RotateTowards(
-            transform.rotation, // Where we're facing now
+        eyes.rotation = Quaternion.RotateTowards(
+            eyes.rotation, // Where we're facing now
             targetRotation, // Where we want to face
             agent.angularSpeed * Time.deltaTime // Max degrees to turn this frame
         );
