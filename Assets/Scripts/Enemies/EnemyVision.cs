@@ -1,3 +1,4 @@
+// using System.Numerics;
 using UnityEngine;
 
 public class EnemyVision : MonoBehaviour
@@ -7,10 +8,28 @@ public class EnemyVision : MonoBehaviour
     [SerializeField] private float viewAngle = 90f;
     [SerializeField] private LayerMask obstacleLayer;
 
+    private Collider2D playerCollider;
+
     public bool CanSeePlayer { get; private set; }
     public float ViewDistance => viewDistance;
     public float ViewAngle => viewAngle;
     public LayerMask ObstacleLayer => obstacleLayer;
+
+
+    // The point enemies look at
+    public Vector2 PlayerTargetPoint
+    {
+        get
+        {
+            if (playerCollider != null)
+            {
+                // players feet
+                return playerCollider.bounds.center;
+            }
+            // fallback
+            return player.position;
+        }
+    }
 
 
     private void Start()
@@ -25,6 +44,11 @@ public class EnemyVision : MonoBehaviour
                 player = playerObject.transform;
             }
         }
+
+        if (player != null)
+        {
+            playerCollider = player.GetComponent<Collider2D>();
+        }
     }
 
     private void Update()
@@ -34,7 +58,7 @@ public class EnemyVision : MonoBehaviour
             CanSeePlayer = false;
             return;
         }
-        Vector2 directionToPlayer = player.position - transform.position;
+        Vector2 directionToPlayer = PlayerTargetPoint - (Vector2)transform.position;
 
         float distance = directionToPlayer.magnitude;
 
@@ -55,7 +79,7 @@ public class EnemyVision : MonoBehaviour
 
         Debug.DrawLine(
             transform.position,
-            player.position,
+            PlayerTargetPoint,
             detected ? Color.green : Color.red
         );
 
@@ -65,5 +89,16 @@ public class EnemyVision : MonoBehaviour
             Debug.Log("Player detected: " + CanSeePlayer);
         }
 
+    }
+
+    private bool isDistracted;
+
+    
+    public void setDistracted(bool distracted)
+    {
+        isDistracted = distracted;
+
+        if (distracted)
+            CanSeePlayer = false;
     }
 }

@@ -1,3 +1,4 @@
+using System.IO;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -8,7 +9,8 @@ public class EnemyAI : MonoBehaviour
     {
         Patrol,
         Chase,
-        Search
+        Search,
+        Distracted
     }
 
     public enum LookAround
@@ -107,6 +109,13 @@ public class EnemyAI : MonoBehaviour
 
     void Update()
     {
+        if (state == State.Distracted)
+        {
+            updateDistraction();
+            RotateTowardsMovement();
+            return;
+        }
+
         bool CanSeePlayer = vision != null && vision.CanSeePlayer;
 
         if (CanSeePlayer && state != State.Chase)
@@ -129,6 +138,7 @@ public class EnemyAI : MonoBehaviour
                 break;
         }
         RotateTowardsMovement();
+
 
     }
 
@@ -394,5 +404,75 @@ public class EnemyAI : MonoBehaviour
 
         GameManager.instance.gameOver();
     }
+
+
+    
+
+
+    private GameObject distractionToken;
+    private float distractionTimeLeft;
+
+
+    public bool tryDistract(GameObject token)
+    {
+        //Is enemy AI enabled and ready to move
+        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh)
+            return false;
+
+
+        //is there a walkable spot within 0.75 units of the token
+        if (!NavMesh.SamplePosition(token.transform.position, out NavMeshHit hit,
+                0.75f, agent.areaMask))
+            return false;
+
+        NavMeshPath path = new NavMeshPath();
+
+        //Can the enemy reach the spot all the way
+        if (!agent.CalculatePath(hit.position, path) ||
+            path.status != NavMeshPathStatus.PathComplete)
+            return false;
+
+        //Did the agent accept the route
+        if (!agent.SetPath(path))
+            return false;
+
+
+
+        distractionToken = token;
+        distractionTimeLeft = 5f; //Waits at token for 5 sec
+        state = State.Distracted;
+        agent.speed = chaseSpeed;
+        agent.isStopped = false;
+
+        if (vision != null)
+        {
+            vision.setDistracted(true); //cannot see player anymore
+        }
+        return true;
+    }
+
+    private void updateDistraction()
+    {
+        if (!agent.isStopped)
+        {
+            if (!HasArrived()) return;
+
+            agent.isStopped = true;       
+        }
+
+        distractionTimeLeft -= Time.deltaTime;
+
+        if (distractionTimeLeft > 0) return;
+
+        Destroy(distractionToken);
+        agent.isStopped = false;
+
+        if (vision != null)
+        {
+            vision.setDistracted(false);
+        }
+        ChangeState(State.Patrol);
+    }
+
 
 }
