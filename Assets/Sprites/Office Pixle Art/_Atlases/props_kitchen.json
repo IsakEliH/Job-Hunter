@@ -1,0 +1,678 @@
+{
+ "image": "props_kitchen.png",
+ "tile": 32,
+ "frames": {
+  "recycling_bins_left": {
+   "x": 0,
+   "y": 0,
+   "w": 22,
+   "h": 77,
+   "anchor": {
+    "x": -5,
+    "y": 14
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "recycling_bins_right": {
+   "x": 23,
+   "y": 0,
+   "w": 22,
+   "h": 77,
+   "anchor": {
+    "x": -5,
+    "y": 13
+   },
+   "footprint": [
+    1,
+    2
+   ]
+  },
+  "vending_machine_left": {
+   "x": 46,
+   "y": 0,
+   "w": 32,
+   "h": 67,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "vending_machine_back": {
+   "x": 79,
+   "y": 0,
+   "w": 32,
+   "h": 67,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "vending_machine_right": {
+   "x": 112,
+   "y": 0,
+   "w": 32,
+   "h": 67,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "soda_machine_left": {
+   "x": 145,
+   "y": 0,
+   "w": 32,
+   "h": 67,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "soda_machine_right": {
+   "x": 178,
+   "y": 0,
+   "w": 32,
+   "h": 67,
+   "anchor": {
+    "x": 1,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "refrigerator_front": {
+   "x": 211,
+   "y": 0,
+   "w": 32,
+   "h": 66,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "refrigerator_left": {
+   "x": 244,
+   "y": 0,
+   "w": 34,
+   "h": 66,
+   "anchor": {
+    "x": 1,
+    "y": 35
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "refrigerator_back": {
+   "x": 279,
+   "y": 0,
+   "w": 32,
+   "h": 66,
+   "anchor": {
+    "x": 0,
+    "y": 34
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "refrigerator_right": {
+   "x": 312,
+   "y": 0,
+   "w": 33,
+   "h": 66,
+   "anchor": {
+    "x": 1,
+    "y": 35
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "vending_machine_front": {
+   "x": 346,
+   "y": 0,
+   "w": 32,
+   "h": 66,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "soda_machine_front": {
+   "x": 379,
+   "y": 0,
+   "w": 32,
+   "h": 66,
+   "anchor": {
+    "x": 0,
+    "y": 36
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "soda_machine_back": {
+   "x": 412,
+   "y": 0,
+   "w": 32,
+   "h": 66,
+   "anchor": {
+    "x": 0,
+    "y": 35
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_counter_left": {
+   "x": 445,
+   "y": 0,
+   "w": 35,
+   "h": 56,
+   "anchor": {
+    "x": 1,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_counter_right": {
+   "x": 0,
+   "y": 78,
+   "w": 35,
+   "h": 56,
+   "anchor": {
+    "x": 2,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_sink_left": {
+   "x": 36,
+   "y": 78,
+   "w": 35,
+   "h": 56,
+   "anchor": {
+    "x": 1,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_sink_right": {
+   "x": 72,
+   "y": 78,
+   "w": 35,
+   "h": 56,
+   "anchor": {
+    "x": 2,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "water_cooler_front": {
+   "x": 108,
+   "y": 78,
+   "w": 24,
+   "h": 55,
+   "anchor": {
+    "x": -4,
+    "y": 28
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "water_cooler_left": {
+   "x": 133,
+   "y": 78,
+   "w": 26,
+   "h": 55,
+   "anchor": {
+    "x": -3,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "water_cooler_back": {
+   "x": 160,
+   "y": 78,
+   "w": 24,
+   "h": 55,
+   "anchor": {
+    "x": -4,
+    "y": 26
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "water_cooler_right": {
+   "x": 185,
+   "y": 78,
+   "w": 26,
+   "h": 55,
+   "anchor": {
+    "x": -3,
+    "y": 27
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coffee_machine_left": {
+   "x": 212,
+   "y": 78,
+   "w": 34,
+   "h": 54,
+   "anchor": {
+    "x": 1,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coffee_machine_right": {
+   "x": 247,
+   "y": 78,
+   "w": 34,
+   "h": 54,
+   "anchor": {
+    "x": 1,
+    "y": 23
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coffee_machine_front": {
+   "x": 282,
+   "y": 78,
+   "w": 32,
+   "h": 53,
+   "anchor": {
+    "x": 0,
+    "y": 24
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "coffee_machine_back": {
+   "x": 315,
+   "y": 78,
+   "w": 32,
+   "h": 53,
+   "anchor": {
+    "x": 0,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_counter_front": {
+   "x": 348,
+   "y": 78,
+   "w": 36,
+   "h": 51,
+   "anchor": {
+    "x": 2,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_sink_front": {
+   "x": 385,
+   "y": 78,
+   "w": 36,
+   "h": 51,
+   "anchor": {
+    "x": 2,
+    "y": 22
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_counter_back": {
+   "x": 422,
+   "y": 78,
+   "w": 36,
+   "h": 50,
+   "anchor": {
+    "x": 2,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "kitchen_sink_back": {
+   "x": 459,
+   "y": 78,
+   "w": 36,
+   "h": 50,
+   "anchor": {
+    "x": 2,
+    "y": 17
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "upper_cabinet_left": {
+   "x": 496,
+   "y": 78,
+   "w": 16,
+   "h": 50,
+   "anchor": {
+    "x": -8,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "upper_cabinet_right": {
+   "x": 0,
+   "y": 135,
+   "w": 16,
+   "h": 50,
+   "anchor": {
+    "x": -8,
+    "y": 16
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cafe_table_front": {
+   "x": 17,
+   "y": 135,
+   "w": 32,
+   "h": 41,
+   "anchor": {
+    "x": 0,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cafe_table_left": {
+   "x": 50,
+   "y": 135,
+   "w": 32,
+   "h": 41,
+   "anchor": {
+    "x": 0,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cafe_table_back": {
+   "x": 83,
+   "y": 135,
+   "w": 32,
+   "h": 41,
+   "anchor": {
+    "x": 0,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "cafe_table_right": {
+   "x": 116,
+   "y": 135,
+   "w": 32,
+   "h": 41,
+   "anchor": {
+    "x": 0,
+    "y": 15
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "recycling_bins_front": {
+   "x": 149,
+   "y": 135,
+   "w": 63,
+   "h": 35,
+   "anchor": {
+    "x": 0,
+    "y": 9
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "recycling_bins_back": {
+   "x": 213,
+   "y": 135,
+   "w": 63,
+   "h": 35,
+   "anchor": {
+    "x": -1,
+    "y": 9
+   },
+   "footprint": [
+    2,
+    1
+   ]
+  },
+  "microwave_left": {
+   "x": 277,
+   "y": 135,
+   "w": 18,
+   "h": 31,
+   "anchor": {
+    "x": -7,
+    "y": 4
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "microwave_right": {
+   "x": 296,
+   "y": 135,
+   "w": 18,
+   "h": 31,
+   "anchor": {
+    "x": -7,
+    "y": 4
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "trash_bin_front": {
+   "x": 315,
+   "y": 135,
+   "w": 20,
+   "h": 31,
+   "anchor": {
+    "x": -6,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "trash_bin_left": {
+   "x": 336,
+   "y": 135,
+   "w": 20,
+   "h": 31,
+   "anchor": {
+    "x": -6,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "trash_bin_back": {
+   "x": 357,
+   "y": 135,
+   "w": 20,
+   "h": 31,
+   "anchor": {
+    "x": -6,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "trash_bin_right": {
+   "x": 378,
+   "y": 135,
+   "w": 20,
+   "h": 31,
+   "anchor": {
+    "x": -6,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "upper_cabinet_front": {
+   "x": 399,
+   "y": 135,
+   "w": 36,
+   "h": 30,
+   "anchor": {
+    "x": 2,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "upper_cabinet_back": {
+   "x": 436,
+   "y": 135,
+   "w": 36,
+   "h": 30,
+   "anchor": {
+    "x": 2,
+    "y": 6
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "microwave_front": {
+   "x": 473,
+   "y": 135,
+   "w": 24,
+   "h": 25,
+   "anchor": {
+    "x": -4,
+    "y": 1
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  },
+  "microwave_back": {
+   "x": 0,
+   "y": 186,
+   "w": 24,
+   "h": 25,
+   "anchor": {
+    "x": -4,
+    "y": 1
+   },
+   "footprint": [
+    1,
+    1
+   ]
+  }
+ }
+}

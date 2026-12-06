@@ -1,0 +1,1018 @@
+fileFormatVersion: 2
+guid: 774f30876b928484883d7838ea3f7c7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6888963331992406688
+    second: props_restroom_0
+  - first:
+      213: 2021406010934647555
+    second: props_restroom_1
+  - first:
+      213: 239850001986336568
+    second: props_restroom_2
+  - first:
+      213: 768287225424930039
+    second: props_restroom_3
+  - first:
+      213: 2619865071062168135
+    second: props_restroom_4
+  - first:
+      213: 8946571966669340341
+    second: props_restroom_5
+  - first:
+      213: 1441026441655890706
+    second: props_restroom_6
+  - first:
+      213: 8392429133267412014
+    second: props_restroom_7
+  - first:
+      213: 6148733511316959154
+    second: props_restroom_8
+  - first:
+      213: -1470868695825743949
+    second: props_restroom_9
+  - first:
+      213: 4222097603410495383
+    second: props_restroom_10
+  - first:
+      213: -5525339449640258944
+    second: props_restroom_11
+  - first:
+      213: -8167466345825049900
+    second: props_restroom_12
+  - first:
+      213: 5284879415303572962
+    second: props_restroom_13
+  - first:
+      213: -6038382000070505831
+    second: props_restroom_14
+  - first:
+      213: 9108587732888669781
+    second: props_restroom_15
+  - first:
+      213: 838062066689573534
+    second: props_restroom_16
+  - first:
+      213: -4245105412750887840
+    second: props_restroom_17
+  - first:
+      213: -2279056381641937453
+    second: props_restroom_18
+  - first:
+      213: -8874640446114107909
+    second: props_restroom_19
+  - first:
+      213: 2399741860466660821
+    second: props_restroom_20
+  - first:
+      213: -7191428418133897775
+    second: props_restroom_21
+  - first:
+      213: 3197927012284605972
+    second: props_restroom_22
+  - first:
+      213: 3422402969208565091
+    second: props_restroom_23
+  - first:
+      213: 8244037825538254273
+    second: props_restroom_24
+  - first:
+      213: -9154553803248468556
+    second: props_restroom_25
+  - first:
+      213: -8430296960478019669
+    second: props_restroom_26
+  - first:
+      213: -8194594948805934639
+    second: props_restroom_27
+  - first:
+      213: -2274879231446840528
+    second: props_restroom_28
+  - first:
+      213: -2531538154438788229
+    second: props_restroom_29
+  - first:
+      213: -8497483252417763256
+    second: props_restroom_30
+  - first:
+      213: -2672472498762062570
+    second: props_restroom_31
+  - first:
+      213: -1979511410919178250
+    second: props_restroom_32
+  - first:
+      213: 139731803231341632
+    second: props_restroom_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: props_restroom_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 69
+        width: 4
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa4912b6a38a9f50800000000000000
+      internalID: 6888963331992406688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sink_left
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 95
+        width: 31
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837b5c75e4e145300800000000000000
+      internalID: 239850001986336568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sink_right
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 95
+        width: 31
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f46ce4392189aa00800000000000000
+      internalID: 768287225424930039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stall_up
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 98
+        width: 35
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7423d18c661ab5420800000000000000
+      internalID: 2619865071062168135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stall_down
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 100
+        width: 35
+        height: 81
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be3bce7dcb982c70800000000000000
+      internalID: 8946571966669340341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stall_left
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 113
+        width: 51
+        height: 68
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21338dee9ed8ff310800000000000000
+      internalID: 1441026441655890706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: stall_right
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 113
+        width: 50
+        height: 68
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e242b0be4d5e77470800000000000000
+      internalID: 8392429133267412014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sink_up
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 130
+        width: 66
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf66981d80b45550800000000000000
+      internalID: 6148733511316959154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_9
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 134
+        width: 24
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf7012d6bc669be0800000000000000
+      internalID: -1470868695825743949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_10
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 134
+        width: 19
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7978f429667e79a30800000000000000
+      internalID: 4222097603410495383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_11
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 135
+        width: 19
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0827db88b0d0253b0800000000000000
+      internalID: -5525339449640258944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sink_down
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 135
+        width: 66
+        height: 46
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2e32ea1a457ae80800000000000000
+      internalID: -8167466345825049900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_13
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 138
+        width: 4
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed81f5e3d9a75940800000000000000
+      internalID: 5284879415303572962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_14
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 146
+        width: 18
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a4fab409b533ca0800000000000000
+      internalID: -6038382000070505831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_15
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 26
+        width: 18
+        height: 28
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e4f40a844386e70800000000000000
+      internalID: 9108587732888669781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_16
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 24
+        width: 5
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9203c8620561ab00800000000000000
+      internalID: 838062066689573534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_17
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 27
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06435ee5e1b5615c0800000000000000
+      internalID: -4245105412750887840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 27
+        width: 31
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd252dbb4a2f50e0800000000000000
+      internalID: -2279056381641937453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paperDispence_left
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 28
+        width: 11
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfded0cb881f6d480800000000000000
+      internalID: -8874640446114107909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paperDispence_right
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 28
+        width: 11
+        height: 38
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d510c9f1889d4120800000000000000
+      internalID: 2399741860466660821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_21
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 29
+        width: 25
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddca7d94f9e23c90800000000000000
+      internalID: -7191428418133897775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazzard_side
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 29
+        width: 25
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416a9d0aca1516c20800000000000000
+      internalID: 3197927012284605972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_23
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 31
+        width: 24
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36d2be92e51de7f20800000000000000
+      internalID: 3422402969208565091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_24
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 34
+        width: 22
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5671a39b4b86270800000000000000
+      internalID: 8244037825538254273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hazzard_up
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 33
+        width: 22
+        height: 32
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd7c20a1dd74f080800000000000000
+      internalID: -9154553803248468556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paperDispence_up
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 39
+        width: 22
+        height: 27
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baff6af7491910b80800000000000000
+      internalID: -8430296960478019669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paperDispence_down
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 40
+        width: 22
+        height: 26
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d146369f43f64e80800000000000000
+      internalID: -8194594948805934639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_28
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 41
+        width: 92
+        height: 25
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b82be44610e60e0800000000000000
+      internalID: -2274879231446840528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_30
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 46
+        width: 9
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848eec6e000e21a80800000000000000
+      internalID: -8497483252417763256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_31
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 9
+        height: 20
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6156947fb6879ead0800000000000000
+      internalID: -2672472498762062570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_32
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 5
+        width: 14
+        height: 16
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff74531cdc5784e0800000000000000
+      internalID: -1979511410919178250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_restroom_33
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 6
+        width: 14
+        height: 15
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ccd6fa55d60f100800000000000000
+      internalID: 139731803231341632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mirror_side
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 69
+        width: 5
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 322140f232a76b340874638510fce217
+      internalID: 393185413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mirror_up
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 42
+        width: 92
+        height: 24
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 200c5c9ae0b79c74f946b3ba92886d43
+      internalID: -949489802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e6d008e48f32a5b4b98375d1c6912e50
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      hazzard_side: 3197927012284605972
+      hazzard_up: -9154553803248468556
+      mirror_side: 393185413
+      mirror_up: -949489802
+      paperDispence_down: -8194594948805934639
+      paperDispence_left: -8874640446114107909
+      paperDispence_right: 2399741860466660821
+      paperDispence_up: -8430296960478019669
+      props_restroom_0: 6888963331992406688
+      props_restroom_10: 4222097603410495383
+      props_restroom_11: -5525339449640258944
+      props_restroom_13: 5284879415303572962
+      props_restroom_14: -6038382000070505831
+      props_restroom_15: 9108587732888669781
+      props_restroom_16: 838062066689573534
+      props_restroom_17: -4245105412750887840
+      props_restroom_18: -2279056381641937453
+      props_restroom_21: -7191428418133897775
+      props_restroom_23: 3422402969208565091
+      props_restroom_24: 8244037825538254273
+      props_restroom_28: -2274879231446840528
+      props_restroom_30: -8497483252417763256
+      props_restroom_31: -2672472498762062570
+      props_restroom_32: -1979511410919178250
+      props_restroom_33: 139731803231341632
+      props_restroom_9: -1470868695825743949
+      sink_down: -8167466345825049900
+      sink_left: 239850001986336568
+      sink_right: 768287225424930039
+      sink_up: 6148733511316959154
+      stall_down: 8946571966669340341
+      stall_left: 1441026441655890706
+      stall_right: 8392429133267412014
+      stall_up: 2619865071062168135
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,3 +1,4 @@
+// using System.Numerics;
 using UnityEngine;
 
 public class EnemyVision : MonoBehaviour
@@ -7,10 +8,28 @@ public class EnemyVision : MonoBehaviour
     [SerializeField] private float viewAngle = 90f;
     [SerializeField] private LayerMask obstacleLayer;
 
+    private Collider2D playerCollider;
+
     public bool CanSeePlayer { get; private set; }
     public float ViewDistance => viewDistance;
     public float ViewAngle => viewAngle;
     public LayerMask ObstacleLayer => obstacleLayer;
+
+
+    // The point enemies look at
+    public Vector2 PlayerTargetPoint
+    {
+        get
+        {
+            if (playerCollider != null)
+            {
+                // players feet
+                return playerCollider.bounds.center;
+            }
+            // fallback
+            return player.position;
+        }
+    }
 
 
     private void Start()
@@ -25,16 +44,21 @@ public class EnemyVision : MonoBehaviour
                 player = playerObject.transform;
             }
         }
+
+        if (player != null)
+        {
+            playerCollider = player.GetComponent<Collider2D>();
+        }
     }
 
     private void Update()
     {
-        if (player == null)
+        if (player == null ||isDistracted)
         {
             CanSeePlayer = false;
             return;
         }
-        Vector2 directionToPlayer = player.position - transform.position;
+        Vector2 directionToPlayer = PlayerTargetPoint - (Vector2)transform.position;
 
         float distance = directionToPlayer.magnitude;
 
@@ -55,7 +79,7 @@ public class EnemyVision : MonoBehaviour
 
         Debug.DrawLine(
             transform.position,
-            player.position,
+            PlayerTargetPoint,
             detected ? Color.green : Color.red
         );
 
@@ -64,7 +88,25 @@ public class EnemyVision : MonoBehaviour
             CanSeePlayer = detected;
             Debug.Log("Player detected: " + CanSeePlayer);
         }
-        
-        Debug.Log($"dist {distance:F1}/{viewDistance}  angle {angle:F1}/{viewAngle / 2f}  blocked {blocked}");
+
     }
+
+    private bool isDistracted;
+
+    
+    public void setDistracted(bool distracted)
+    {
+        isDistracted = distracted;
+
+        if (distracted)
+            CanSeePlayer = false;
+
+        MeshRenderer coneRenderer = GetComponent<MeshRenderer>();
+        
+        if (coneRenderer != null)
+        {
+            coneRenderer.enabled = !distracted;
+        }
+    }
+
 }

@@ -1,3 +1,4 @@
+using System.IO;
 using UnityEngine;
 using UnityEngine.AI;
 
@@ -8,7 +9,8 @@ public class EnemyAI : MonoBehaviour
     {
         Patrol,
         Chase,
-        Search
+        Search,
+        Distracted
     }
 
     public enum LookAround
@@ -29,6 +31,8 @@ public class EnemyAI : MonoBehaviour
         public LookAround lookAround;
     }
 
+    [Header("References")]
+    [SerializeField] private Transform eyes;
 
     [Header("Patrol")]
     public PatrolStop[] patrolStops;
@@ -40,6 +44,9 @@ public class EnemyAI : MonoBehaviour
     [Header("Stationary")]
     public bool isStationary = false;
     public LookAround stationaryLookAround = LookAround.LeftToRight;
+
+    [Header("Camera")]
+    public bool isCamera = false;
 
     [Min(0.1f)]
     public float stationaryLookTime = 4f;
@@ -61,6 +68,7 @@ public class EnemyAI : MonoBehaviour
     [Header("Debug")]
     [SerializeField] private State state = State.Patrol;
 
+    private Animator animator;
 
     private NavMeshAgent agent;
     private EnemyVision vision;
@@ -85,18 +93,20 @@ public class EnemyAI : MonoBehaviour
 
     void Start()
     {
+        animator = GetComponent<Animator>();
 
         agent = GetComponent<NavMeshAgent>();
         agent.updateRotation = false;
         agent.updateUpAxis = false;
 
-        // agent.SetDestination(patrolStops[currentPointIndex].point.position);
+
         startPosition = transform.position;
-        startAngle = transform.eulerAngles.z;
 
         patrolSpeed = agent.speed;
 
         vision = GetComponentInChildren<EnemyVision>();
+        if (eyes == null) eyes = vision.transform;
+        startAngle = eyes.eulerAngles.z;
 
         GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
         player = playerObject.transform;
@@ -107,6 +117,13 @@ public class EnemyAI : MonoBehaviour
 
     void Update()
     {
+        if (state == State.Distracted)
+        {
+            updateDistraction();
+            RotateTowardsMovement();
+            return;
+        }
+
         bool CanSeePlayer = vision != null && vision.CanSeePlayer;
 
         if (CanSeePlayer && state != State.Chase)
@@ -129,7 +146,30 @@ public class EnemyAI : MonoBehaviour
                 break;
         }
         RotateTowardsMovement();
+    }
 
+    void LateUpdate()
+    {
+        UpdateAnimation();
+    }
+
+    void UpdateAnimation()
+    {
+        if (animator == null)
+        {
+            return;
+        }
+
+        bool isWalking = agent.velocity.sqrMagnitude > 0.01f;
+        Vector2 lookDirection = eyes.up;
+
+        animator.SetBool("isWalking", isWalking);
+
+        animator.SetFloat("InputX", lookDirection.x);
+        animator.SetFloat("InputY", lookDirection.y);
+
+        animator.SetFloat("LastInputX", lookDirection.x);
+        animator.SetFloat("LastInputY", lookDirection.y);
     }
 
     void ChangeState(State newState)
@@ -141,7 +181,7 @@ public class EnemyAI : MonoBehaviour
         {
             case State.Patrol:
                 agent.speed = patrolSpeed;
-                // agent.SetDestination(patrolStops[currentPointIndex].point.position);
+
                 GoToCurrentPoint();
                 break;
 
@@ -188,7 +228,7 @@ public class EnemyAI : MonoBehaviour
                 isWaiting = true;
                 waitTimer = waitTime;
                 waitDuration = waitTime;
-                arrivalAngle = transform.eulerAngles.z;
+                arrivalAngle = eyes.eulerAngles.z;
             }
             else
             {
@@ -225,10 +265,10 @@ public class EnemyAI : MonoBehaviour
             Quaternion facingRotation = Quaternion.Euler(0f, 0f, facingAngle);
 
             // Turn on the spot until he faces the current direction
-            if (Quaternion.Angle(transform.rotation, facingRotation) > 0.5f)
+            if (Quaternion.Angle(eyes.rotation, facingRotation) > 0.5f)
             {
-                transform.rotation = Quaternion.RotateTowards(
-                    transform.rotation,
+                eyes.rotation = Quaternion.RotateTowards(
+                    eyes.rotation,
                     facingRotation,
                     stationaryTurnSpeed * Time.deltaTime
                 );
@@ -320,7 +360,7 @@ public class EnemyAI : MonoBehaviour
 
         float angle = arrivalAngle + sweep * lookAngle * direction;
 
-        transform.rotation = Quaternion.Euler(0f, 0f, angle);
+        eyes.rotation = Quaternion.Euler(0f, 0f, angle);
     }
 
     void UpdateChase(bool CanSeePlayer)
@@ -378,8 +418,8 @@ public class EnemyAI : MonoBehaviour
         Quaternion targetRotation = Quaternion.Euler(0f, 0f, angle);
 
         // Uses the Angular Speed from the Nav Mesh Agent (degrees per second)
-        transform.rotation = Quaternion.RotateTowards(
-            transform.rotation, // Where we're facing now
+        eyes.rotation = Quaternion.RotateTowards(
+            eyes.rotation, // Where we're facing now
             targetRotation, // Where we want to face
             agent.angularSpeed * Time.deltaTime // Max degrees to turn this frame
         );
@@ -394,5 +434,84 @@ public class EnemyAI : MonoBehaviour
 
         GameManager.instance.gameOver();
     }
+
+
+
+
+
+    private GameObject distractionToken;
+    private float distractionTimeLeft;
+    [SerializeField] private float tokenDetectionRange = 5f;
+
+
+    public bool tryDistract(GameObject token)
+    {
+        //Is enemy AI enabled and ready to move, and if enemy is already going to a token
+        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh || state == State.Distracted)
+            return false;
+
+
+        float distanceToToken = Vector2.Distance(transform.position, token.transform.position);
+
+        if (distanceToToken > tokenDetectionRange)
+            return false;
+
+
+        //is there a walkable spot within 0.75 units of the token
+        if (!NavMesh.SamplePosition(token.transform.position, out NavMeshHit hit,
+                0.75f, agent.areaMask))
+            return false;
+
+        NavMeshPath path = new NavMeshPath();
+
+        //Can the enemy reach the spot all the way
+        if (!agent.CalculatePath(hit.position, path) ||
+            path.status != NavMeshPathStatus.PathComplete)
+            return false;
+
+        //Did the agent accept the route
+        if (!agent.SetPath(path))
+            return false;
+
+
+
+
+
+        distractionToken = token;
+        distractionTimeLeft = 5f; //Waits at token for 5 sec
+        state = State.Distracted;
+        agent.speed = chaseSpeed;
+        agent.isStopped = false;
+
+        if (vision != null)
+        {
+            vision.setDistracted(true); //cannot see player anymore
+        }
+        return true;
+    }
+
+    private void updateDistraction()
+    {
+        if (!agent.isStopped)
+        {
+            if (!HasArrived()) return;
+
+            agent.isStopped = true;
+        }
+
+        distractionTimeLeft -= Time.deltaTime;
+
+        if (distractionTimeLeft > 0) return;
+
+        Destroy(distractionToken);
+        agent.isStopped = false;
+
+        if (vision != null)
+        {
+            vision.setDistracted(false);
+        }
+        ChangeState(State.Patrol);
+    }
+
 
 }

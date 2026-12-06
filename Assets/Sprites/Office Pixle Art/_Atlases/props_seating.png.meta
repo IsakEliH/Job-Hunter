@@ -1,0 +1,863 @@
+fileFormatVersion: 2
+guid: ff789cd7c57cdad4ebbb1b4b02a64db2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2258324206129994050
+    second: props_seating_0
+  - first:
+      213: -1681892814939865250
+    second: props_seating_1
+  - first:
+      213: 2473846810979109282
+    second: props_seating_2
+  - first:
+      213: -1714999221721296345
+    second: props_seating_3
+  - first:
+      213: 6806666065566025758
+    second: props_seating_4
+  - first:
+      213: -7800392339815390287
+    second: props_seating_5
+  - first:
+      213: 355814097036913892
+    second: props_seating_6
+  - first:
+      213: -4670980955143046356
+    second: props_seating_7
+  - first:
+      213: 5865887156843946840
+    second: props_seating_8
+  - first:
+      213: 8883146567491128915
+    second: props_seating_9
+  - first:
+      213: -7759760490888331430
+    second: props_seating_10
+  - first:
+      213: 2375931668677197084
+    second: props_seating_11
+  - first:
+      213: -5250907757922864110
+    second: props_seating_12
+  - first:
+      213: 652810095985978613
+    second: props_seating_13
+  - first:
+      213: -2505512038778726419
+    second: props_seating_14
+  - first:
+      213: 2074601389296877205
+    second: props_seating_15
+  - first:
+      213: -2941329496675176945
+    second: props_seating_16
+  - first:
+      213: 8465204648613004194
+    second: props_seating_17
+  - first:
+      213: -1377836353264314689
+    second: props_seating_18
+  - first:
+      213: -7757856050805241002
+    second: props_seating_19
+  - first:
+      213: 2064661806578369421
+    second: props_seating_20
+  - first:
+      213: 7039715918974546299
+    second: props_seating_21
+  - first:
+      213: -7033134650475361833
+    second: props_seating_22
+  - first:
+      213: 7290447821931992073
+    second: props_seating_23
+  - first:
+      213: -6041997581502388340
+    second: props_seating_24
+  - first:
+      213: -1119644432703896384
+    second: props_seating_25
+  - first:
+      213: 8049655626450241868
+    second: props_seating_26
+  - first:
+      213: -673464745356186109
+    second: props_seating_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sofa_right
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 86
+        width: 30
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f3a375567b8a8e0800000000000000
+      internalID: -1681892814939865250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 89
+        width: 26
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9842d419ed45220800000000000000
+      internalID: 2473846810979109282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 89
+        width: 26
+        height: 83
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7221b375b491338e0800000000000000
+      internalID: -1714999221721296345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairBrown_up
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 112
+        width: 32
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18c4ce29b2267e50800000000000000
+      internalID: 6806666065566025758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairBrown_right
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 114
+        width: 30
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b320a4ce707fb390800000000000000
+      internalID: -7800392339815390287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairBrown_left
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 114
+        width: 30
+        height: 58
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec26fb390b10f400800000000000000
+      internalID: 355814097036913892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairGray_up
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 116
+        width: 32
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b7518b1975d2fb0800000000000000
+      internalID: -4670980955143046356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairYellow_right
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 118
+        width: 30
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853a5345a41d76150800000000000000
+      internalID: 5865887156843946840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairYellow_left
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 118
+        width: 30
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e0a0bfcb6474b70800000000000000
+      internalID: 8883146567491128915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairGray_right
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 119
+        width: 31
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f7d7e42facf4490800000000000000
+      internalID: -7759760490888331430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairGray_left
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 119
+        width: 31
+        height: 53
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1dfa12b34109f020800000000000000
+      internalID: 2375931668677197084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairYellow_up
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 122
+        width: 34
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2143aa4f6370127b0800000000000000
+      internalID: -5250907757922864110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sofa_up
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 122
+        width: 66
+        height: 50
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fc6805d25f3f0900800000000000000
+      internalID: 652810095985978613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_14
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 35
+        width: 26
+        height: 48
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de711245312aa3dd0800000000000000
+      internalID: -2505512038778726419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 36
+        width: 27
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e729bc8f67acc10800000000000000
+      internalID: 2074601389296877205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 36
+        width: 27
+        height: 47
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e2c47186c4e27d0800000000000000
+      internalID: -2941329496675176945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_17
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 38
+        width: 64
+        height: 45
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3409ff6c27a7570800000000000000
+      internalID: 8465204648613004194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairYellow_down
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 40
+        width: 34
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb69f050321f0ece0800000000000000
+      internalID: -1377836353264314689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sofa_down
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 40
+        width: 66
+        height: 43
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b8321560f865490800000000000000
+      internalID: -7757856050805241002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairBrown_down
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 41
+        width: 32
+        height: 42
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d838b6a59f627ac10800000000000000
+      internalID: 2064661806578369421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairWood_up
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 42
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71f32e845812b160800000000000000
+      internalID: 7039715918974546299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairWood_right
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 42
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d9ccec6c49456e90800000000000000
+      internalID: -7033134650475361833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairWood_left
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 42
+        width: 22
+        height: 41
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904d6c7eaafdc2560800000000000000
+      internalID: 7290447821931992073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairGray_down
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 43
+        width: 32
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87e7c42633862ca0800000000000000
+      internalID: -6041997581502388340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_25
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 44
+        width: 26
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4c0f112593670f0800000000000000
+      internalID: -1119644432703896384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_seating_26
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 44
+        width: 64
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c498ac2b42f16bf60800000000000000
+      internalID: 8049655626450241868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: chairWood_down
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 22
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30eab4cd16f57a6f0800000000000000
+      internalID: -673464745356186109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sofa_left
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 86
+        width: 30
+        height: 86
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c7a5cd11356e34b980cf78c9b97946
+      internalID: -1736486155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c932823cefa3cbb49af36b62446cd092
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      chairBrown_down: 2064661806578369421
+      chairBrown_left: 355814097036913892
+      chairBrown_right: -7800392339815390287
+      chairBrown_up: 6806666065566025758
+      chairGray_down: -6041997581502388340
+      chairGray_left: 2375931668677197084
+      chairGray_p: 5865887156843946840
+      chairGray_right: -7759760490888331430
+      chairGray_up: -4670980955143046356
+      chairWood_down: -673464745356186109
+      chairWood_left: 7290447821931992073
+      chairWood_right: -7033134650475361833
+      chairWood_up: 7039715918974546299
+      chairYellow_down: -1377836353264314689
+      chairYellow_left: 8883146567491128915
+      chairYellow_right: 5865887156843946840
+      chairYellow_up: -5250907757922864110
+      props_seating_14: -2505512038778726419
+      props_seating_15: 2074601389296877205
+      props_seating_16: -2941329496675176945
+      props_seating_17: 8465204648613004194
+      props_seating_2: 2473846810979109282
+      props_seating_25: -1119644432703896384
+      props_seating_26: 8049655626450241868
+      props_seating_3: -1714999221721296345
+      sofa_down: -7757856050805241002
+      sofa_left: -1736486155
+      sofa_right: -1681892814939865250
+      sofa_up: 652810095985978613
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

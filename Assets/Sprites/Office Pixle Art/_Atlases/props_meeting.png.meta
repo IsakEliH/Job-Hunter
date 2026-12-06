@@ -1,0 +1,758 @@
+fileFormatVersion: 2
+guid: 1c47acda045707f46b19798fac0bf1d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5809728097555857775
+    second: props_meeting_0
+  - first:
+      213: -8700168834922638463
+    second: props_meeting_1
+  - first:
+      213: -7944399745445126553
+    second: props_meeting_2
+  - first:
+      213: -8051540267972824558
+    second: props_meeting_3
+  - first:
+      213: -3822124720436264101
+    second: props_meeting_4
+  - first:
+      213: 9181714240109139106
+    second: props_meeting_5
+  - first:
+      213: -4348786932852315911
+    second: props_meeting_6
+  - first:
+      213: -1011494033161786351
+    second: props_meeting_7
+  - first:
+      213: -2446159688622631074
+    second: props_meeting_8
+  - first:
+      213: 5221768688597767057
+    second: props_meeting_9
+  - first:
+      213: -6100239323212519010
+    second: props_meeting_10
+  - first:
+      213: 8037267772127276409
+    second: props_meeting_11
+  - first:
+      213: 329755356663607658
+    second: props_meeting_12
+  - first:
+      213: 201918893337622664
+    second: props_meeting_13
+  - first:
+      213: -3123211803987702427
+    second: props_meeting_14
+  - first:
+      213: 6492271248952780907
+    second: props_meeting_15
+  - first:
+      213: -5041089463411665634
+    second: props_meeting_16
+  - first:
+      213: 2772023453131193549
+    second: props_meeting_17
+  - first:
+      213: -8921580898212305901
+    second: props_meeting_18
+  - first:
+      213: -4334493471864240639
+    second: props_meeting_19
+  - first:
+      213: -6916105973109112446
+    second: props_meeting_20
+  - first:
+      213: -3686723398319621443
+    second: props_meeting_21
+  - first:
+      213: 8553117739574860613
+    second: props_meeting_22
+  - first:
+      213: 8719434355813427933
+    second: props_meeting_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: props_meeting_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 112
+        width: 66
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19eb3979313bf5fa0800000000000000
+      internalID: -5809728097555857775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 112
+        width: 66
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18313844a8ac24780800000000000000
+      internalID: -8700168834922638463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: largeTableRound_side
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 116
+        width: 58
+        height: 104
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e1a03d582dfb190800000000000000
+      internalID: -7944399745445126553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 120
+        width: 58
+        height: 100
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 212f9b009ce234090800000000000000
+      internalID: -8051540267972824558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteboard_left
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 129
+        width: 11
+        height: 91
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53482731d515fac0800000000000000
+      internalID: -3822124720436264101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteboard_right
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 129
+        width: 11
+        height: 91
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4d9de54700c6f70800000000000000
+      internalID: 9181714240109139106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_6
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 129
+        width: 6
+        height: 91
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f82a7f435106a3c0800000000000000
+      internalID: -4348786932852315911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_7
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 129
+        width: 6
+        height: 91
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ce6f4398376f1f0800000000000000
+      internalID: -1011494033161786351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_8
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 132
+        width: 8
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5794c739be7d0ed0800000000000000
+      internalID: -2446159688622631074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_9
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 132
+        width: 7
+        height: 88
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1939027c4f2777840800000000000000
+      internalID: 5221768688597767057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_10
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 146
+        width: 98
+        height: 74
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e996c0fe7a8975ba0800000000000000
+      internalID: -6100239323212519010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_11
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 35
+        width: 98
+        height: 74
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d675a947c1a8f60800000000000000
+      internalID: 8037267772127276409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: largeTableRound_up
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 47
+        width: 98
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6177b0ffb6839400800000000000000
+      internalID: 329755356663607658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_13
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 47
+        width: 98
+        height: 62
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88834d6e92c5dc200800000000000000
+      internalID: 201918893337622664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_14
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 53
+        width: 26
+        height: 56
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d8109696f18a4d0800000000000000
+      internalID: -3123211803987702427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_15
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 54
+        width: 28
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68ef4bad4e291a50800000000000000
+      internalID: 6492271248952780907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_16
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 54
+        width: 28
+        height: 55
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15126487d37a0ab0800000000000000
+      internalID: -5041089463411665634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteboard_up
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 73
+        width: 66
+        height: 36
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccbfe0d4a4387620800000000000000
+      internalID: 2772023453131193549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_18
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 74
+        width: 26
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314252f017d203480800000000000000
+      internalID: -8921580898212305901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whiteboard_down
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 66
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10648480729c8d3c0800000000000000
+      internalID: -4334493471864240639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pinboardWall
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1
+        width: 66
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281cfd3b24e0500a0800000000000000
+      internalID: -6916105973109112446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_21
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1
+        width: 66
+        height: 31
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbab9023a9026dcc0800000000000000
+      internalID: -3686723398319621443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_22
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 3
+        width: 68
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b937d8447c2b670800000000000000
+      internalID: 8553117739574860613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: props_meeting_23
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 3
+        width: 68
+        height: 29
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddaa89c5957a10970800000000000000
+      internalID: 8719434355813427933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d6ffadc2d8a4bda48b6086ba1eda6230
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      largeTableRound_side: -7944399745445126553
+      largeTableRound_up: 329755356663607658
+      pinboardWall: -6916105973109112446
+      props_meeting_0: -5809728097555857775
+      props_meeting_1: -8700168834922638463
+      props_meeting_10: -6100239323212519010
+      props_meeting_11: 8037267772127276409
+      props_meeting_13: 201918893337622664
+      props_meeting_14: -3123211803987702427
+      props_meeting_15: 6492271248952780907
+      props_meeting_16: -5041089463411665634
+      props_meeting_18: -8921580898212305901
+      props_meeting_21: -3686723398319621443
+      props_meeting_22: 8553117739574860613
+      props_meeting_23: 8719434355813427933
+      props_meeting_3: -8051540267972824558
+      props_meeting_6: -4348786932852315911
+      props_meeting_7: -1011494033161786351
+      props_meeting_8: -2446159688622631074
+      props_meeting_9: 5221768688597767057
+      whiteboard_down: -4334493471864240639
+      whiteboard_left: -3822124720436264101
+      whiteboard_right: 9181714240109139106
+      whiteboard_up: 2772023453131193549
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
