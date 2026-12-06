@@ -5,12 +5,12 @@ using UnityEngine.InputSystem;
 
 public class Elevator : MonoBehaviour
 {
+    [SerializeField] private Sprite openElevator;
+
     [SerializeField] private InteractionBubble requirements;
     [SerializeField] private InteractionBubble enterElevator;
 
     [SerializeField] private KeycardPickup[] requiredKey;
-
-    
 
     private bool playerInArea;
 
@@ -40,6 +40,11 @@ public class Elevator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (HasAllKeys())
+        {
+            gameObject.GetComponent<SpriteRenderer>().sprite = openElevator;
+        }
+
         if (HasAllKeys() && playerInArea && Keyboard.current.eKey.isPressed)
         {
             levelComplete();

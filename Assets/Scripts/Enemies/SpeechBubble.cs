@@ -31,8 +31,7 @@ public class SpeechBubble : MonoBehaviour
 
         backgroundSpriteRender.transform.localPosition = new Vector3((backgroundSpriteRender.size.x / 2f) - 0.13f, 0f);
 
-        Destroy(backgroundSpriteRender, 5f);
-        Destroy(textMeshPro, 5f);
+        Destroy(gameObject, 5f);
 
     }
 }
