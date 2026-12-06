@@ -99,19 +99,3 @@ public class PlayerMovement : MonoBehaviour
     }
 }
 
-    // void FixedUpdate()
-    // {
-    //     animator.SetBool("isWalking", true);
-
-    //     if (context.canceled)
-    //     {
-    //         animator.SetBool("isBool", false);
-    //         animator.SetFloat("LastInputX", moveInput.x);
-    //         animator.SetFloat("LastInputY", moveInput.y);
-    //     }
-
-    //     rb.linearVelocity = moveInput * currentSpeed;
-
-    //     animator.SetFloat("InputX", moveInput.x);
-    //     animator.SetFloat("InputY", moveInput.y);
-    // }

@@ -68,6 +68,7 @@ public class EnemyAI : MonoBehaviour
     [Header("Debug")]
     [SerializeField] private State state = State.Patrol;
 
+    private Animator animator;
 
     private NavMeshAgent agent;
     private EnemyVision vision;
@@ -92,6 +93,7 @@ public class EnemyAI : MonoBehaviour
 
     void Start()
     {
+        animator = GetComponent<Animator>();
 
         agent = GetComponent<NavMeshAgent>();
         agent.updateRotation = false;
@@ -144,8 +146,30 @@ public class EnemyAI : MonoBehaviour
                 break;
         }
         RotateTowardsMovement();
+    }
 
+    void LateUpdate()
+    {
+        UpdateAnimation();
+    }
 
+    void UpdateAnimation()
+    {
+        if (animator == null)
+        {
+            return;
+        }
+
+        bool isWalking = agent.velocity.sqrMagnitude > 0.01f;
+        Vector2 lookDirection = eyes.up;
+
+        animator.SetBool("isWalking", isWalking);
+
+        animator.SetFloat("InputX", lookDirection.x);
+        animator.SetFloat("InputY", lookDirection.y);
+
+        animator.SetFloat("LastInputX", lookDirection.x);
+        animator.SetFloat("LastInputY", lookDirection.y);
     }
 
     void ChangeState(State newState)
