@@ -44,6 +44,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d72c8d425ec1da24bac62ebc6c2444d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  elevator: {fileID: 0}
+  enemyVision: {fileID: 0}
+  timeAllowedInCone: 1
   isGameRunning: 0
   isGameOver: 0
   isPaused: 0
