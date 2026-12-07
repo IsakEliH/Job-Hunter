@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5960401362716441574}
   - component: {fileID: 1649437418574836360}
   - component: {fileID: 7237652215054092510}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: cubbard_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1867893298047620709}
   - component: {fileID: 1546211618520305418}
   - component: {fileID: 7228861149708586765}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: sofa_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}

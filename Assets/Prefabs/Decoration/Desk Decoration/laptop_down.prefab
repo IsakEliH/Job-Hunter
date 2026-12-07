@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8477574097386513470}
   - component: {fileID: 4053817963669701670}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: laptop_down
   m_TagString: Untagged
   m_Icon: {fileID: 0}

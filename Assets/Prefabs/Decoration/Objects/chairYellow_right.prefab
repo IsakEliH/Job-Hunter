@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 514274006317111550}
   - component: {fileID: 5895600032551635745}
   - component: {fileID: -5591984848554873039}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: chairYellow_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
