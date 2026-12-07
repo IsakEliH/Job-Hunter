@@ -16632,14 +16632,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 4015206941630090341, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
-      propertyPath: m_text
-      value: 2 Keys Required
-      objectReference: {fileID: 0}
-    - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
-      propertyPath: requiredKey.Array.size
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: 'requiredKey.Array.data[0]'
       value: 
