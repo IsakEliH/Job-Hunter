@@ -586,7 +586,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2064102693880010924, guid: e26280a623e141a4f81f0edbdbe066a5, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_StringArgument
-      value: Main
+      value: Level_1
       objectReference: {fileID: 0}
     - target: {fileID: 2064102693880010924, guid: e26280a623e141a4f81f0edbdbe066a5, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
