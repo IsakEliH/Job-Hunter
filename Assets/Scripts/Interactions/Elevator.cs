@@ -33,9 +33,12 @@ public class Elevator : MonoBehaviour
     {
         int keyCount = requiredKey.Length;
         string message = $"{keyCount} keys required";
+
         if (keyCount == 1) message = $"{keyCount} key required";
+
         requirements.Setup(message);
         enterElevator.Setup("E: Enter elevator");
+
         requirements.gameObject.SetActive(false);
         enterElevator.gameObject.SetActive(false);
     }
@@ -67,6 +70,7 @@ public class Elevator : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D collision)
     {
+        playerInArea = false;
         enterElevator.gameObject.SetActive(false);
         requirements.gameObject.SetActive(false);
     }
