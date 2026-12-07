@@ -51,7 +51,6 @@ public class EnemyDialog : MonoBehaviour
     void setTimer()
     {
         timer = Random.Range(minTime, maxTime);
-        Debug.Log("Time: " + timer);
     }
 
     void speechIndex()
