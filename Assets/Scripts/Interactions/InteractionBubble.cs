@@ -15,7 +15,8 @@ public class InteractionBubble : MonoBehaviour
         backgroundSpriteRender = transform.Find("Background").GetComponent<SpriteRenderer>();
         textMeshPro = transform.Find("Text").GetComponent<TextMeshPro>();
 
-        textMeshPro.sortingOrder = 10;
+        textMeshPro.sortingOrder = 33;
+        textMeshPro.sortingLayerID = default;
     }
 
 

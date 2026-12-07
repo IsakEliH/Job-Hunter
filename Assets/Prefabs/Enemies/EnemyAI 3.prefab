@@ -77,9 +77,9 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -463938017
-  m_SortingLayer: 1
-  m_SortingOrder: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 30
   m_MaskInteraction: 0
   m_Sprite: {fileID: 5705703763813456154, guid: 4028c34029bdf5449b6c17e7ded83894, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -174,7 +174,7 @@ MeshRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -463938017
-  m_SortingLayer: 1
+  m_SortingLayer: -1
   m_SortingOrder: 3
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
@@ -305,7 +305,7 @@ Transform:
   m_GameObject: {fileID: 2397585865898990731}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 17.58844, y: -5.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
@@ -408,11 +408,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   eyes: {fileID: 0}
-  patrolStops: []
+  patrolStops:
+  - point: {fileID: 0}
+    waitTime: 0
+    lookAround: 0
+  - point: {fileID: 0}
+    waitTime: 0
+    lookAround: 0
+  - point: {fileID: 0}
+    waitTime: 0
+    lookAround: 0
+  - point: {fileID: 0}
+    waitTime: 0
+    lookAround: 0
   lookAngle: 60
   isStationary: 0
   stationaryLookAround: 1
-  isCamera: 0
   stationaryLookTime: 4
   stationaryDelay: 2
   stationaryFacings:
@@ -700,3 +711,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VisionConeRenderer
   resolution: 60
+  searchColor: {r: 1, g: 0.65, b: 0.1, a: 0.25}
+  chaseColor: {r: 1, g: 0.2, b: 0.2, a: 0.25}
