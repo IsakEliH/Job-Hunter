@@ -29,7 +29,6 @@ public class EnemyDialog : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Debug.Log("Dialog disabled by:\n" + System.Environment.StackTrace);
         listLength = listPrompts.Count - 1;
         setTimer();
     }
