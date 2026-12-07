@@ -5,8 +5,10 @@ using UnityEngine.InputSystem;
 
 public class Elevator : MonoBehaviour
 {
-    [SerializeField] private TMP_Text requirements;
-    [SerializeField] private TMP_Text enterElevator;
+    [SerializeField] private Sprite openElevator;
+
+    [SerializeField] private InteractionBubble requirements;
+    [SerializeField] private InteractionBubble enterElevator;
 
     [SerializeField] private KeycardPickup[] requiredKey;
 
@@ -26,6 +28,11 @@ public class Elevator : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        int keyCount = requiredKey.Length;
+        string message = $"{keyCount} keys required";
+        if (keyCount == 1) message = $"{keyCount} key required";
+        requirements.Setup(message);
+        enterElevator.Setup("E: Enter elevator");
         requirements.gameObject.SetActive(false);
         enterElevator.gameObject.SetActive(false);
     }
@@ -33,6 +40,11 @@ public class Elevator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (HasAllKeys())
+        {
+            gameObject.GetComponent<SpriteRenderer>().sprite = openElevator;
+        }
+
         if (HasAllKeys() && playerInArea && Keyboard.current.eKey.isPressed)
         {
             levelComplete();

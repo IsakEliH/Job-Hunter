@@ -1,0 +1,1101 @@
+fileFormatVersion: 2
+guid: 8c5438653ccdf6c428231a6425e2933e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3707047318679968292
+    second: Four-Direction Seated Office Worker Sprites_0
+  - first:
+      213: -3854985015784826196
+    second: Four-Direction Seated Office Worker Sprites_1
+  - first:
+      213: -4961334982884904197
+    second: Four-Direction Seated Office Worker Sprites_2
+  - first:
+      213: -104359814553745973
+    second: Four-Direction Seated Office Worker Sprites_3
+  - first:
+      213: 1167768030497544304
+    second: Four-Direction Seated Office Worker Sprites_4
+  - first:
+      213: 1753276866521114073
+    second: Four-Direction Seated Office Worker Sprites_5
+  - first:
+      213: 7682414786661075247
+    second: Four-Direction Seated Office Worker Sprites_6
+  - first:
+      213: -4255983329647254333
+    second: Four-Direction Seated Office Worker Sprites_7
+  - first:
+      213: -197807965030130486
+    second: Four-Direction Seated Office Worker Sprites_8
+  - first:
+      213: -9059486872327820089
+    second: Four-Direction Seated Office Worker Sprites_9
+  - first:
+      213: -7228378699878441842
+    second: Four-Direction Seated Office Worker Sprites_10
+  - first:
+      213: -1740956645256901796
+    second: Four-Direction Seated Office Worker Sprites_11
+  - first:
+      213: 8797637873393278604
+    second: Four-Direction Seated Office Worker Sprites_12
+  - first:
+      213: -4583533215211452499
+    second: Four-Direction Seated Office Worker Sprites_13
+  - first:
+      213: 5189468221291524259
+    second: Four-Direction Seated Office Worker Sprites_14
+  - first:
+      213: 3337957193927089808
+    second: Four-Direction Seated Office Worker Sprites_15
+  - first:
+      213: -7630520875026290588
+    second: Four-Direction Seated Office Worker Sprites_16
+  - first:
+      213: -8181017175940530571
+    second: Four-Direction Seated Office Worker Sprites_17
+  - first:
+      213: 485626989626471705
+    second: Four-Direction Seated Office Worker Sprites_18
+  - first:
+      213: -2519548840623627067
+    second: Four-Direction Seated Office Worker Sprites_19
+  - first:
+      213: 2785364788917504137
+    second: Four-Direction Seated Office Worker Sprites_20
+  - first:
+      213: 3936941435117829314
+    second: Four-Direction Seated Office Worker Sprites_21
+  - first:
+      213: 8939860183775406535
+    second: Four-Direction Seated Office Worker Sprites_22
+  - first:
+      213: 6235382468235110859
+    second: Four-Direction Seated Office Worker Sprites_23
+  - first:
+      213: 6474446840349028306
+    second: Four-Direction Seated Office Worker Sprites_24
+  - first:
+      213: 3194060509110792031
+    second: Four-Direction Seated Office Worker Sprites_25
+  - first:
+      213: -8477079906303776569
+    second: Four-Direction Seated Office Worker Sprites_26
+  - first:
+      213: 6033851794774979978
+    second: Four-Direction Seated Office Worker Sprites_27
+  - first:
+      213: -6863881993537659258
+    second: Four-Direction Seated Office Worker Sprites_28
+  - first:
+      213: 2840716890496531868
+    second: Four-Direction Seated Office Worker Sprites_29
+  - first:
+      213: 6465298155971716129
+    second: Four-Direction Seated Office Worker Sprites_30
+  - first:
+      213: -8632114287715623967
+    second: Four-Direction Seated Office Worker Sprites_31
+  - first:
+      213: -5423204239287471879
+    second: Four-Direction Seated Office Worker Sprites_32
+  - first:
+      213: -7051282239995366406
+    second: Four-Direction Seated Office Worker Sprites_33
+  - first:
+      213: -6666519484860179950
+    second: Four-Direction Seated Office Worker Sprites_34
+  - first:
+      213: 3731614315508007809
+    second: Four-Direction Seated Office Worker Sprites_35
+  - first:
+      213: 8822379869549842881
+    second: Four-Direction Seated Office Worker Sprites_36
+  - first:
+      213: 4877383995034541535
+    second: Four-Direction Seated Office Worker Sprites_37
+  - first:
+      213: 3808311003211082854
+    second: Four-Direction Seated Office Worker Sprites_38
+  - first:
+      213: 4301909022799653946
+    second: Four-Direction Seated Office Worker Sprites_39
+  - first:
+      213: 1266405221666557674
+    second: Four-Direction Seated Office Worker Sprites_40
+  - first:
+      213: 5285347355587341435
+    second: Four-Direction Seated Office Worker Sprites_41
+  - first:
+      213: 5533345767372784842
+    second: Four-Direction Seated Office Worker Sprites_42
+  - first:
+      213: 4168814543634181728
+    second: Four-Direction Seated Office Worker Sprites_43
+  - first:
+      213: -605449532771408386
+    second: Four-Direction Seated Office Worker Sprites_44
+  - first:
+      213: -6298821244499618807
+    second: Four-Direction Seated Office Worker Sprites_45
+  - first:
+      213: -54025888287671358
+    second: Four-Direction Seated Office Worker Sprites_46
+  - first:
+      213: 2988445761547767470
+    second: Four-Direction Seated Office Worker Sprites_47
+  - first:
+      213: 7141183636026707966
+    second: Four-Direction Seated Office Worker Sprites_48
+  - first:
+      213: -6334680927407319541
+    second: Four-Direction Seated Office Worker Sprites_49
+  - first:
+      213: 4254907216394927624
+    second: Four-Direction Seated Office Worker Sprites_50
+  - first:
+      213: -185050148564098641
+    second: Four-Direction Seated Office Worker Sprites_51
+  - first:
+      213: 6357507427178249631
+    second: Four-Direction Seated Office Worker Sprites_52
+  - first:
+      213: -6298111960911771348
+    second: Four-Direction Seated Office Worker Sprites_53
+  - first:
+      213: 3567843776539273651
+    second: Four-Direction Seated Office Worker Sprites_54
+  - first:
+      213: -6259515060603292604
+    second: Four-Direction Seated Office Worker Sprites_55
+  - first:
+      213: 2965049917398390570
+    second: Four-Direction Seated Office Worker Sprites_56
+  - first:
+      213: -4418461878059408854
+    second: Four-Direction Seated Office Worker Sprites_57
+  - first:
+      213: 1224774202324636710
+    second: Four-Direction Seated Office Worker Sprites_58
+  - first:
+      213: -6305918160794014894
+    second: Four-Direction Seated Office Worker Sprites_59
+  - first:
+      213: 8834355156134025090
+    second: Four-Direction Seated Office Worker Sprites_60
+  - first:
+      213: -888298165357360566
+    second: Four-Direction Seated Office Worker Sprites_61
+  - first:
+      213: 8710770067099861158
+    second: Four-Direction Seated Office Worker Sprites_62
+  - first:
+      213: -1348529538614849655
+    second: Four-Direction Seated Office Worker Sprites_63
+  - first:
+      213: 8987118937232287874
+    second: Four-Direction Seated Office Worker Sprites_64
+  - first:
+      213: 7331742705091069323
+    second: Four-Direction Seated Office Worker Sprites_65
+  - first:
+      213: 305899508623406144
+    second: Four-Direction Seated Office Worker Sprites_66
+  - first:
+      213: -7710973694727192536
+    second: Four-Direction Seated Office Worker Sprites_67
+  - first:
+      213: -6585041436887982518
+    second: Four-Direction Seated Office Worker Sprites_68
+  - first:
+      213: -2610319473199919983
+    second: Four-Direction Seated Office Worker Sprites_69
+  - first:
+      213: 5941409276371807095
+    second: Four-Direction Seated Office Worker Sprites_70
+  - first:
+      213: 3732089489577318818
+    second: Four-Direction Seated Office Worker Sprites_71
+  - first:
+      213: 7515640265028743086
+    second: Four-Direction Seated Office Worker Sprites_72
+  - first:
+      213: 1151060542338995183
+    second: Four-Direction Seated Office Worker Sprites_73
+  - first:
+      213: -1586840540038985380
+    second: Four-Direction Seated Office Worker Sprites_74
+  - first:
+      213: 1985265983108632787
+    second: Four-Direction Seated Office Worker Sprites_75
+  - first:
+      213: -5525167791073860060
+    second: Four-Direction Seated Office Worker Sprites_76
+  - first:
+      213: 7469433173816908480
+    second: Four-Direction Seated Office Worker Sprites_77
+  - first:
+      213: -7154141352040162425
+    second: Four-Direction Seated Office Worker Sprites_78
+  - first:
+      213: -3793783346005468791
+    second: Four-Direction Seated Office Worker Sprites_79
+  - first:
+      213: 6436869740420334533
+    second: Four-Direction Seated Office Worker Sprites_80
+  - first:
+      213: 3744336816540852003
+    second: Four-Direction Seated Office Worker Sprites_81
+  - first:
+      213: -1980071419400336375
+    second: Four-Direction Seated Office Worker Sprites_82
+  - first:
+      213: 1824355588322327031
+    second: Four-Direction Seated Office Worker Sprites_83
+  - first:
+      213: 5828467653427025340
+    second: Four-Direction Seated Office Worker Sprites_84
+  - first:
+      213: 2220564466146324002
+    second: Four-Direction Seated Office Worker Sprites_85
+  - first:
+      213: -7491914970556463975
+    second: Four-Direction Seated Office Worker Sprites_86
+  - first:
+      213: 4891152938392857436
+    second: Four-Direction Seated Office Worker Sprites_87
+  - first:
+      213: -3311066351836786281
+    second: Four-Direction Seated Office Worker Sprites_88
+  - first:
+      213: -1873542185256470321
+    second: Four-Direction Seated Office Worker Sprites_89
+  - first:
+      213: 4306185834198383458
+    second: Four-Direction Seated Office Worker Sprites_90
+  - first:
+      213: 1527284489663530552
+    second: Four-Direction Seated Office Worker Sprites_91
+  - first:
+      213: 2666479814890405504
+    second: Four-Direction Seated Office Worker Sprites_92
+  - first:
+      213: 6218175993365809322
+    second: Four-Direction Seated Office Worker Sprites_93
+  - first:
+      213: -8956609831888281413
+    second: Four-Direction Seated Office Worker Sprites_94
+  - first:
+      213: 2893717771411596643
+    second: Four-Direction Seated Office Worker Sprites_95
+  - first:
+      213: -8547175685883709104
+    second: Four-Direction Seated Office Worker Sprites_96
+  - first:
+      213: -2066535515405806074
+    second: Four-Direction Seated Office Worker Sprites_97
+  - first:
+      213: 7630802160477640596
+    second: Four-Direction Seated Office Worker Sprites_98
+  - first:
+      213: 4239232667821622180
+    second: Four-Direction Seated Office Worker Sprites_99
+  - first:
+      213: -2830414115412754626
+    second: Four-Direction Seated Office Worker Sprites_100
+  - first:
+      213: -3142719560580422559
+    second: Four-Direction Seated Office Worker Sprites_101
+  - first:
+      213: -6402045958083877034
+    second: Four-Direction Seated Office Worker Sprites_102
+  - first:
+      213: 925098127795264219
+    second: Four-Direction Seated Office Worker Sprites_103
+  - first:
+      213: -1387158003433427459
+    second: Four-Direction Seated Office Worker Sprites_104
+  - first:
+      213: 8905067732658334171
+    second: Four-Direction Seated Office Worker Sprites_105
+  - first:
+      213: 6798729831923456226
+    second: Four-Direction Seated Office Worker Sprites_106
+  - first:
+      213: -8333473353260844958
+    second: Four-Direction Seated Office Worker Sprites_107
+  - first:
+      213: 4580192712833939470
+    second: Four-Direction Seated Office Worker Sprites_108
+  - first:
+      213: -756036576603397525
+    second: Four-Direction Seated Office Worker Sprites_109
+  - first:
+      213: 3978725658765670301
+    second: Four-Direction Seated Office Worker Sprites_110
+  - first:
+      213: 1183984231040936581
+    second: Four-Direction Seated Office Worker Sprites_111
+  - first:
+      213: -5665012309320907929
+    second: Four-Direction Seated Office Worker Sprites_112
+  - first:
+      213: 4441214081088005447
+    second: Four-Direction Seated Office Worker Sprites_113
+  - first:
+      213: -59929687877004059
+    second: Four-Direction Seated Office Worker Sprites_114
+  - first:
+      213: 4582796402937034955
+    second: Four-Direction Seated Office Worker Sprites_115
+  - first:
+      213: -4667213427309907792
+    second: Four-Direction Seated Office Worker Sprites_116
+  - first:
+      213: -4249649507563454347
+    second: Four-Direction Seated Office Worker Sprites_117
+  - first:
+      213: -7545998698514870608
+    second: Four-Direction Seated Office Worker Sprites_118
+  - first:
+      213: 2263045551783926009
+    second: Four-Direction Seated Office Worker Sprites_119
+  - first:
+      213: -4050170250155128147
+    second: Four-Direction Seated Office Worker Sprites_120
+  - first:
+      213: -6418481213024320463
+    second: Four-Direction Seated Office Worker Sprites_121
+  - first:
+      213: -2979395091762628504
+    second: Four-Direction Seated Office Worker Sprites_122
+  - first:
+      213: 9131922415520255819
+    second: Four-Direction Seated Office Worker Sprites_123
+  - first:
+      213: -1274741166094658035
+    second: Four-Direction Seated Office Worker Sprites_124
+  - first:
+      213: 5384368782405562458
+    second: Four-Direction Seated Office Worker Sprites_125
+  - first:
+      213: -2691900116848909691
+    second: Four-Direction Seated Office Worker Sprites_126
+  - first:
+      213: -2982433654379098242
+    second: Four-Direction Seated Office Worker Sprites_127
+  - first:
+      213: -3889636317949334057
+    second: Four-Direction Seated Office Worker Sprites_128
+  - first:
+      213: 3634290002870464664
+    second: Four-Direction Seated Office Worker Sprites_129
+  - first:
+      213: -5692013599726588587
+    second: Four-Direction Seated Office Worker Sprites_130
+  - first:
+      213: 8755662717925484507
+    second: Four-Direction Seated Office Worker Sprites_131
+  - first:
+      213: -6344825109387456489
+    second: Four-Direction Seated Office Worker Sprites_132
+  - first:
+      213: -963407823373093194
+    second: Four-Direction Seated Office Worker Sprites_133
+  - first:
+      213: 6058915740790251925
+    second: Four-Direction Seated Office Worker Sprites_134
+  - first:
+      213: 7044650468365999462
+    second: Four-Direction Seated Office Worker Sprites_135
+  - first:
+      213: 9182842848090062279
+    second: Four-Direction Seated Office Worker Sprites_136
+  - first:
+      213: 4962732176453625147
+    second: Four-Direction Seated Office Worker Sprites_137
+  - first:
+      213: 7591326117537327959
+    second: Four-Direction Seated Office Worker Sprites_138
+  - first:
+      213: -6132798498569498289
+    second: Four-Direction Seated Office Worker Sprites_139
+  - first:
+      213: 6436286312716399164
+    second: Four-Direction Seated Office Worker Sprites_140
+  - first:
+      213: 7930063070744741886
+    second: Four-Direction Seated Office Worker Sprites_141
+  - first:
+      213: -6459546937727082116
+    second: Four-Direction Seated Office Worker Sprites_142
+  - first:
+      213: 2272301018345776877
+    second: Four-Direction Seated Office Worker Sprites_143
+  - first:
+      213: -392341586539653017
+    second: Four-Direction Seated Office Worker Sprites_144
+  - first:
+      213: 8386669495622289996
+    second: Four-Direction Seated Office Worker Sprites_145
+  - first:
+      213: 5592571404985571868
+    second: Four-Direction Seated Office Worker Sprites_146
+  - first:
+      213: -6043885809604238885
+    second: Four-Direction Seated Office Worker Sprites_147
+  - first:
+      213: 6525142782607038441
+    second: Four-Direction Seated Office Worker Sprites_148
+  - first:
+      213: 1669787303517186595
+    second: Four-Direction Seated Office Worker Sprites_149
+  - first:
+      213: 1216100100939463493
+    second: Four-Direction Seated Office Worker Sprites_150
+  - first:
+      213: 5737876527860909817
+    second: Four-Direction Seated Office Worker Sprites_151
+  - first:
+      213: 4090798708979940107
+    second: Four-Direction Seated Office Worker Sprites_152
+  - first:
+      213: -7615090651713297036
+    second: Four-Direction Seated Office Worker Sprites_153
+  - first:
+      213: 7506706528826630209
+    second: Four-Direction Seated Office Worker Sprites_154
+  - first:
+      213: -8787109182312209732
+    second: Four-Direction Seated Office Worker Sprites_155
+  - first:
+      213: 4558819674203527583
+    second: Four-Direction Seated Office Worker Sprites_156
+  - first:
+      213: -1066430538223539219
+    second: Four-Direction Seated Office Worker Sprites_157
+  - first:
+      213: -7459086355654521563
+    second: Four-Direction Seated Office Worker Sprites_158
+  - first:
+      213: -1021471675932290861
+    second: Four-Direction Seated Office Worker Sprites_159
+  - first:
+      213: -3414149079987321051
+    second: Four-Direction Seated Office Worker Sprites_160
+  - first:
+      213: 1517623072004327185
+    second: Four-Direction Seated Office Worker Sprites_161
+  - first:
+      213: -5290747506862332519
+    second: Four-Direction Seated Office Worker Sprites_162
+  - first:
+      213: -6365697273103721348
+    second: Four-Direction Seated Office Worker Sprites_163
+  - first:
+      213: -28226887852824839
+    second: Four-Direction Seated Office Worker Sprites_164
+  - first:
+      213: -3334429067755805305
+    second: Four-Direction Seated Office Worker Sprites_165
+  - first:
+      213: -5143794186999786281
+    second: Four-Direction Seated Office Worker Sprites_166
+  - first:
+      213: 302833606121275734
+    second: Four-Direction Seated Office Worker Sprites_167
+  - first:
+      213: -6201365935618390349
+    second: Four-Direction Seated Office Worker Sprites_168
+  - first:
+      213: 2213961449311068188
+    second: Four-Direction Seated Office Worker Sprites_169
+  - first:
+      213: 5445818317860857319
+    second: Four-Direction Seated Office Worker Sprites_170
+  - first:
+      213: -5764148804029196103
+    second: Four-Direction Seated Office Worker Sprites_171
+  - first:
+      213: 3140149144551943569
+    second: Four-Direction Seated Office Worker Sprites_172
+  - first:
+      213: -4123828950705367945
+    second: Four-Direction Seated Office Worker Sprites_173
+  - first:
+      213: -21809953101648294
+    second: Four-Direction Seated Office Worker Sprites_174
+  - first:
+      213: -9095625589403817134
+    second: Four-Direction Seated Office Worker Sprites_175
+  - first:
+      213: -48104649423967727
+    second: Four-Direction Seated Office Worker Sprites_176
+  - first:
+      213: -3384451105573325683
+    second: Four-Direction Seated Office Worker Sprites_177
+  - first:
+      213: 5818214067439526860
+    second: Four-Direction Seated Office Worker Sprites_178
+  - first:
+      213: -6116085330042718198
+    second: Four-Direction Seated Office Worker Sprites_179
+  - first:
+      213: 4372363229984433805
+    second: Four-Direction Seated Office Worker Sprites_180
+  - first:
+      213: 2523481025927960485
+    second: Four-Direction Seated Office Worker Sprites_181
+  - first:
+      213: 7623488577662479645
+    second: Four-Direction Seated Office Worker Sprites_182
+  - first:
+      213: -693938165487876463
+    second: Four-Direction Seated Office Worker Sprites_183
+  - first:
+      213: -5055849087342947862
+    second: Four-Direction Seated Office Worker Sprites_184
+  - first:
+      213: -5750898054747608513
+    second: Four-Direction Seated Office Worker Sprites_185
+  - first:
+      213: -6405674327025566134
+    second: Four-Direction Seated Office Worker Sprites_186
+  - first:
+      213: 8870459178497143908
+    second: Four-Direction Seated Office Worker Sprites_187
+  - first:
+      213: 1019852444092914529
+    second: Four-Direction Seated Office Worker Sprites_188
+  - first:
+      213: 6591054698529428128
+    second: Four-Direction Seated Office Worker Sprites_189
+  - first:
+      213: 5689289413712639757
+    second: Four-Direction Seated Office Worker Sprites_190
+  - first:
+      213: 1265419491044698522
+    second: Four-Direction Seated Office Worker Sprites_191
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42adb7345e3127330800000000000000
+      internalID: 3707047318679968292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_1
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa11bf7d87508ac0800000000000000
+      internalID: -3854985015784826196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_2
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf23d6d8e1cc52bb0800000000000000
+      internalID: -4961334982884904197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_3
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 941
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5c2b43d4d3d8ef0800000000000000
+      internalID: -104359814553745973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0781ddd26deb43010800000000000000
+      internalID: 1167768030497544304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_5
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d5a6e55504e45810800000000000000
+      internalID: 1753276866521114073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_6
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2944289b8b6d9a60800000000000000
+      internalID: 7682414786661075247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 628
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4246af5b5bfe4c0800000000000000
+      internalID: -4255983329647254333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accd2ae24be314df0800000000000000
+      internalID: -197807965030130486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_9
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cce59750bc364280800000000000000
+      internalID: -9059486872327820089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_10
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cdebbbed3afab90800000000000000
+      internalID: -7228378699878441842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_11
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 315
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b4b16b721e6d7e0800000000000000
+      internalID: -1740956645256901796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e1122b80d771a70800000000000000
+      internalID: 8797637873393278604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_13
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da70e1b43d40460c0800000000000000
+      internalID: -4583533215211452499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_14
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0724f2ad1b40840800000000000000
+      internalID: 5189468221291524259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_15
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 2
+        width: 313
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09edb73f16ec25e20800000000000000
+      internalID: 3337957193927089808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Four-Direction Seated Office Worker Sprites_16
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 913
+        width: 518
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f961ebd208000046bdcad218af87c44
+      internalID: -7630520875026290588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3b7a5d7105cb8d8409f9216572bafa90
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":313.0,"y":313.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Four-Direction Seated Office Worker Sprites_0: 3707047318679968292
+      Four-Direction Seated Office Worker Sprites_1: -3854985015784826196
+      Four-Direction Seated Office Worker Sprites_10: -7228378699878441842
+      Four-Direction Seated Office Worker Sprites_11: -1740956645256901796
+      Four-Direction Seated Office Worker Sprites_12: 8797637873393278604
+      Four-Direction Seated Office Worker Sprites_13: -4583533215211452499
+      Four-Direction Seated Office Worker Sprites_14: 5189468221291524259
+      Four-Direction Seated Office Worker Sprites_15: 3337957193927089808
+      Four-Direction Seated Office Worker Sprites_16: -7630520875026290588
+      Four-Direction Seated Office Worker Sprites_2: -4961334982884904197
+      Four-Direction Seated Office Worker Sprites_3: -104359814553745973
+      Four-Direction Seated Office Worker Sprites_4: 1167768030497544304
+      Four-Direction Seated Office Worker Sprites_5: 1753276866521114073
+      Four-Direction Seated Office Worker Sprites_6: 7682414786661075247
+      Four-Direction Seated Office Worker Sprites_7: -4255983329647254333
+      Four-Direction Seated Office Worker Sprites_8: -197807965030130486
+      Four-Direction Seated Office Worker Sprites_9: -9059486872327820089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
