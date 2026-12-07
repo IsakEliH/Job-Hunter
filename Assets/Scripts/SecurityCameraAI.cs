@@ -15,7 +15,11 @@ public class SecurityCameraAI : MonoBehaviour
         Up,
         Left,
         Down,
-        Right
+        Right,
+        UpLeft,
+        UpRight,
+        DownLeft,
+        DownRight
     }
 
     public LookAround look = LookAround.LeftToRight;
@@ -29,6 +33,10 @@ public class SecurityCameraAI : MonoBehaviour
 
     [Header("Spotting")] // How often the camera can spot the player every x seconds
     public float spotInterval = 1f;
+
+    [Header("Sprites")]
+    public SpriteRenderer head;
+    public Sprite[] headFrames;
 
 
     private EnemyVision vision;
@@ -65,11 +73,29 @@ public class SecurityCameraAI : MonoBehaviour
             case FacingDirection.Right:
                 startAngle = -90f;
                 break;
+
+            case FacingDirection.UpLeft:
+                startAngle = 45f;
+                break;
+
+            case FacingDirection.UpRight:
+                startAngle = -45f;
+                break;
+
+            case FacingDirection.DownLeft:
+                startAngle = 135f;
+                break;
+
+            case FacingDirection.DownRight:
+                startAngle = -135f;
+                break;
         }
         if (vision != null)
         {
             vision.transform.rotation = Quaternion.Euler(0f, 0f, startAngle);
         }
+
+        UpdateHead(startAngle);
     }
 
     void Update()
@@ -101,6 +127,26 @@ public class SecurityCameraAI : MonoBehaviour
         float angle = startAngle + sweep * sweepAngle * direction;
 
         vision.transform.rotation = Quaternion.Euler(0f, 0f, angle);
+
+        UpdateHead(angle);
+    }
+
+    void UpdateHead(float angle)
+    {
+        if (head == null || headFrames.Length == 0)
+        {
+            return;
+        }
+
+        // Turn any angle into 0-360
+        float wrappedAngle = Mathf.Repeat(angle, 360f);
+
+        // Degrees between two frames
+        float degreesPerFrame = 360f / headFrames.Length;
+
+        int frame = Mathf.RoundToInt(wrappedAngle / degreesPerFrame) % headFrames.Length;
+
+        head.sprite = headFrames[frame];
     }
 
     void Spot()
