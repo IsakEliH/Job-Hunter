@@ -8,7 +8,7 @@ public class ChairHiding : MonoBehaviour
     [SerializeField] private Transform[] chairSeats;
     [SerializeField] private float interactionDistance = 1.5f;
     [SerializeField] private SpriteRenderer playerSprite;
-    [SerializeField] private GameObject seatedPlayer;
+    private GameObject seatedPlayer;
     [SerializeField] private PlayerMovement movement;
     [SerializeField] private Rigidbody2D rb;
     public bool IsDisguised { get; private set; } //Other scripts can read but cannot change
@@ -18,7 +18,7 @@ public class ChairHiding : MonoBehaviour
 
     void Start()
     {
-        seatedPlayer.SetActive(false);
+        
     }
 
     void Update()
@@ -68,21 +68,23 @@ public class ChairHiding : MonoBehaviour
     }
 
 
-    private void sitDown(Transform seat)
+  private void sitDown(Transform seat)
     {
+        Transform seatedSprite = seat.Find("SeatedPlayer");
+        if (seatedSprite == null)
+        {
+            Debug.LogWarning("This ChairSeat needs a child named SeatedPlayer.", seat);
+            return;
+        }
+
+        seatedPlayer = seatedSprite.gameObject;
+
         IsDisguised = true;
-
         movement.enabled = false;
-
-        //Clear any movement left from walking or sprinting
         rb.linearVelocity = Vector2.zero;
-
+        rb.simulated = false;
         playerSprite.enabled = false;
-        
-        seatedPlayer.transform.position = seat.position + Vector3.up * 0.2f;
-
         seatedPlayer.SetActive(true);
-
     }
 
 
@@ -91,6 +93,7 @@ public class ChairHiding : MonoBehaviour
         seatedPlayer.SetActive(false);
 
         playerSprite.enabled = true;
+        rb.simulated = true;
         IsDisguised = false;
         movement.enabled = true;
     }

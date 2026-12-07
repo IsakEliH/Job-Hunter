@@ -1268,7 +1268,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.0014265, y: 0.86711, z: -10}
+  m_LocalPosition: {x: 0.20080137, y: 0.86249995, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2458,6 +2458,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8fc0b702ab2295f4f92642ae142c5726, type: 3}
+--- !u!4 &898353184 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8346756629930637286, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
+  m_PrefabInstance: {fileID: 968719649}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &905890399 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6932333494827741039, guid: 448f22569b53453429640dda2c9dc9bd, type: 3}
@@ -2553,6 +2558,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5103177173944308519, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
+      propertyPath: m_Color.b
+      value: 0.15033816
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103177173944308519, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
+      propertyPath: m_Color.g
+      value: 0.5019608
+      objectReference: {fileID: 0}
+    - target: {fileID: 5103177173944308519, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
+      propertyPath: m_Color.r
+      value: 0.7735849
+      objectReference: {fileID: 0}
     - target: {fileID: 7176088731570611355, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
       propertyPath: m_Name
       value: chairBrown_left
@@ -2607,7 +2624,13 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 8346756629930637286, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1819730809}
+    - targetCorrespondingSourceObject: {fileID: 8346756629930637286, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2090591854}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1c817f3a20870a54cad181b63c5018c5, type: 3}
 --- !u!1001 &1008242924
@@ -16712,12 +16735,12 @@ MonoBehaviour:
   m_GameObject: {fileID: 1733266973}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ddf8d186778696d419e9ec3017e9fb09, type: 3}
+  m_Script: {fileID: 11500000, guid: d72c8d425ec1da24bac62ebc6c2444d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   elevator: {fileID: 449830771}
   enemyVision: {fileID: 1626312628}
-  timeAllowedInCone: 2
+  timeAllowedInCone: 10
   isGameRunning: 0
   isGameOver: 0
   isPaused: 0
@@ -17125,12 +17148,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1819730808}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.972, y: -5.414, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0028576169, y: 0.76571393, z: 0}
+  m_LocalScale: {x: 1.4285713, y: 1.4285713, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 898353184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1848727477
 GameObject:
@@ -17702,11 +17725,11 @@ Transform:
   m_GameObject: {fileID: 2090591853}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 7.1, y: -5.1, z: 0}
-  m_LocalScale: {x: 0.4, y: 0.4, z: 1}
+  m_LocalPosition: {x: 0.18571444, y: 1.2142855, z: 0}
+  m_LocalScale: {x: 0.57142854, y: 0.57142854, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 898353184}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &2090591855
 SpriteRenderer:
@@ -18122,6 +18145,4 @@ SceneRoots:
   - {fileID: 770808520}
   - {fileID: 567594596}
   - {fileID: 394313590}
-  - {fileID: 1819730809}
-  - {fileID: 2090591854}
   - {fileID: 968719649}
