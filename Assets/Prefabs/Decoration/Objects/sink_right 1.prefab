@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 6439638424514742249}
   - component: {fileID: 5035258528361526668}
   - component: {fileID: -1878810735257245589}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: sink_right 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}

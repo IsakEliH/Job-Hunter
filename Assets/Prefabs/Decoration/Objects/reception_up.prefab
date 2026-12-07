@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2299353261262288322}
   - component: {fileID: 3780313369099665044}
   - component: {fileID: -7898298485784834713}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: reception_up
   m_TagString: Untagged
   m_Icon: {fileID: 0}

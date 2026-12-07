@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1564641833322995844}
   - component: {fileID: 5375465581355830752}
   - component: {fileID: -3774673079999492220}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: counter_down
   m_TagString: Untagged
   m_Icon: {fileID: 0}

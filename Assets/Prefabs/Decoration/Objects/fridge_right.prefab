@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1746628349400837535}
   - component: {fileID: 1063862188313579814}
   - component: {fileID: 5033497720088443971}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: fridge_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7535867382739696968}
   - component: {fileID: 2472661089641521168}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: coffee_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}

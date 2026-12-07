@@ -6,13 +6,14 @@ using System;
 [RequireComponent(typeof(NavMeshAgent))]
 public class EnemyAI : MonoBehaviour
 {
-    private enum State
+    public enum State
     {
         Patrol,
         Chase,
         Search,
         Distracted
     }
+    public State CurrentState => state;
 
     public enum LookAround
     {

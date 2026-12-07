@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1010827373975843398}
   - component: {fileID: 8475449498338081215}
   - component: {fileID: 5200727703240924408}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: coffeeMachine_down
   m_TagString: Untagged
   m_Icon: {fileID: 0}
