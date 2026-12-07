@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8577278279874636034}
   - component: {fileID: 3687015831263197138}
   - component: {fileID: 1103038806441096330}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: toilet_up
   m_TagString: Untagged
   m_Icon: {fileID: 0}

@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1792778648106282649}
   - component: {fileID: 5377986063023232831}
   - component: {fileID: 5817430951753495924}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: bins_right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
