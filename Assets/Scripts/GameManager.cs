@@ -157,7 +157,7 @@ public class GameManager : MonoBehaviour
     {
         if (Keyboard.current == null) return;
 
-        if (Keyboard.current.pKey.wasPressedThisFrame)
+        if (Keyboard.current.pKey.wasPressedThisFrame || Keyboard.current.escapeKey.wasPressedThisFrame)
             togglePause();
 
         if (Keyboard.current.lKey.wasPressedThisFrame)
