@@ -6,8 +6,10 @@ public class GameManager : MonoBehaviour
 
     //Start Game
 
+
     //Game Over
     //Restart Game
+
 
     //Pause Game
     //Resume game
@@ -19,10 +21,6 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private Elevator elevator;
 
-    [SerializeField] private EnemyVision enemyVision;
-    [SerializeField] private float timeAllowedInCone = 1f;
-
-    private float timeRemainingInCone;
     public static GameManager instance;
 
     public bool isGameRunning = false;
@@ -56,8 +54,6 @@ public class GameManager : MonoBehaviour
         Time.timeScale = 1f;
 
         timeManager.startTimer();
-
-        timeRemainingInCone = timeAllowedInCone;
 
     }
 
@@ -172,26 +168,8 @@ public class GameManager : MonoBehaviour
 
         if (Keyboard.current.hKey.wasPressedThisFrame)
             saveManager.resetBestTime();
-
-
-        if (isGameRunning && enemyVision != null)
-        {
-
-            if (enemyVision.CanSeePlayer)
-            {
-                // Debug.Log("Time:" + timeRemainingInCone);
-                timeRemainingInCone -= Time.deltaTime;
-
-                if (timeRemainingInCone <= 0f)
-                    gameOver();
-            }
-            else
-            {
-                timeRemainingInCone = timeAllowedInCone;
-            }
-        }
-
-
-
     }
+
+
+
 }

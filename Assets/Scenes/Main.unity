@@ -447,10 +447,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.size
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: patrolStops.Array.data[0].point
       value: 
       objectReference: {fileID: 1133156115}
@@ -466,38 +462,6 @@ PrefabInstance:
       propertyPath: patrolStops.Array.data[3].point
       value: 
       objectReference: {fileID: 2090946272}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[0].waitTime
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[1].waitTime
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[2].waitTime
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[3].waitTime
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[0].lookAround
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[1].lookAround
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[2].lookAround
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-      propertyPath: patrolStops.Array.data[3].lookAround
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 7882803426959039769, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: m_Name
       value: EnemyAI 1
@@ -796,10 +760,6 @@ PrefabInstance:
     - target: {fileID: 2521244269221049992, guid: 83aefc23026cccd40a920aed13dc9ad6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7087635764890782100, guid: 83aefc23026cccd40a920aed13dc9ad6, type: 3}
-      propertyPath: patrolStops.Array.size
-      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: 83aefc23026cccd40a920aed13dc9ad6, type: 3}
       propertyPath: patrolStops.Array.data[0].point
@@ -1407,10 +1367,6 @@ PrefabInstance:
     - target: {fileID: 2521244269221049992, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7087635764890782100, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
-      propertyPath: patrolStops.Array.size
-      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: patrolStops.Array.data[0].point
@@ -2094,10 +2050,6 @@ PrefabInstance:
     - target: {fileID: 2521244269221049992, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7087635764890782100, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
-      propertyPath: patrolStops.Array.size
-      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: patrolStops.Array.data[0].point
@@ -16393,17 +16345,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1975682521}
   m_SourcePrefab: {fileID: 100100000, guid: 213777651a83bfe4a860ee1b8f8e7c52, type: 3}
---- !u!114 &1626312628 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1942170077560059524, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-  m_PrefabInstance: {fileID: 193683687}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 64912002262c5754ca51857cde2d4a58, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyVision
 --- !u!1 &1668674551
 GameObject:
   m_ObjectHideFlags: 0
@@ -16797,8 +16738,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   elevator: {fileID: 449830771}
-  enemyVision: {fileID: 1626312628}
-  timeAllowedInCone: 10
   isGameRunning: 0
   isGameOver: 0
   isPaused: 0
@@ -18124,10 +18063,6 @@ PrefabInstance:
     - target: {fileID: 2521244269221049992, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7087635764890782100, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
-      propertyPath: patrolStops.Array.size
-      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: patrolStops.Array.data[0].point
