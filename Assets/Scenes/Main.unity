@@ -378,6 +378,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 452683822428967827, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: m_Height
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 452683822428967827, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: m_ObstacleAvoidanceType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 486273972616698561, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.4074593
@@ -1276,6 +1284,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
+      propertyPath: m_Height
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
+      propertyPath: m_ObstacleAvoidanceType
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: patrolStops.Array.data[0].point
       value: 
@@ -1924,6 +1940,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2521244269221049992, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
+      propertyPath: m_Height
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
+      propertyPath: m_ObstacleAvoidanceType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
@@ -17573,6 +17597,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2521244269221049992, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: m_Height
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: m_ObstacleAvoidanceType
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
