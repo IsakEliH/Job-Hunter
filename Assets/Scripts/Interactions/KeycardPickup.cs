@@ -8,7 +8,7 @@ using UnityEngine.UI;
 public class KeycardPickup : MonoBehaviour
 {
     [SerializeField]
-    private TMP_Text pickUpText;
+    private InteractionBubble interactionBubble;
 
     private bool pickUpAllowed;
 
@@ -19,7 +19,8 @@ public class KeycardPickup : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        pickUpText.gameObject.SetActive(false);
+        interactionBubble.Setup("E: Pick Up");
+        interactionBubble.gameObject.SetActive(false);
     }
 
 
@@ -33,7 +34,7 @@ public class KeycardPickup : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            pickUpText.gameObject.SetActive(true);
+            interactionBubble.gameObject.SetActive(true);
             pickUpAllowed = true;
         }
             
@@ -43,7 +44,7 @@ public class KeycardPickup : MonoBehaviour
     {
         if (collision.CompareTag("Player"))
         {
-            pickUpText.gameObject.SetActive(false);
+            interactionBubble.gameObject.SetActive(false);
             pickUpAllowed = false;
         }
     }
