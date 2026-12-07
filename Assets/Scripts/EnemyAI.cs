@@ -428,9 +428,14 @@ public class EnemyAI : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (!collision.gameObject.CompareTag("Player"))
-        {
+        return;
+        
+        
+        ChairHiding hiding = collision.gameObject.GetComponent<ChairHiding>();
+
+        if (hiding != null && hiding.IsDisguised)
             return;
-        }
+        
 
         GameManager.instance.gameOver();
     }

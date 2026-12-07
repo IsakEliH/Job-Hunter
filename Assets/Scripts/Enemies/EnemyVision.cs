@@ -15,6 +15,8 @@ public class EnemyVision : MonoBehaviour
     public float ViewAngle => viewAngle;
     public LayerMask ObstacleLayer => obstacleLayer;
 
+    private ChairHiding playerHiding;
+
 
     // The point enemies look at
     public Vector2 PlayerTargetPoint
@@ -48,12 +50,13 @@ public class EnemyVision : MonoBehaviour
         if (player != null)
         {
             playerCollider = player.GetComponent<Collider2D>();
+            playerHiding = player.GetComponent<ChairHiding>();
         }
     }
 
     private void Update()
     {
-        if (player == null ||isDistracted)
+        if (player == null || isDistracted || playerHiding != null &&playerHiding.IsDisguised)
         {
             CanSeePlayer = false;
             return;
