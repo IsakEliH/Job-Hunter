@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1018681905195873355}
   - component: {fileID: 3526374483427251677}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: cactus_up
   m_TagString: Untagged
   m_Icon: {fileID: 0}

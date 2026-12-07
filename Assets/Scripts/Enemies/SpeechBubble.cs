@@ -18,6 +18,9 @@ public class SpeechBubble : MonoBehaviour
     {
         backgroundSpriteRender = transform.Find("Background").GetComponent<SpriteRenderer>();
         textMeshPro = transform.Find("Text").GetComponent<TextMeshPro>();
+
+        textMeshPro.sortingOrder = 33;
+        textMeshPro.sortingLayerID = default;
         SetVisible(false);
     }
 

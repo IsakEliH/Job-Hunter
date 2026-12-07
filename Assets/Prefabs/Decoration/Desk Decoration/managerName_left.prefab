@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 496856730657564523}
   - component: {fileID: 5865346890709541404}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: managerName_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}

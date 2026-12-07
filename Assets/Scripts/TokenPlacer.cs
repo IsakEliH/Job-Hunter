@@ -41,8 +41,9 @@ public class TokenPlacer : MonoBehaviour
         }
         
         
+        Vector3 feetPosition = transform.position + Vector3.down * 0.4f;
         //Drops a token,  at this position,  with no rotation.
-        GameObject token = Instantiate(tokenPrefab, transform.position, Quaternion.identity);
+        GameObject token = Instantiate(tokenPrefab, feetPosition, Quaternion.identity);
         waitingTokens.Add(token);
         numOfTokens --;
         updateCounter();
@@ -62,7 +63,7 @@ public class TokenPlacer : MonoBehaviour
             dropToken();
 
         }
-        
+
         timeUntilNextCheck -= Time.deltaTime;
 
         if (waitingTokens.Count > 0 && timeUntilNextCheck <= 0f)

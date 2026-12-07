@@ -1,17 +1,19 @@
-using System.IO;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
+using System;
 
 [RequireComponent(typeof(NavMeshAgent))]
 public class EnemyAI : MonoBehaviour
 {
-    private enum State
+    public enum State
     {
         Patrol,
         Chase,
         Search,
         Distracted
     }
+    public State CurrentState => state;
 
     public enum LookAround
     {
@@ -45,9 +47,6 @@ public class EnemyAI : MonoBehaviour
     public bool isStationary = false;
     public LookAround stationaryLookAround = LookAround.LeftToRight;
 
-    [Header("Camera")]
-    public bool isCamera = false;
-
     [Min(0.1f)]
     public float stationaryLookTime = 4f;
 
@@ -59,6 +58,9 @@ public class EnemyAI : MonoBehaviour
     public float stationaryTurnSpeed = 90f;   // degrees per second when turning on the spot
 
 
+    // Spread radius for vibe coders, so they don't clutter after running to the Camera
+    private const float spreadRadius = 2f;
+
     [Header("Chase")]
     public float chaseSpeed = 5f;
 
@@ -69,6 +71,7 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private State state = State.Patrol;
 
     private Animator animator;
+    private static readonly List<EnemyAI> allEnemies = new List<EnemyAI>();
 
     private NavMeshAgent agent;
     private EnemyVision vision;
@@ -90,6 +93,17 @@ public class EnemyAI : MonoBehaviour
     private float delayTimer = 0f;
     private int facingIndex = 0;
 
+    // Enemy joins the list when turned on 
+    void OnEnable()
+    {
+        allEnemies.Add(this);
+    }
+
+    // Enemy leaves the list when turned off
+    void OnDisable()
+    {
+        allEnemies.Remove(this);
+    }
 
     void Start()
     {
@@ -117,6 +131,7 @@ public class EnemyAI : MonoBehaviour
 
     void Update()
     {
+
         if (state == State.Distracted)
         {
             updateDistraction();
@@ -376,6 +391,61 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+
+    public static void AlertGuards(Vector2 playerPosition)
+    {
+        List<EnemyAI> responders = new List<EnemyAI>();
+
+        foreach (EnemyAI enemy in allEnemies)
+        {
+            if (enemy.CanRespondToAlarm()) responders.Add(enemy);
+        }
+
+        for (int i = 0; i < responders.Count; i++)
+        {
+            Vector2 offset = Vector2.zero;
+
+            // first guard goes to the exact spot, the others spread around
+            if (i > 0)
+            {
+                int ringCount = responders.Count - 1;
+                float angle = (i - 1) * (Mathf.PI * 2f / ringCount);
+
+                offset = new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * spreadRadius;
+            }
+
+            responders[i].HearAlarm(playerPosition, offset);
+        }
+    }
+
+    public bool CanRespondToAlarm()
+    {
+        // instance check
+        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh) return false;
+
+        if (state == State.Chase) return false;
+
+        if (state == State.Distracted) return false;
+
+        return true;
+    }
+
+    public void HearAlarm(Vector2 playerPosition, Vector2 offset)
+    {
+        Vector2 spot = playerPosition + offset;
+
+        // Find the closest walkable spot on the NavMesh
+        if (NavMesh.SamplePosition(spot, out NavMeshHit hit, spreadRadius, agent.areaMask))
+        {
+            lastSeenPosition = hit.position;
+        }
+        else lastSeenPosition = playerPosition;
+
+        ChangeState(State.Search);
+        agent.speed = chaseSpeed;
+    }
+
+
     void UpdateSearch()
     {
         if (!HasArrived())
@@ -427,10 +497,16 @@ public class EnemyAI : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
+
         if (!collision.gameObject.CompareTag("Player"))
-        {
             return;
-        }
+
+
+        ChairHiding hiding = collision.gameObject.GetComponent<ChairHiding>();
+
+        if (hiding != null && hiding.IsDisguised)
+            return;
+
 
         GameManager.instance.gameOver();
     }
@@ -446,6 +522,7 @@ public class EnemyAI : MonoBehaviour
 
     public bool tryDistract(GameObject token)
     {
+
         //Is enemy AI enabled and ready to move, and if enemy is already going to a token
         if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh || state == State.Distracted)
             return false;
