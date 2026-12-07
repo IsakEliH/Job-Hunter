@@ -5,10 +5,10 @@ public class GameManager : MonoBehaviour
 {
 
     //Start Game
-    
+
     //Game Over
     //Restart Game
-    
+
     //Pause Game
     //Resume game
 
@@ -33,6 +33,7 @@ public class GameManager : MonoBehaviour
     public TimeManager timeManager;
     public SaveManager saveManager;
     public GameOverManager gameOverManager;
+    public PauseManager pauseManager;
 
     void Awake()
     {
@@ -41,11 +42,12 @@ public class GameManager : MonoBehaviour
     void Start()
     {
         startGame();
-        
+
     }
 
 
-    public void startGame(){
+    public void startGame()
+    {
         isGameRunning = true;
         isGameOver = false;
         isPaused = false;
@@ -92,7 +94,9 @@ public class GameManager : MonoBehaviour
         isGameRunning = false;
         isPaused = true;
 
-        Time.timeScale = 0f;
+        // Time.timeScale = 0f;
+        pauseManager.PauseGame();
+        Debug.Log("PauseGame Overlay activated");
     }
 
     public void resumeGame()
@@ -102,7 +106,9 @@ public class GameManager : MonoBehaviour
         isGameRunning = true;
         isPaused = false;
 
-        Time.timeScale = 1f;
+        // Time.timeScale = 1f;
+        pauseManager.ResumeGame();
+        Debug.Log("PauseGame Overlay deactivated");
     }
 
     public void winGame()
@@ -126,7 +132,7 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
 
-        SceneManager.LoadScene("MainMenu"); 
+        SceneManager.LoadScene("MainMenu");
     }
 
     public void quitGame()
@@ -150,7 +156,7 @@ public class GameManager : MonoBehaviour
     }
 
 
-    
+
     void Update()
     {
         if (Keyboard.current == null) return;
@@ -158,20 +164,19 @@ public class GameManager : MonoBehaviour
         if (Keyboard.current.pKey.wasPressedThisFrame)
             togglePause();
 
-
         if (Keyboard.current.lKey.wasPressedThisFrame)
             gameOver();
 
         if (Keyboard.current.rKey.wasPressedThisFrame)
             restartGame();
-    
+
         if (Keyboard.current.hKey.wasPressedThisFrame)
             saveManager.resetBestTime();
 
-    
+
         if (isGameRunning && enemyVision != null)
         {
-        
+
             if (enemyVision.CanSeePlayer)
             {
                 // Debug.Log("Time:" + timeRemainingInCone);
@@ -186,7 +191,7 @@ public class GameManager : MonoBehaviour
             }
         }
 
-    
-    
+
+
     }
 }
