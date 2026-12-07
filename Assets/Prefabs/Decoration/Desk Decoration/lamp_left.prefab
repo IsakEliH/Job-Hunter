@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5322936170747715356}
   - component: {fileID: 4498798912977894629}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: lamp_left
   m_TagString: Untagged
   m_Icon: {fileID: 0}

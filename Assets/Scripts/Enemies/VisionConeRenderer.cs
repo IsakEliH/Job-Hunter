@@ -5,8 +5,16 @@ using UnityEngine;
 public class VisionConeRenderer : MonoBehaviour
 {
     [SerializeField, Min(1)] private int resolution = 60;
+    private Color patrolColor = new Color(0.65f, 0.65f, 0.65f, 0.4f);
+    [SerializeField] private Color searchColor = new Color(1f, 0.65f, 0.1f, 0.25f);
+    [SerializeField] private Color chaseColor = new Color(1f, 0.2f, 0.2f, 0.25f);
 
+    private static readonly int BaseColorId = Shader.PropertyToID("_BaseColor");
+
+    private EnemyAI enemyAI;
     private EnemyVision vision;
+    private MeshRenderer coneRenderer;
+    private MaterialPropertyBlock colorProperties;
     private Mesh mesh;
 
     private Vector3[] vertices;
@@ -15,13 +23,16 @@ public class VisionConeRenderer : MonoBehaviour
     private void Start()
     {
         vision = GetComponent<EnemyVision>();
+        enemyAI = GetComponentInParent<EnemyAI>();
+        coneRenderer = GetComponent<MeshRenderer>();
+        coneRenderer.sortingOrder = -1;
+        colorProperties = new MaterialPropertyBlock();
 
         mesh = new Mesh();
         mesh.name = "Vision Cone";
         mesh.MarkDynamic();
 
         GetComponent<MeshFilter>().mesh = mesh;
-        GetComponent<MeshRenderer>().sortingOrder = -1;
 
         vertices = new Vector3[resolution + 2];
         triangles = new int[resolution * 3];
@@ -35,11 +46,30 @@ public class VisionConeRenderer : MonoBehaviour
 
         DrawCone();
         mesh.triangles = triangles;
+        UpdateConeColor();
     }
 
     private void LateUpdate()
     {
         DrawCone();
+        UpdateConeColor();
+    }
+
+    private void UpdateConeColor()
+    {
+        if (enemyAI == null || !coneRenderer.enabled)
+            return;
+
+        Color color = enemyAI.CurrentState switch
+        {
+            EnemyAI.State.Chase => chaseColor,
+            EnemyAI.State.Search => searchColor,
+            _ => patrolColor
+        };
+
+        coneRenderer.GetPropertyBlock(colorProperties);
+        colorProperties.SetColor(BaseColorId, color);
+        coneRenderer.SetPropertyBlock(colorProperties);
     }
 
     private void DrawCone()
