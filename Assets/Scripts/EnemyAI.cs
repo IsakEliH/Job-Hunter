@@ -44,14 +44,6 @@ public class EnemyAI : MonoBehaviour
     public bool isStationary = false;
     public LookAround stationaryLookAround = LookAround.LeftToRight;
 
-    [Header("Camera")]
-    public bool isCamera = false;
-
-    [Tooltip("While the camera can see the player, it spots them every x seconds and updates their last known position")]
-    [Min(0.1f)]
-    public float spotInterval = 1f; // How often the camera can spot the player every x seconds
-
-
     [Min(0.1f)]
     public float stationaryLookTime = 4f;
 
@@ -63,6 +55,9 @@ public class EnemyAI : MonoBehaviour
     public float stationaryTurnSpeed = 90f;   // degrees per second when turning on the spot
 
 
+    // Spread radius for vibe coders, so they don't clutter after running to the Camera
+    private const float spreadRadius = 2f;
+
     [Header("Chase")]
     public float chaseSpeed = 5f;
 
@@ -72,6 +67,7 @@ public class EnemyAI : MonoBehaviour
     [Header("Debug")]
     [SerializeField] private State state = State.Patrol;
 
+    private static readonly List<EnemyAI> allEnemies = new List<EnemyAI>();
 
     private NavMeshAgent agent;
     private EnemyVision vision;
@@ -93,12 +89,6 @@ public class EnemyAI : MonoBehaviour
     private float delayTimer = 0f;
     private int facingIndex = 0;
 
-
-    private static readonly List<EnemyAI> allEnemies = new List<EnemyAI>();
-    private float spotTimer = 0f;
-    // Spread radius for vibe coders, so they don't clutter
-    private const float spreadRadius = 2f;
-
     // Enemy joins the list when turned on 
     void OnEnable()
     {
@@ -110,7 +100,6 @@ public class EnemyAI : MonoBehaviour
     {
         allEnemies.Remove(this);
     }
-
 
     void Start()
     {
@@ -130,25 +119,12 @@ public class EnemyAI : MonoBehaviour
         GameObject playerObject = GameObject.FindGameObjectWithTag("Player");
         player = playerObject.transform;
 
-        if (isCamera)
-        {
-            agent.enabled = false;
-            isStationary = true;
-            delayTimer = stationaryDelay;
-            return;
-        }
-
         ChangeState(State.Patrol);
     }
 
 
     void Update()
     {
-        if (isCamera)
-        {
-            UpdateCamera();
-            return;
-        }
 
         if (state == State.Distracted)
         {
@@ -264,7 +240,7 @@ public class EnemyAI : MonoBehaviour
 
     void UpdateStationary()
     {
-        if (!isCamera && !HasArrived())
+        if (!HasArrived())
         {
 
             return;
@@ -387,31 +363,8 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
-    void UpdateCamera()
-    {
-        UpdateStationary();
 
-        bool canSeePlayer = vision != null && vision.CanSeePlayer;
-
-        if (!canSeePlayer)
-        {
-            spotTimer = 0f;
-            return;
-        }
-
-        spotTimer -= Time.deltaTime;
-
-        if (spotTimer <= 0)
-        {
-            lastSeenPosition = vision.PlayerTargetPoint;
-            AlertGuards(lastSeenPosition);
-
-            spotTimer = spotInterval;
-        }
-
-    }
-
-    void AlertGuards(Vector2 playerPosition)
+    public static void AlertGuards(Vector2 playerPosition)
     {
         List<EnemyAI> responders = new List<EnemyAI>();
 
@@ -424,7 +377,8 @@ public class EnemyAI : MonoBehaviour
         {
             Vector2 offset = Vector2.zero;
 
-            if (i > 0)  // first guard goes to the exact spot, the others spread around
+            // first guard goes to the exact spot, the others spread around
+            if (i > 0)
             {
                 int ringCount = responders.Count - 1;
                 float angle = (i - 1) * (Mathf.PI * 2f / ringCount);
@@ -438,10 +392,6 @@ public class EnemyAI : MonoBehaviour
 
     public bool CanRespondToAlarm()
     {
-        if (isCamera)
-        {
-            return false;
-        }
         // instance check
         if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh) return false;
 
@@ -519,7 +469,6 @@ public class EnemyAI : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (isCamera) return;
 
         if (!collision.gameObject.CompareTag("Player"))
         {
@@ -540,7 +489,6 @@ public class EnemyAI : MonoBehaviour
 
     public bool tryDistract(GameObject token)
     {
-        if (isCamera) return false;
 
         //Is enemy AI enabled and ready to move, and if enemy is already going to a token
         if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh || state == State.Distracted)
