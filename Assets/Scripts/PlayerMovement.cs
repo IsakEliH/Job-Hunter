@@ -26,6 +26,7 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
 
     private bool isWalking;
+    [SerializeField] private PlayerCrouch crouch;
 
     void Start()
     {
@@ -85,6 +86,16 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+        
+        if (crouch != null && crouch.isCrouching)
+        {
+            //Can't walk while crouching
+            rb.linearVelocity = Vector2.zero;
+            isWalking = false;
+            animator.SetBool("isWalking", false);
+            return;       
+        }      
+        
         rb.linearVelocity = moveInput * currentSpeed;
 
         isWalking = moveInput != Vector2.zero;
