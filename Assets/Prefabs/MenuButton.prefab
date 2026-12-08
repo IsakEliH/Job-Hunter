@@ -150,6 +150,7 @@ GameObject:
   - component: {fileID: 8028786943952914565}
   - component: {fileID: 2064102693880010924}
   - component: {fileID: 1140236632582419965}
+  - component: {fileID: 5515270716359006943}
   m_Layer: 5
   m_Name: MenuButton
   m_TagString: Untagged
@@ -281,3 +282,17 @@ MonoBehaviour:
   m_LayoutPriority: 1
   m_MaxWidth: -1
   m_MaxHeight: -1
+--- !u!114 &5515270716359006943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8767915819812885702}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7dfc6327003ef74bbcec0ecf1ac0c1d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonAudio
+  playHoverSound: 1
+  playClickSound: 1
