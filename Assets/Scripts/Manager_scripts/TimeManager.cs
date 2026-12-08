@@ -1,9 +1,24 @@
+
 using UnityEngine;
 
 public class TimeManager : MonoBehaviour
 {
+    public static TimeManager Instance { get; private set; }
+
     public float currentTime = 0f;
     public bool timerRunning = false;
+
+    void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
+        DontDestroyOnLoad(gameObject);
+    }
 
     void Update()
     {
@@ -15,13 +30,23 @@ public class TimeManager : MonoBehaviour
 
     public void startTimer()
     {
-        currentTime = 0f;
         timerRunning = true;
     }
 
     public void stopTimer()
     {
         timerRunning = false;
+    }
+
+    public void resetTimer()
+    {
+        currentTime = 0f;
+    }
+
+    public void restartTimer()
+    {
+        resetTimer();
+        startTimer();
     }
 
     public float getTime()
