@@ -25,6 +25,8 @@ public class PlayerMovement : MonoBehaviour
 
     private Vector2 moveInput;
 
+    private bool isWalking;
+
     void Start()
     {
         animator = GetComponent<Animator>();
@@ -59,7 +61,7 @@ public class PlayerMovement : MonoBehaviour
             // If stamina is above the exhaust threshold
             if (exhausted && Stamina >= recoverThreshold) exhausted = false;
 
-            if (Keyboard.current.shiftKey.isPressed && !exhausted)
+            if (Keyboard.current.shiftKey.isPressed && !exhausted && isWalking)
             {
                 currentSpeed = sprintSpeed;
                 Stamina -= runCost * Time.deltaTime;
@@ -85,7 +87,7 @@ public class PlayerMovement : MonoBehaviour
     {
         rb.linearVelocity = moveInput * currentSpeed;
 
-        bool isWalking = moveInput != Vector2.zero;
+        isWalking = moveInput != Vector2.zero;
         animator.SetBool("isWalking", isWalking);
 
         animator.SetFloat("InputX", moveInput.x);
