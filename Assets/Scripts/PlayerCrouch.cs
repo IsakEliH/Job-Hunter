@@ -1,5 +1,3 @@
-using Unity.Mathematics;
-using Unity.Tutorials.Editor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
