@@ -18,6 +18,7 @@ public class AudioManager : MonoBehaviour
 
     [Header("Audio")]
     [SerializeField] private AudioClip tokenUsageSound;
+    [SerializeField] private AudioClip enemySpottedSound;
 
     private void Awake()
     {
@@ -71,6 +72,11 @@ public class AudioManager : MonoBehaviour
     public void PlayTokenSound()
     {
         PlaySFX(tokenUsageSound);
+    }
+
+    public void PlayEnemySpottedSound()
+    {
+        PlaySFX(enemySpottedSound);
     }
 
     // ---------------- UI SOUNDS ----------------

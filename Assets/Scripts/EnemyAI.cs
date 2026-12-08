@@ -143,7 +143,13 @@ public class EnemyAI : MonoBehaviour
 
         if (CanSeePlayer && state != State.Chase)
         {
+            bool wasPatrolling = state == State.Patrol;
             ChangeState(State.Chase);
+
+            if (wasPatrolling)
+            {
+                AudioManager.Instance?.PlayEnemySpottedSound();
+            }
         }
 
         switch (state)
@@ -390,7 +396,6 @@ public class EnemyAI : MonoBehaviour
             ChangeState(State.Search);
         }
     }
-
 
     public static void AlertGuards(Vector2 playerPosition)
     {
