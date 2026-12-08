@@ -327,6 +327,7 @@ MonoBehaviour:
   buttonClick: {fileID: 8300000, guid: 348ccf79dd5296146a375a4305ca0cb7, type: 3}
   buttonHover: {fileID: 8300000, guid: 0f0cbe980505ec4459ba296d7a2d6325, type: 3}
   tokenUsageSound: {fileID: 8300000, guid: 09777f0e3791fbb45be8f8ffb85890e9, type: 3}
+  enemySpottedSound: {fileID: 8300000, guid: 2322c3e7b85f4384b90161964a09d8d3, type: 3}
 --- !u!1 &3533119478881274162
 GameObject:
   m_ObjectHideFlags: 0
