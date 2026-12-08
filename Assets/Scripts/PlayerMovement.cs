@@ -29,6 +29,11 @@ public class PlayerMovement : MonoBehaviour
     private bool isWalking;
     [SerializeField] private PlayerCrouch crouch;
 
+    [SerializeField, Min(0.1f)] private float footstepDistance = 1.6f;
+
+    private Vector2 previousFootstepPosition;
+    private float distanceSinceFootstep;
+
     void Start()
     {
         animator = GetComponent<Animator>();
@@ -40,11 +45,13 @@ public class PlayerMovement : MonoBehaviour
         exhaustMarker.anchorMax = new Vector2(markerPosition, 1f);
         exhaustMarker.anchoredPosition = Vector2.zero;
         exhaustMarker.sizeDelta = new Vector2(2f, 0f);
+        previousFootstepPosition = rb.position;
     }
 
     // Update is called once per frame
     void Update()
     {
+        UpdateFootsteps();
         moveInput = Vector2.zero;
 
         if (Keyboard.current != null)
@@ -108,6 +115,28 @@ public class PlayerMovement : MonoBehaviour
         {
             animator.SetFloat("LastInputX", moveInput.x);
             animator.SetFloat("LastInputY", moveInput.y);
+        }
+    }
+
+
+    private void UpdateFootsteps()
+    {
+        Vector2 currentPosition = rb.position;
+        float distanceMoved = Vector2.Distance(previousFootstepPosition, currentPosition);
+        previousFootstepPosition = currentPosition;
+
+        if (!isWalking || moveInput == Vector2.zero)
+        {
+            distanceSinceFootstep = 0f;
+            return;
+        }
+
+        distanceSinceFootstep += distanceMoved;
+
+        if (distanceSinceFootstep >= footstepDistance)
+        {
+            distanceSinceFootstep -= footstepDistance;
+            AudioManager.Instance?.PlayFootstepSound();
         }
     }
 }

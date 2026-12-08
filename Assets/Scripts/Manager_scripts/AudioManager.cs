@@ -18,6 +18,9 @@ public class AudioManager : MonoBehaviour
 
     [Header("Audio")]
     [SerializeField] private AudioClip tokenUsageSound;
+    [SerializeField] private AudioClip enemySpottedSound;
+    [SerializeField] private AudioClip elevatorSound;
+    [SerializeField] private AudioClip footstepSound;
 
     private void Awake()
     {
@@ -61,6 +64,10 @@ public class AudioManager : MonoBehaviour
     }
 
     // ---------------- SOUND EFFECTS ----------------
+    public void PlayFootstepSound()
+    {
+        PlaySFX(footstepSound);
+    }
 
     public void PlaySFX(AudioClip clip)
     {
@@ -71,6 +78,16 @@ public class AudioManager : MonoBehaviour
     public void PlayTokenSound()
     {
         PlaySFX(tokenUsageSound);
+    }
+
+    public void PlayEnemySpottedSound()
+    {
+        PlaySFX(enemySpottedSound);
+    }
+
+    public void PlayElevatorSound()
+    {
+        PlaySFX(elevatorSound);
     }
 
     // ---------------- UI SOUNDS ----------------
