@@ -16,6 +16,9 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip buttonClick;
     [SerializeField] private AudioClip buttonHover;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip tokenUsageSound;
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -64,6 +67,10 @@ public class AudioManager : MonoBehaviour
         if (clip == null) return;
 
         sfxSource.PlayOneShot(clip);
+    }
+    public void PlayTokenSound()
+    {
+        PlaySFX(tokenUsageSound);
     }
 
     // ---------------- UI SOUNDS ----------------

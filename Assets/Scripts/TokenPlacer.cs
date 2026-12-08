@@ -44,6 +44,9 @@ public class TokenPlacer : MonoBehaviour
         Vector3 feetPosition = transform.position + Vector3.down * 0.4f;
         //Drops a token,  at this position,  with no rotation.
         GameObject token = Instantiate(tokenPrefab, feetPosition, Quaternion.identity);
+            
+        AudioManager.Instance?.PlayTokenSound();
+
         waitingTokens.Add(token);
         numOfTokens --;
         updateCounter();
@@ -61,7 +64,6 @@ public class TokenPlacer : MonoBehaviour
         if (Keyboard.current.kKey.wasPressedThisFrame)
         {
             dropToken();
-
         }
 
         timeUntilNextCheck -= Time.deltaTime;
