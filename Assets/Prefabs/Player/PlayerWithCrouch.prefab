@@ -89,7 +89,7 @@ SpriteRenderer:
   m_Size: {x: 10.24, y: 10.6}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!1001 &6709049848293237494
@@ -106,7 +106,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Name
-      value: Player Variant
+      value: PlayerWithCrouch
       objectReference: {fileID: 0}
     - target: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_TagString
@@ -227,6 +227,27 @@ MonoBehaviour:
   crouchLeft: {fileID: 1597869308845271501, guid: 4de7eb71871ffb146a2a76bd0e1e1f56, type: 3}
   crouchRight: {fileID: -2047767774987307162, guid: 4de7eb71871ffb146a2a76bd0e1e1f56, type: 3}
   crouchUp: {fileID: 7653476655591831939, guid: 4de7eb71871ffb146a2a76bd0e1e1f56, type: 3}
+  walkDown:
+  - {fileID: 4952987305714944171, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -2545397782764115387, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: 4957257501354800951, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -2545397782764115387, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  walkUp:
+  - {fileID: -1508158952811758209, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -8584722913434083370, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: 3868132331214294570, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -8584722913434083370, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  walkLeft:
+  - {fileID: -4226399364063118844, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -8611978761063391116, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -7547581462250270291, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -8611978761063391116, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  walkRight:
+  - {fileID: -8406203608550585970, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: 2076025810657082391, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: -8978685968517875929, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  - {fileID: 2076025810657082391, guid: 2b24caa77206f6740b19e32d31244b7a, type: 3}
+  framesPerSecond: 6
   chairHiding: {fileID: 6388872767681003983}
 --- !u!114 &6388872767681003983
 MonoBehaviour:

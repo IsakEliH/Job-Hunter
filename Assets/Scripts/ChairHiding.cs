@@ -6,7 +6,7 @@ public class ChairHiding : MonoBehaviour
 {
 
     [SerializeField] private Transform[] chairSeats;
-    [SerializeField] private float interactionDistance = 1.2f;
+    [SerializeField] private float interactionDistance = 1f;
     [SerializeField] private SpriteRenderer playerSprite;
     private GameObject seatedPlayer;
     [SerializeField] private PlayerMovement movement;

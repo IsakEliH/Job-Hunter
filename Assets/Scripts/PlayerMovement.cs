@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
 
     public float moveSpeed = 5f;
     public float sprintSpeed = 8f;
+    [SerializeField] private float crouchSpeed = 1.5f;
     private float currentSpeed;
 
     private Animator animator;
@@ -86,17 +87,16 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+
+        bool crouching = crouch != null && crouch.isCrouching;
+
+
+        //if crouching = crouchspeed --- else current speed
+        float speed = crouching ? crouchSpeed : currentSpeed;
         
-        if (crouch != null && crouch.isCrouching)
-        {
-            //Can't walk while crouching
-            rb.linearVelocity = Vector2.zero;
-            isWalking = false;
-            animator.SetBool("isWalking", false);
-            return;       
-        }      
+       
         
-        rb.linearVelocity = moveInput * currentSpeed;
+        rb.linearVelocity = Vector2.ClampMagnitude(moveInput, 1f) * speed;
 
         isWalking = moveInput != Vector2.zero;
         animator.SetBool("isWalking", isWalking);
