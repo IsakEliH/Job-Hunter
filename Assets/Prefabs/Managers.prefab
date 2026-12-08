@@ -1212,7 +1212,6 @@ Transform:
   - {fileID: 2055141093942667321}
   - {fileID: 4593939199608129275}
   - {fileID: 3594064830180580595}
-  - {fileID: 2598628990768149021}
   - {fileID: 2515961429061314972}
   - {fileID: 8421736167889721174}
   - {fileID: 6116908631661613072}
@@ -1802,51 +1801,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &9129139501102258194
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2598628990768149021}
-  - component: {fileID: 3477150731858247689}
-  m_Layer: 0
-  m_Name: AudioManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2598628990768149021
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9129139501102258194}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 7427688467024769055}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &3477150731858247689
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9129139501102258194}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b539a7c81e6b5184da7cc50dcc45b0d6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioSettings
-  audioMixer: {fileID: 24100000, guid: f3f3f7c972fc54e49bc57df0244d9c7b, type: 2}
 --- !u!1001 &179571578565797924
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2286,7 +2240,7 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3477150731858247689}
+      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetUIVolume
@@ -2786,7 +2740,7 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3477150731858247689}
+      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetSFXVolume
@@ -3284,7 +3238,7 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3477150731858247689}
+      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetMusicVolume
@@ -3500,7 +3454,7 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3477150731858247689}
+      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetAmbienceVolume
@@ -3714,7 +3668,7 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3477150731858247689}
+      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetMasterVolume
