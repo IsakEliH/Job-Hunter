@@ -94,6 +94,7 @@ public class CaughtManager : MonoBehaviour
         isGameOver = true;
         onGameOver.Invoke();
 
+
         if (onGameOver.GetPersistentEventCount() == 0)
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
