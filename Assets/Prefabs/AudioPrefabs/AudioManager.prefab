@@ -325,7 +325,7 @@ MonoBehaviour:
   uiSource: {fileID: 1877796497841379068}
   ambienceSource: {fileID: 2673030178406563433}
   buttonClick: {fileID: 8300000, guid: 348ccf79dd5296146a375a4305ca0cb7, type: 3}
-  buttonHover: {fileID: 0}
+  buttonHover: {fileID: 8300000, guid: 0f0cbe980505ec4459ba296d7a2d6325, type: 3}
 --- !u!1 &3533119478881274162
 GameObject:
   m_ObjectHideFlags: 0
