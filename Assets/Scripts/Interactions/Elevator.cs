@@ -13,7 +13,7 @@ public class Elevator : MonoBehaviour
     [SerializeField] private KeycardPickup[] requiredKey;
 
     [SerializeField] private SceneLoader sceneLoader;
-    [SerializeField] private string nextScene; 
+    [SerializeField] private string nextScene;
 
     private bool playerInArea;
 
@@ -79,9 +79,10 @@ public class Elevator : MonoBehaviour
     {
         if (!doorOpen)
         {
-        Debug.Log("Level Complete");
-        doorOpen = true;
-        sceneLoader.LoadScene(nextScene);
+            Debug.Log("Level Complete");
+            doorOpen = true;
+            AudioManager.Instance?.PlayElevatorSound();
+            sceneLoader.LoadScene(nextScene);
         }
     }
 
