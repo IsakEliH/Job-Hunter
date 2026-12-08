@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: 8c36e4b9674ed1844af39c67834c992d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1301683278140241901
+    second: DisabledPixelButton_0
+  - first:
+      213: 3993732053146131495
+    second: DisabledPixelButton_1
+  - first:
+      213: 6574493110384738418
+    second: DisabledPixelButton_2
+  - first:
+      213: -7004127499815666748
+    second: DisabledPixelButton_3
+  - first:
+      213: 878006167372407005
+    second: DisabledPixelButton_4
+  - first:
+      213: -251768573931099510
+    second: DisabledPixelButton_5
+  - first:
+      213: 1169375331741798910
+    second: DisabledPixelButton_6
+  - first:
+      213: 2880296669028976019
+    second: DisabledPixelButton_7
+  - first:
+      213: -1451925558067144117
+    second: DisabledPixelButton_8
+  - first:
+      213: 5175515881965105084
+    second: DisabledPixelButton_9
+  - first:
+      213: 4565891810440587337
+    second: DisabledPixelButton_10
+  - first:
+      213: -5541205812760627396
+    second: DisabledPixelButton_11
+  - first:
+      213: 8255601943217995488
+    second: DisabledPixelButton_12
+  - first:
+      213: -5848016189333635997
+    second: DisabledPixelButton_13
+  - first:
+      213: -2284133525036270046
+    second: DisabledPixelButton_14
+  - first:
+      213: -3112161134412908111
+    second: DisabledPixelButton_15
+  - first:
+      213: 6979127292764894998
+    second: DisabledPixelButton_16
+  - first:
+      213: -8091022616762583628
+    second: DisabledPixelButton_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DisabledPixelButton_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 170
+        width: 2120
+        height: 398
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de77d9b7b02801210800000000000000
+      internalID: 1301683278140241901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_1
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 699
+        width: 54
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72cddd384269c6730800000000000000
+      internalID: 3993732053146131495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_2
+      rect:
+        serializedVersion: 2
+        x: 1742
+        y: 670
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2704cb696aa4d3b50800000000000000
+      internalID: 6574493110384738418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_3
+      rect:
+        serializedVersion: 2
+        x: 2144
+        y: 194
+        width: 10
+        height: 340
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb31fbf5275cce90800000000000000
+      internalID: -7004127499815666748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_4
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 151
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd0a5d415fd4f2c00800000000000000
+      internalID: 878006167372407005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_5
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 150
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8aea31e0d9818cf0800000000000000
+      internalID: -251768573931099510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_6
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 151
+        width: 46
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef113992ba47a3010800000000000000
+      internalID: 1169375331741798910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_7
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 151
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395863d5f8ed8f720800000000000000
+      internalID: 2880296669028976019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_8
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 148
+        width: 81
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ad817c569b9dbe0800000000000000
+      internalID: -1451925558067144117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_9
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 146
+        width: 53
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf2ce9064023d740800000000000000
+      internalID: 5175515881965105084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_10
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 148
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9482d24196e4d5f30800000000000000
+      internalID: 4565891810440587337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_11
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 146
+        width: 90
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37b21ffbaea913b0800000000000000
+      internalID: -5541205812760627396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_12
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 149
+        width: 29
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee78803a3ac19270800000000000000
+      internalID: 8255601943217995488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_13
+      rect:
+        serializedVersion: 2
+        x: 1574
+        y: 150
+        width: 32
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cf80a824ca7dea0800000000000000
+      internalID: -5848016189333635997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_14
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 149
+        width: 69
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ef6ac29a02d40e0800000000000000
+      internalID: -2284133525036270046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_15
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 146
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b9ba8befe16fc4d0800000000000000
+      internalID: -3112161134412908111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_16
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 150
+        width: 147
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6173c77bb47dad060800000000000000
+      internalID: 6979127292764894998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledPixelButton_17
+      rect:
+        serializedVersion: 2
+        x: 1989
+        y: 150
+        width: 56
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5f6325cc9e6bf80800000000000000
+      internalID: -8091022616762583628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 55f65f32d90b73f4bbaf72d329b5227c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DisabledPixelButton_0: 1301683278140241901
+      DisabledPixelButton_1: 3993732053146131495
+      DisabledPixelButton_10: 4565891810440587337
+      DisabledPixelButton_11: -5541205812760627396
+      DisabledPixelButton_12: 8255601943217995488
+      DisabledPixelButton_13: -5848016189333635997
+      DisabledPixelButton_14: -2284133525036270046
+      DisabledPixelButton_15: -3112161134412908111
+      DisabledPixelButton_16: 6979127292764894998
+      DisabledPixelButton_17: -8091022616762583628
+      DisabledPixelButton_2: 6574493110384738418
+      DisabledPixelButton_3: -7004127499815666748
+      DisabledPixelButton_4: 878006167372407005
+      DisabledPixelButton_5: -251768573931099510
+      DisabledPixelButton_6: 1169375331741798910
+      DisabledPixelButton_7: 2880296669028976019
+      DisabledPixelButton_8: -1451925558067144117
+      DisabledPixelButton_9: 5175515881965105084
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
