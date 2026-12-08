@@ -1,10 +1,70 @@
 fileFormatVersion: 2
-guid: 84f4ab3588d67a54296c410be4130940
+guid: 5fa7f9ea2be357547a56efc12b1b2b41
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2325491532054641521
-    second: Job_Huntert_PauseMenuArt_0
+      213: -4215829078481906859
+    second: JobHunterGameOver_0
+  - first:
+      213: 5580842273860734639
+    second: JobHunterGameOver_1
+  - first:
+      213: -5378296715297026508
+    second: JobHunterGameOver_2
+  - first:
+      213: -5140502309109686197
+    second: JobHunterGameOver_3
+  - first:
+      213: -266238073954566284
+    second: JobHunterGameOver_4
+  - first:
+      213: 316616035255135331
+    second: JobHunterGameOver_5
+  - first:
+      213: -2372730449475901754
+    second: JobHunterGameOver_6
+  - first:
+      213: -3872251966465047101
+    second: JobHunterGameOver_7
+  - first:
+      213: 1218141646607303388
+    second: JobHunterGameOver_8
+  - first:
+      213: -4750490646956249008
+    second: JobHunterGameOver_9
+  - first:
+      213: -3230528711142971053
+    second: JobHunterGameOver_10
+  - first:
+      213: 6755155830324172349
+    second: JobHunterGameOver_11
+  - first:
+      213: 3519130871755465885
+    second: JobHunterGameOver_12
+  - first:
+      213: 493436527903405737
+    second: JobHunterGameOver_13
+  - first:
+      213: 1123032362205803830
+    second: JobHunterGameOver_14
+  - first:
+      213: -4868578046803485346
+    second: JobHunterGameOver_15
+  - first:
+      213: 6260374203117603085
+    second: JobHunterGameOver_16
+  - first:
+      213: 5528338388401354964
+    second: JobHunterGameOver_17
+  - first:
+      213: 2451241872964255826
+    second: JobHunterGameOver_18
+  - first:
+      213: -6666609647266012412
+    second: JobHunterGameOver_19
+  - first:
+      213: 5789459328147307527
+    second: JobHunterGameOver_20
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,23 +175,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Job_Huntert_PauseMenuArt_0
+      name: JobHunterGameOver_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 50
-        width: 1512
-        height: 871
+        x: 203
+        y: 95
+        width: 1272
+        height: 753
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 17bbb483a3ec54020800000000000000
-      internalID: 2325491532054641521
+      spriteID: 553d25f1acd5e75c0800000000000000
+      internalID: -4215829078481906859
       vertices: []
       indices: 
       edges: []
@@ -140,7 +200,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 4c5ecd34eac524a49bcfc254d7c813e7
     internalID: 0
     vertices: []
     indices: 
@@ -150,7 +210,27 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Job_Huntert_PauseMenuArt_0: 2325491532054641521
+      JobHunterGameOver_0: -4215829078481906859
+      JobHunterGameOver_1: 5580842273860734639
+      JobHunterGameOver_10: -3230528711142971053
+      JobHunterGameOver_11: 6755155830324172349
+      JobHunterGameOver_12: 3519130871755465885
+      JobHunterGameOver_13: 493436527903405737
+      JobHunterGameOver_14: 1123032362205803830
+      JobHunterGameOver_15: -4868578046803485346
+      JobHunterGameOver_16: 6260374203117603085
+      JobHunterGameOver_17: 5528338388401354964
+      JobHunterGameOver_18: 2451241872964255826
+      JobHunterGameOver_19: -6666609647266012412
+      JobHunterGameOver_2: -5378296715297026508
+      JobHunterGameOver_20: 5789459328147307527
+      JobHunterGameOver_3: -5140502309109686197
+      JobHunterGameOver_4: -266238073954566284
+      JobHunterGameOver_5: 316616035255135331
+      JobHunterGameOver_6: -2372730449475901754
+      JobHunterGameOver_7: -3872251966465047101
+      JobHunterGameOver_8: 1218141646607303388
+      JobHunterGameOver_9: -4750490646956249008
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
