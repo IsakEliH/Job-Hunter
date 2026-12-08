@@ -126,7 +126,7 @@ MonoBehaviour:
   isGameOver: 0
   isPaused: 0
   isGameWon: 0
-  timeManager: {fileID: 6260682466615541728}
+  timeManager: {fileID: 5592040828015664961, guid: f6e7d06a73f867e47bc3c00f7fa5c959, type: 3}
   saveManager: {fileID: 1993826199588220959}
   gameOverManager: {fileID: 3326768352946838199}
   pauseManager: {fileID: 3450503382608779172}
@@ -1102,7 +1102,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de963ae765e24e64abaad35d2a112dd5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  timeManager: {fileID: 6260682466615541728}
+  timeManager: {fileID: 0}
   saveManager: {fileID: 1993826199588220959}
   timeText: {fileID: 486312026329394889}
   bestTimeText: {fileID: 1472201141291457143}
@@ -1211,7 +1211,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3627338671554047248}
-  - {fileID: 2055141093942667321}
   - {fileID: 4593939199608129275}
   - {fileID: 3594064830180580595}
   - {fileID: 2515961429061314972}
@@ -1358,52 +1357,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!1 &6852027114262925316
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2055141093942667321}
-  - component: {fileID: 6260682466615541728}
-  m_Layer: 0
-  m_Name: TimeManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2055141093942667321
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6852027114262925316}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 7427688467024769055}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &6260682466615541728
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6852027114262925316}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8788501db7b4b9d4086cd85160a49b04, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TimeManager
-  currentTime: 0
-  timerRunning: 0
 --- !u!1 &7267313677715285001
 GameObject:
   m_ObjectHideFlags: 0

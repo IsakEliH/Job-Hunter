@@ -28,7 +28,7 @@ public class GameManager : MonoBehaviour
     public bool isPaused = false;
     public bool isGameWon = false;
 
-    public TimeManager timeManager;
+
     public SaveManager saveManager;
     public GameOverManager gameOverManager;
     public PauseManager pauseManager;
@@ -54,8 +54,11 @@ public class GameManager : MonoBehaviour
 
         Time.timeScale = 1f;
 
-        timeManager.startTimer();
-
+        if (!TimeManager.Instance.timerRunning)
+        {
+            Debug.Log("Starting new timer");
+            TimeManager.Instance.restartTimer();
+        }
     }
 
     public void gameOver()
@@ -67,8 +70,7 @@ public class GameManager : MonoBehaviour
         isPaused = false;
         isGameWon = false;
 
-        timeManager.stopTimer();
-        // Time.timeScale = 0f;
+        TimeManager.Instance.stopTimer();
         gameOverManager.GameOver();
         Debug.Log("GameOver Overlay is active");
 
@@ -78,6 +80,8 @@ public class GameManager : MonoBehaviour
     public void restartGame()
     {
         Time.timeScale = 1f;
+
+        TimeManager.Instance.stopTimer();
 
         SceneManager.LoadScene(
             SceneManager.GetActiveScene().name
@@ -91,7 +95,6 @@ public class GameManager : MonoBehaviour
         isGameRunning = false;
         isPaused = true;
 
-        // Time.timeScale = 0f;
         pauseManager.PauseGame();
         Debug.Log("PauseGame Overlay activated");
     }
@@ -103,7 +106,6 @@ public class GameManager : MonoBehaviour
         isGameRunning = true;
         isPaused = false;
 
-        // Time.timeScale = 1f;
         pauseManager.ResumeGame();
         Debug.Log("PauseGame Overlay deactivated");
     }
@@ -118,9 +120,9 @@ public class GameManager : MonoBehaviour
         isGameOver = false;
         isGameWon = true;
 
-        timeManager.stopTimer();
+        TimeManager.Instance.stopTimer();
 
-        saveManager.saveBestTime(timeManager.getTime());
+        saveManager.saveBestTime(TimeManager.Instance.getTime());
 
         Time.timeScale = 0f;
     }
@@ -128,6 +130,8 @@ public class GameManager : MonoBehaviour
     public void returnToMenu()
     {
         Time.timeScale = 1f;
+
+        TimeManager.Instance.stopTimer();
 
         SceneManager.LoadScene("MainMenu");
     }
@@ -170,7 +174,4 @@ public class GameManager : MonoBehaviour
         if (Keyboard.current.hKey.wasPressedThisFrame)
             saveManager.resetBestTime();
     }
-
-
-
 }
