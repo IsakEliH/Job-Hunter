@@ -32,6 +32,7 @@ public class GameManager : MonoBehaviour
     public SaveManager saveManager;
     public GameOverManager gameOverManager;
     public PauseManager pauseManager;
+    public SettingsManager settingsManager;
 
     void Awake()
     {
@@ -85,7 +86,7 @@ public class GameManager : MonoBehaviour
 
     public void pauseGame()
     {
-        if (!isGameRunning) return;
+        if (!isGameRunning || settingsManager.settingsOpen) return;
 
         isGameRunning = false;
         isPaused = true;
@@ -97,7 +98,7 @@ public class GameManager : MonoBehaviour
 
     public void resumeGame()
     {
-        if (!isPaused) return;
+        if (!isPaused || settingsManager.settingsOpen) return;
 
         isGameRunning = true;
         isPaused = false;

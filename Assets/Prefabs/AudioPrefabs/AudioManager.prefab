@@ -324,10 +324,14 @@ MonoBehaviour:
   sfxSource: {fileID: 7925832310809817129}
   uiSource: {fileID: 1877796497841379068}
   ambienceSource: {fileID: 2673030178406563433}
-  buttonClick: {fileID: 8300000, guid: 348ccf79dd5296146a375a4305ca0cb7, type: 3}
+  buttonClick: {fileID: 8300000, guid: b346decbd41472e48be62fc83fc6b571, type: 3}
   buttonHover: {fileID: 8300000, guid: 0f0cbe980505ec4459ba296d7a2d6325, type: 3}
+  pauseMenu: {fileID: 8300000, guid: 91e60e59bafb7a84eb11c63de9a16ddb, type: 3}
+  unPauseMenu: {fileID: 8300000, guid: 04305e464b0d5ee4d8fa55a4806552f7, type: 3}
   tokenUsageSound: {fileID: 8300000, guid: 09777f0e3791fbb45be8f8ffb85890e9, type: 3}
   enemySpottedSound: {fileID: 8300000, guid: 2322c3e7b85f4384b90161964a09d8d3, type: 3}
+  elevatorSound: {fileID: 0}
+  footstepSound: {fileID: 0}
 --- !u!1 &3533119478881274162
 GameObject:
   m_ObjectHideFlags: 0

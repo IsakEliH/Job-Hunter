@@ -15,6 +15,8 @@ public class AudioManager : MonoBehaviour
     [Header("UI Sound Clips")]
     [SerializeField] private AudioClip buttonClick;
     [SerializeField] private AudioClip buttonHover;
+    [SerializeField] private AudioClip pauseMenu;
+    [SerializeField] private AudioClip unPauseMenu;
 
     [Header("Audio")]
     [SerializeField] private AudioClip tokenUsageSound;
@@ -107,6 +109,14 @@ public class AudioManager : MonoBehaviour
     public void PlayButtonHover()
     {
         PlayUI(buttonHover);
+    }
+    public void PlayPauseMenu()
+    {
+        PlayUI(pauseMenu);
+    }
+    public void PlayUnPauseMenu()
+    {
+        PlayUI(unPauseMenu);
     }
 
     // ---------------- AMBIENCE ----------------

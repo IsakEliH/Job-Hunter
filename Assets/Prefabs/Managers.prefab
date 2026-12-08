@@ -130,6 +130,7 @@ MonoBehaviour:
   saveManager: {fileID: 1993826199588220959}
   gameOverManager: {fileID: 3326768352946838199}
   pauseManager: {fileID: 3450503382608779172}
+  settingsManager: {fileID: 8788950830956220295}
 --- !u!1 &2909611706859418369
 GameObject:
   m_ObjectHideFlags: 0
@@ -1898,6 +1899,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SettingsManager
   settingsPanel: {fileID: 2909611706859418369}
   pauseMenuPanel: {fileID: 4108462406333591746}
+  settingsOpen: 0
 --- !u!1001 &179571578565797924
 PrefabInstance:
   m_ObjectHideFlags: 0
