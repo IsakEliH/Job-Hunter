@@ -160,6 +160,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 5260205673056992833}
   - {fileID: 2047234412105674673}
   - {fileID: 8418817206915816291}
   m_Father: {fileID: 3641307808402315822}
@@ -1802,6 +1803,55 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &9107340782100887088
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5260205673056992833}
+  - component: {fileID: 2286435008951676795}
+  m_Layer: 0
+  m_Name: AudioSettingsUI
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5260205673056992833
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9107340782100887088}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
+  m_Children: []
+  m_Father: {fileID: 1122770965168781114}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2286435008951676795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9107340782100887088}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 880eacba7a62e7845905b7315f8cce8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingsUI
+  masterSlider: {fileID: 6936595685625010525}
+  musicSlider: {fileID: 5155138783097631811}
+  sfxSlider: {fileID: 3327474749729014598}
+  uiSlider: {fileID: 561159279255347322}
+  ambienceSlider: {fileID: 4693868038528001349}
 --- !u!1 &9165970394712444178
 GameObject:
   m_ObjectHideFlags: 0
@@ -2287,10 +2337,14 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
+      objectReference: {fileID: 2286435008951676795}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetUIVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioSettingsUI, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2670976020570986206, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2349,6 +2403,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+--- !u!114 &561159279255347322 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+  m_PrefabInstance: {fileID: 1738030823102956998}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!224 &1392877797195818624 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 813681662521631558, guid: 05418bb494693034891bc887412bbdf0, type: 3}
@@ -2787,10 +2852,14 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
+      objectReference: {fileID: 2286435008951676795}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetSFXVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioSettingsUI, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2670976020570986206, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2849,6 +2918,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+--- !u!114 &3327474749729014598 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+  m_PrefabInstance: {fileID: 3601342656270608122}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!224 &4228964959920407996 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 813681662521631558, guid: 05418bb494693034891bc887412bbdf0, type: 3}
@@ -3285,10 +3365,14 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
+      objectReference: {fileID: 2286435008951676795}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetMusicVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioSettingsUI, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2670976020570986206, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_AnchorMax.y
@@ -3349,6 +3433,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+--- !u!114 &5155138783097631811 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+  m_PrefabInstance: {fileID: 6367423431273157119}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!224 &5987367440073421497 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 813681662521631558, guid: 05418bb494693034891bc887412bbdf0, type: 3}
@@ -3501,10 +3596,14 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
+      objectReference: {fileID: 2286435008951676795}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetAmbienceVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioSettingsUI, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2670976020570986206, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_AnchorMax.y
@@ -3563,6 +3662,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+--- !u!114 &4693868038528001349 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+  m_PrefabInstance: {fileID: 6842342961017241849}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!224 &6178416981223023551 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 813681662521631558, guid: 05418bb494693034891bc887412bbdf0, type: 3}
@@ -3715,10 +3825,14 @@ PrefabInstance:
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 7723521610098695174, guid: c379fe4115194b743854fa678de65f0d, type: 3}
+      objectReference: {fileID: 2286435008951676795}
     - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetMasterVolume
+      objectReference: {fileID: 0}
+    - target: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: AudioSettingsUI, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2670976020570986206, guid: 05418bb494693034891bc887412bbdf0, type: 3}
       propertyPath: m_AnchorMax.y
@@ -3793,6 +3907,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+--- !u!114 &6936595685625010525 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2294331908816283068, guid: 05418bb494693034891bc887412bbdf0, type: 3}
+  m_PrefabInstance: {fileID: 9193157119463472353}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!224 &8421274560843800487 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 813681662521631558, guid: 05418bb494693034891bc887412bbdf0, type: 3}

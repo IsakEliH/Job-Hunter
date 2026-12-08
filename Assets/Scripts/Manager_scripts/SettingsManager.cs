@@ -14,7 +14,7 @@ public class SettingsManager : MonoBehaviour
 
     public void OpenSettings()
     {
-        openedFromPauseMenu = pauseMenuPanel != null 
+        openedFromPauseMenu = pauseMenuPanel != null
                               && pauseMenuPanel.activeInHierarchy;
 
         if (openedFromPauseMenu)
@@ -27,6 +27,8 @@ public class SettingsManager : MonoBehaviour
 
     public void CloseSettings()
     {
+        AudioManager.Instance.Settings.SaveSettings();
+
         settingsPanel.SetActive(false);
 
         if (openedFromPauseMenu)
