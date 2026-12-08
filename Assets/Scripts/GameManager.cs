@@ -6,8 +6,10 @@ public class GameManager : MonoBehaviour
 
     //Start Game
 
+
     //Game Over
     //Restart Game
+
 
     //Pause Game
     //Resume game
@@ -29,6 +31,7 @@ public class GameManager : MonoBehaviour
     public TimeManager timeManager;
     public SaveManager saveManager;
     public GameOverManager gameOverManager;
+    public PauseManager pauseManager;
 
     void Awake()
     {
@@ -87,7 +90,9 @@ public class GameManager : MonoBehaviour
         isGameRunning = false;
         isPaused = true;
 
-        Time.timeScale = 0f;
+        // Time.timeScale = 0f;
+        pauseManager.PauseGame();
+        Debug.Log("PauseGame Overlay activated");
     }
 
     public void resumeGame()
@@ -97,7 +102,9 @@ public class GameManager : MonoBehaviour
         isGameRunning = true;
         isPaused = false;
 
-        Time.timeScale = 1f;
+        // Time.timeScale = 1f;
+        pauseManager.ResumeGame();
+        Debug.Log("PauseGame Overlay deactivated");
     }
 
     public void winGame()
@@ -150,9 +157,8 @@ public class GameManager : MonoBehaviour
     {
         if (Keyboard.current == null) return;
 
-        if (Keyboard.current.pKey.wasPressedThisFrame)
+        if (Keyboard.current.pKey.wasPressedThisFrame || Keyboard.current.escapeKey.wasPressedThisFrame)
             togglePause();
-
 
         if (Keyboard.current.lKey.wasPressedThisFrame)
             gameOver();
