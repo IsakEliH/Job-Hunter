@@ -74,6 +74,8 @@ public class EnemyAI : MonoBehaviour
     private static readonly List<EnemyAI> allEnemies = new List<EnemyAI>();
 
     private NavMeshAgent agent;
+    [SerializeField, Min(0.1f)] private float footstepDistance = 1.6f;
+    private float distanceSinceFootstep;
     private EnemyVision vision;
     private Transform player;
 
@@ -172,6 +174,7 @@ public class EnemyAI : MonoBehaviour
     void LateUpdate()
     {
         UpdateAnimation();
+        UpdateFootsteps();
     }
 
     void UpdateAnimation()
@@ -595,5 +598,20 @@ public class EnemyAI : MonoBehaviour
         ChangeState(State.Patrol);
     }
 
+    private void UpdateFootsteps()
+    {
+        if (agent.velocity.sqrMagnitude <= 0.01f)
+        {
+            distanceSinceFootstep = 0f;
+            return;
+        }
 
+        distanceSinceFootstep += agent.velocity.magnitude * Time.deltaTime;
+
+        if (distanceSinceFootstep >= footstepDistance)
+        {
+            distanceSinceFootstep %= footstepDistance;
+            AudioManager.Instance?.PlayEnemyFootstepSound();
+        }
+    }
 }
