@@ -40,8 +40,10 @@ public class GameManager : MonoBehaviour
     }
     void Start()
     {
-        startGame();
-
+        if (SceneManager.GetActiveScene().name != "MainMenu")
+        {
+            startGame();
+        }
     }
 
 
@@ -71,6 +73,7 @@ public class GameManager : MonoBehaviour
         isGameWon = false;
 
         TimeManager.Instance.stopTimer();
+        AudioManager.Instance?.PlayGameOverSound();
         gameOverManager.GameOver();
         Debug.Log("GameOver Overlay is active");
 
@@ -123,7 +126,7 @@ public class GameManager : MonoBehaviour
         TimeManager.Instance.stopTimer();
 
         saveManager.saveBestTime(TimeManager.Instance.getTime());
-
+        AudioManager.Instance?.PlayVictorySound();
         Time.timeScale = 0f;
     }
 

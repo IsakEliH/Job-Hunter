@@ -49,6 +49,7 @@ public class Elevator : MonoBehaviour
         if (HasAllKeys())
         {
             gameObject.GetComponent<SpriteRenderer>().sprite = openElevator;
+            AudioManager.Instance?.PlayElevatorOpenSound();
         }
 
         if (HasAllKeys() && playerInArea && Keyboard.current.eKey.isPressed)

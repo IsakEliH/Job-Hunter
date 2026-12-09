@@ -11,7 +11,7 @@ public class PauseManager : MonoBehaviour
     {
         pauseMenuPanel.SetActive(true);
         Time.timeScale = 0f;
-        AudioManager.Instance?.PlayPauseMenu();
+        AudioManager.Instance?.PlayOpenMenu();
     }
     public void ResumeGame()
     {
