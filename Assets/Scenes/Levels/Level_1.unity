@@ -1404,7 +1404,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.4745098, g: 0.19215688, b: 0.20828296, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -1454,7 +1454,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.4580977, y: -4.37307, z: -10}
+  m_LocalPosition: {x: 2.2439742, y: -4.36895, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -18991,6 +18991,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 131500527779916520, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 424079746124571187, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1
@@ -19043,6 +19047,18 @@ PrefabInstance:
       propertyPath: exhaustMarker
       value: 
       objectReference: {fileID: 436802518}
+    - target: {fileID: 3957903799610205689, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
+      propertyPath: tokenText
+      value: 
+      objectReference: {fileID: 1013575361}
+    - target: {fileID: 3957903799610205689, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
+      propertyPath: enemies.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3957903799610205689, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
+      propertyPath: 'enemies.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1349472211}
     - target: {fileID: 4026400634262733405, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
       propertyPath: tokenText
       value: 
@@ -19055,6 +19071,10 @@ PrefabInstance:
       propertyPath: 'enemies.Array.data[0]'
       value: 
       objectReference: {fileID: 1349472211}
+    - target: {fileID: 6542896154568323374, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

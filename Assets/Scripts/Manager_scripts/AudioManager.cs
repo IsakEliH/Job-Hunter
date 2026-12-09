@@ -82,7 +82,9 @@ public class AudioManager : MonoBehaviour
     }
     public void PlayFootstepSound()
     {
-        PlaySFX(footstepSound);
+        if (footstepSound == null) return;
+        const float volumeScale = 0.5f;
+        sfxSource.PlayOneShot(footstepSound, volumeScale);
     }
     public void PlayTokenSound()
     {
@@ -90,7 +92,10 @@ public class AudioManager : MonoBehaviour
     }
     public void PlayEnemySpottedSound()
     {
-        PlaySFX(enemySpottedSound);
+        if (enemySpottedSound == null) return;
+
+        const float volumeScale = 0.5f;
+        sfxSource.PlayOneShot(enemySpottedSound, volumeScale);
     }
     public void PlayElevatorSound()
     {

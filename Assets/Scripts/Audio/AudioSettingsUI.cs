@@ -17,22 +17,19 @@ public class AudioSettingsUI : MonoBehaviour
 
     private void LoadSettings()
     {
-        LoadSlider(masterSlider, "MasterVolume", 1f);
-        LoadSlider(musicSlider, "MusicVolume", 0.7f);
-        LoadSlider(sfxSlider, "SFXVolume", 1f);
-        LoadSlider(uiSlider, "UIVolume", 0.8f);
-        LoadSlider(ambienceSlider, "AmbienceVolume", 0.6f);
+        LoadSlider(masterSlider, "MasterVolume");
+        LoadSlider(musicSlider, "MusicVolume");
+        LoadSlider(sfxSlider, "SFXVolume");
+        LoadSlider(uiSlider, "UIVolume");
+        LoadSlider(ambienceSlider, "AmbienceVolume");
     }
 
-    private void LoadSlider(Slider slider, string key, float defaultValue)
+    private void LoadSlider(Slider slider, string key)
     {
-        float value = PlayerPrefs.GetFloat(key, defaultValue);
-
+        float value = AudioSettings.GetSavedVolume(key);
         slider.SetValueWithoutNotify(value);
 
-        SliderPercentage percentage =
-            slider.GetComponentInParent<SliderPercentage>();
-
+        SliderPercentage percentage = slider.GetComponentInParent<SliderPercentage>();
         if (percentage != null)
         {
             percentage.UpdatePercentage(value);
