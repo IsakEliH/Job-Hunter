@@ -11,12 +11,12 @@ public class PauseManager : MonoBehaviour
     {
         pauseMenuPanel.SetActive(true);
         Time.timeScale = 0f;
-        AudioManager.Instance?.PlayPauseMenu();
+        AudioManager.Instance?.PlayOpenMenu();
     }
     public void ResumeGame()
     {
         pauseMenuPanel.SetActive(false);
         Time.timeScale = 1f;
-        AudioManager.Instance?.PlayUnPauseMenu();
+        // AudioManager.Instance?.PlayUnPauseMenu();
     }
 }
