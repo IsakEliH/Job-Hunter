@@ -9,6 +9,8 @@ public class FinalPrompt : MonoBehaviour
 
     [SerializeField] private Sprite claudeSquinting;
 
+    [SerializeField] private VictoryManager victoryManager;
+
     private bool promptAllowed;
     public bool gameCompleted;
 
@@ -47,16 +49,23 @@ public class FinalPrompt : MonoBehaviour
     {
         interactionBubble.gameObject.SetActive(false);
         speechBubble.Setup("Hey Claude, make me boss make no mistakes");
-        Invoke(nameof(stale), 5f);
+
+        Invoke(nameof(claudeAnswer), 5f);
         
         Debug.Log("Game Complete");
         gameCompleted = true;
 
+        Invoke(nameof(victory), 7.5f);
     }
 
-    void stale()
+    void claudeAnswer()
     {
         gameObject.GetComponent<SpriteRenderer>().sprite = claudeSquinting;
         claude.Setup("I will get right on it for you");
+    }
+
+    void victory()
+    {
+        victoryManager.Victory();
     }
 }
