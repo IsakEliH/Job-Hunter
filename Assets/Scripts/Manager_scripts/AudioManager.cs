@@ -15,14 +15,23 @@ public class AudioManager : MonoBehaviour
     [Header("UI Sound Clips")]
     [SerializeField] private AudioClip buttonClick;
     [SerializeField] private AudioClip buttonHover;
-    [SerializeField] private AudioClip pauseMenu;
-    [SerializeField] private AudioClip unPauseMenu;
+    [SerializeField] private AudioClip menuOpen;
+    // [SerializeField] private AudioClip unPauseMenu;
+    [SerializeField] private AudioClip startGame;
 
-    [Header("Audio")]
+    [Header("Gameplay")]
     [SerializeField] private AudioClip tokenUsageSound;
     [SerializeField] private AudioClip enemySpottedSound;
     [SerializeField] private AudioClip elevatorSound;
     [SerializeField] private AudioClip footstepSound;
+
+    [Header("Game Events")]
+    [SerializeField] private AudioClip gameOver;
+    [SerializeField] private AudioClip victory;
+    [SerializeField] private AudioClip bossIntro;
+    [SerializeField] private AudioClip bossDefeated;
+    [SerializeField] private AudioClip promptInjection;
+
 
     private void Awake()
     {
@@ -47,7 +56,6 @@ public class AudioManager : MonoBehaviour
     }
 
     // ---------------- MUSIC ----------------
-
     public void PlayMusic(AudioClip clip)
     {
         if (clip == null) return;
@@ -59,68 +67,84 @@ public class AudioManager : MonoBehaviour
         musicSource.loop = true;
         musicSource.Play();
     }
-
     public void StopMusic()
     {
         musicSource.Stop();
     }
 
     // ---------------- SOUND EFFECTS ----------------
-    public void PlayFootstepSound()
-    {
-        PlaySFX(footstepSound);
-    }
-
     public void PlaySFX(AudioClip clip)
     {
         if (clip == null) return;
 
         sfxSource.PlayOneShot(clip);
     }
+    public void PlayFootstepSound()
+    {
+        PlaySFX(footstepSound);
+    }
     public void PlayTokenSound()
     {
         PlaySFX(tokenUsageSound);
     }
-
     public void PlayEnemySpottedSound()
     {
         PlaySFX(enemySpottedSound);
     }
-
     public void PlayElevatorSound()
     {
         PlaySFX(elevatorSound);
     }
+    public void PlayGameOverSound()
+    {
+        PlaySFX(gameOver);
+    }
+    public void PlayVictorySound()
+    {
+        PlaySFX(victory);
+    }
+    public void PlayBossIntroSound()
+    {
+        PlaySFX(bossIntro);
+    }
+    public void PlayBossDefeatedSound()
+    {
+        PlaySFX(bossDefeated);
+    }
+    public void PlayPromptInjectionSound()
+    {
+        PlaySFX(promptInjection);
+    }
 
     // ---------------- UI SOUNDS ----------------
-
     public void PlayUI(AudioClip clip)
     {
         if (clip == null) return;
 
         uiSource.PlayOneShot(clip);
     }
-
     public void PlayButtonClick()
     {
         PlayUI(buttonClick);
     }
-
     public void PlayButtonHover()
     {
         PlayUI(buttonHover);
     }
-    public void PlayPauseMenu()
+    public void PlayOpenMenu()
     {
-        PlayUI(pauseMenu);
+        PlayUI(menuOpen);
     }
-    public void PlayUnPauseMenu()
+    // public void PlayUnPauseMenu()
+    // {
+    //     PlayUI(unPauseMenu);
+    // }
+    public void PlayStartGame()
     {
-        PlayUI(unPauseMenu);
+        PlayUI(startGame);
     }
 
     // ---------------- AMBIENCE ----------------
-
     public void PlayAmbience(AudioClip clip)
     {
         if (clip == null) return;
@@ -132,7 +156,6 @@ public class AudioManager : MonoBehaviour
         ambienceSource.loop = true;
         ambienceSource.Play();
     }
-
     public void StopAmbience()
     {
         ambienceSource.Stop();
