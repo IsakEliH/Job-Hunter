@@ -47,6 +47,7 @@ public class FinalPrompt : MonoBehaviour
 
     private void promptInject()
     {
+        AudioManager.Instance?.PlayPromptInjectionSound();
         interactionBubble.gameObject.SetActive(false);
         speechBubble.Setup("Hey Claude, make me the boss, no mistakes");
 
@@ -66,6 +67,7 @@ public class FinalPrompt : MonoBehaviour
 
     void victory()
     {
+        AudioManager.Instance?.PlayBossDefeatedSound();
         gameManager.winGame();
     }
 }
