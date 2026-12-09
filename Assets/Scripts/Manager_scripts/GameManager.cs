@@ -31,6 +31,7 @@ public class GameManager : MonoBehaviour
 
     public SaveManager saveManager;
     public GameOverManager gameOverManager;
+    public VictoryManager victoryManager;
     public PauseManager pauseManager;
     public SettingsManager settingsManager;
 
@@ -45,7 +46,6 @@ public class GameManager : MonoBehaviour
             startGame();
         }
     }
-
 
     public void startGame()
     {
@@ -62,7 +62,6 @@ public class GameManager : MonoBehaviour
             TimeManager.Instance.restartTimer();
         }
     }
-
     public void gameOver()
     {
         Debug.Log("Game Over");
@@ -73,11 +72,10 @@ public class GameManager : MonoBehaviour
         isGameWon = false;
 
         TimeManager.Instance.stopTimer();
+        TimeManager.Instance.caughtCount++; // Increment the caught count when the game is over
         AudioManager.Instance?.PlayGameOverSound();
         gameOverManager.GameOver();
         Debug.Log("GameOver Overlay is active");
-
-
     }
 
     public void restartGame()
@@ -125,9 +123,12 @@ public class GameManager : MonoBehaviour
 
         TimeManager.Instance.stopTimer();
 
-        saveManager.saveBestTime(TimeManager.Instance.getTime());
+        float finishTime = TimeManager.Instance.getTime();
+        saveManager.saveBestTime(finishTime);
+        Debug.Log($"Finish: {finishTime:F2}s | Saved best: {saveManager.loadBestTime():F2}s");
         AudioManager.Instance?.PlayVictorySound();
-        Time.timeScale = 0f;
+        victoryManager.Victory();
+        Debug.Log("Victory Overlay is active");
     }
 
     public void returnToMenu()

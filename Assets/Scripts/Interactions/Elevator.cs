@@ -18,6 +18,7 @@ public class Elevator : MonoBehaviour
     private bool playerInArea;
 
     private bool doorOpen;
+    private bool hasOpened;
 
     public bool HasAllKeys()
     {
@@ -46,13 +47,21 @@ public class Elevator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (HasAllKeys())
+        if (!hasOpened && HasAllKeys())
         {
-            gameObject.GetComponent<SpriteRenderer>().sprite = openElevator;
+            hasOpened = true;
+            GetComponent<SpriteRenderer>().sprite = openElevator;
             AudioManager.Instance?.PlayElevatorOpenSound();
+
+            if (playerInArea)
+            {
+                requirements.gameObject.SetActive(false);
+                enterElevator.gameObject.SetActive(true);
+            }
         }
 
-        if (HasAllKeys() && playerInArea && Keyboard.current.eKey.isPressed)
+        if (hasOpened && playerInArea && Keyboard.current != null &&
+            Keyboard.current.eKey.wasPressedThisFrame)
         {
             levelComplete();
         }
