@@ -741,6 +741,7 @@ GameObject:
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
   - component: {fileID: 519420033}
+  - component: {fileID: 519420034}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -860,7 +861,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.2439742, y: -4.36895, z: -10}
+  m_LocalPosition: {x: 0.4580977, y: -4.37307, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -898,6 +899,24 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!114 &519420034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fa6df37a8d501248ac473bf5f0a03a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelIntro
+  keycards:
+  - {fileID: 1227205794}
+  travelSeconds: 0.8
+  holdSeconds: 0.7
+  cameraFollow: {fileID: 519420033}
+  skipIntro: {fileID: 1725470377}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1344,6 +1363,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 641aaa580afedee4d9e2887e4359599e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeycardPickup
+--- !u!4 &1227205794 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 107608914560916399, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+  m_PrefabInstance: {fileID: 1227205792}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1239550255
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18140,6 +18164,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0668c2feb04e3c442b091ea898fac885, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
+--- !u!1 &1725470377 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6623492990616039074, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
+  m_PrefabInstance: {fileID: 30311976}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1747533892
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18470,6 +18499,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: tokenText
+      value: 
+      objectReference: {fileID: 1353692603}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: enemies.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[0]'
+      value: 
+      objectReference: {fileID: 694717434}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: tokenText
+      value: 
+      objectReference: {fileID: 1353692603}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: enemies.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[0]'
+      value: 
+      objectReference: {fileID: 694717434}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: Stamina
       value: 100
