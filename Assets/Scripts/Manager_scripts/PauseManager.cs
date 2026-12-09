@@ -18,6 +18,6 @@ public class PauseManager : MonoBehaviour
         pauseMenuPanel.SetActive(false);
         LevelIntro intro = FindAnyObjectByType<LevelIntro>();
         Time.timeScale = intro != null && intro.IsPlaying ? 0f : 1f;
-        AudioManager.Instance?.PlayUnPauseMenu();
+        //AudioManager.Instance?.PlayUnPauseMenu();
     }
 }
