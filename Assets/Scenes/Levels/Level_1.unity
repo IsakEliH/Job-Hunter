@@ -18412,6 +18412,52 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2111904039609711836, guid: 7cd9a0d1bb0b9cd4b8189e5f67698788, type: 3}
   m_PrefabInstance: {fileID: 1415065726}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2006944235
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2006944237}
+  - component: {fileID: 2006944236}
+  m_Layer: 0
+  m_Name: SceneAudio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2006944236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2006944235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20214fe0ad79bfa47ae0398a5db2ecf2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneAudio
+  music: {fileID: 8300000, guid: 85bcaf5e95ddf4249b28db8ad18f902f, type: 3}
+  ambience: {fileID: 8300000, guid: a1f613bb7fd3e4c43bf1163e977f6c4a, type: 3}
+--- !u!4 &2006944237
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2006944235}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &2027353323 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6411427133504700613, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
@@ -18606,3 +18652,4 @@ SceneRoots:
   - {fileID: 1960894018}
   - {fileID: 2052250286}
   - {fileID: 1245801643}
+  - {fileID: 2006944237}
