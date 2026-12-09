@@ -272,10 +272,6 @@ PrefabInstance:
       propertyPath: buttonClick
       value: 
       objectReference: {fileID: 8300000, guid: b346decbd41472e48be62fc83fc6b571, type: 3}
-    - target: {fileID: 5150278115159595543, guid: c379fe4115194b743854fa678de65f0d, type: 3}
-      propertyPath: elevatorOpenSound
-      value: 
-      objectReference: {fileID: 8300000, guid: 366a156367b102e4f9b2d02c588edff7, type: 3}
     - target: {fileID: 9186789763302993426, guid: c379fe4115194b743854fa678de65f0d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
