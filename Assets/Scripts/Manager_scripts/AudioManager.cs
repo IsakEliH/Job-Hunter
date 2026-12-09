@@ -25,6 +25,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip elevatorSound;
     [SerializeField] private AudioClip elevatorOpenSound;
     [SerializeField] private AudioClip footstepSound;
+    [SerializeField] private AudioClip enemyFootstepSound;
 
     [Header("Game Events")]
     [SerializeField] private AudioClip gameOver;
@@ -85,6 +86,12 @@ public class AudioManager : MonoBehaviour
         if (footstepSound == null) return;
         const float volumeScale = 0.5f;
         sfxSource.PlayOneShot(footstepSound, volumeScale);
+    }
+    public void PlayEnemyFootstepSound()
+    {
+        if (enemyFootstepSound == null) return;
+        const float volumeScale = 0.5f;
+        sfxSource.PlayOneShot(enemyFootstepSound, volumeScale);
     }
     public void PlayTokenSound()
     {

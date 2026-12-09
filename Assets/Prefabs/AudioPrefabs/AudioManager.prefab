@@ -333,6 +333,7 @@ MonoBehaviour:
   elevatorSound: {fileID: 0}
   elevatorOpenSound: {fileID: 0}
   footstepSound: {fileID: 8300000, guid: 1d9c2cfa5aeb3be4e82d5cdbd6e7071a, type: 3}
+  enemyFootstepSound: {fileID: 8300000, guid: b8875c1fdf0e70c45bd0c4e8b49099c4, type: 3}
   gameOver: {fileID: 8300000, guid: 06a23be8a25501a448e97e05055b96d1, type: 3}
   victory: {fileID: 8300000, guid: c7f1e4ac1efd530408e6a5ab5952b537, type: 3}
   bossIntro: {fileID: 8300000, guid: cbd778108d2ddaa48b2fdafe70e17292, type: 3}
