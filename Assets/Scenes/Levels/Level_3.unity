@@ -1160,6 +1160,7 @@ GameObject:
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
   - component: {fileID: 519420033}
+  - component: {fileID: 519420034}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -1317,6 +1318,25 @@ MonoBehaviour:
       m_PostInfinity: 2
       m_RotationOrder: 4
   CustomBlends: {fileID: 0}
+--- !u!114 &519420034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fa6df37a8d501248ac473bf5f0a03a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelIntro
+  keycards:
+  - {fileID: 1227205794}
+  - {fileID: 1217722724}
+  travelSeconds: 0.8
+  holdSeconds: 0.7
+  cameraFollow: {fileID: 519420033}
+  skipIntro: {fileID: 1156023533}
 --- !u!4 &520945123 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8991985021772093894, guid: 67eefdae10c226949902c1935bfcc4f6, type: 3}
@@ -2581,6 +2601,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PatrolPoint
   waitTime: 3
+--- !u!1 &1156023533 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6623492990616039074, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
+  m_PrefabInstance: {fileID: 30311976}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1166715834
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2713,6 +2738,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 240457173601567950, guid: b6a1bf213dc07d8459869ebdfeafa047, type: 3}
   m_PrefabInstance: {fileID: 1201940760}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1217722724 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 107608914560916399, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+  m_PrefabInstance: {fileID: 311283484}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1227205792
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2784,6 +2814,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 641aaa580afedee4d9e2887e4359599e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeycardPickup
+--- !u!4 &1227205794 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 107608914560916399, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+  m_PrefabInstance: {fileID: 1227205792}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1236634115
 GameObject:
   m_ObjectHideFlags: 0
@@ -44203,16 +44238,8 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2710135866997808534, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: m_SortingOrder
-      value: 15
-      objectReference: {fileID: 0}
     - target: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Name
-      value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: m_TagString
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 6411427133504700613, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
@@ -44255,18 +44282,50 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: Stamina
-      value: 100
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: tokenText
+      value: 
+      objectReference: {fileID: 1353692603}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2131833527}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1110549511}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[2]'
+      value: 
+      objectReference: {fileID: 884596828}
+    - target: {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[3]'
+      value: 
+      objectReference: {fileID: 906137489}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: tokenText
+      value: 
+      objectReference: {fileID: 1353692603}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: enemies.Array.size
+      value: 4
       objectReference: {fileID: 0}
-    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: runCost
-      value: 25
-      objectReference: {fileID: 0}
-    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: MaxStamina
-      value: 100
-      objectReference: {fileID: 0}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2131833527}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1110549511}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[2]'
+      value: 
+      objectReference: {fileID: 884596828}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: 'enemies.Array.data[3]'
+      value: 
+      objectReference: {fileID: 906137489}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: StaminaBar
       value: 
@@ -44275,47 +44334,11 @@ PrefabInstance:
       propertyPath: exhaustMarker
       value: 
       objectReference: {fileID: 1397491931}
-    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: recoverThreshold
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: staminaRefillRate
-      value: 15
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5528902753121388329}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
---- !u!1 &5528902753121388328 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-  m_PrefabInstance: {fileID: 5528902753121388327}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &5528902753121388329
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5528902753121388328}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ff59c51ca04015c4d80bf9706235bbe2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TokenPlacer
-  tokenPrefab: {fileID: 5325513007704570009, guid: a15bf957a51f8ae4cbbdc1aed7c62293, type: 3}
-  numOfTokens: 5
-  tokenText: {fileID: 1353692603}
-  enemies:
-  - {fileID: 2131833527}
-  - {fileID: 1110549511}
-  - {fileID: 884596828}
-  - {fileID: 906137489}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
