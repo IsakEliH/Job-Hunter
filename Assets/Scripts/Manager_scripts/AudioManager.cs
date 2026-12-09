@@ -23,6 +23,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip tokenUsageSound;
     [SerializeField] private AudioClip enemySpottedSound;
     [SerializeField] private AudioClip elevatorSound;
+    [SerializeField] private AudioClip elevatorOpenSound;
     [SerializeField] private AudioClip footstepSound;
 
     [Header("Game Events")]
@@ -94,6 +95,10 @@ public class AudioManager : MonoBehaviour
     public void PlayElevatorSound()
     {
         PlaySFX(elevatorSound);
+    }
+    public void PlayElevatorOpenSound()
+    {
+        PlaySFX(elevatorOpenSound);
     }
     public void PlayGameOverSound()
     {

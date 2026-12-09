@@ -331,6 +331,7 @@ MonoBehaviour:
   tokenUsageSound: {fileID: 8300000, guid: 09777f0e3791fbb45be8f8ffb85890e9, type: 3}
   enemySpottedSound: {fileID: 8300000, guid: 2322c3e7b85f4384b90161964a09d8d3, type: 3}
   elevatorSound: {fileID: 0}
+  elevatorOpenSound: {fileID: 0}
   footstepSound: {fileID: 0}
   gameOver: {fileID: 8300000, guid: 06a23be8a25501a448e97e05055b96d1, type: 3}
   victory: {fileID: 8300000, guid: c7f1e4ac1efd530408e6a5ab5952b537, type: 3}

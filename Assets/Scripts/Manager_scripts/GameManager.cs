@@ -40,8 +40,10 @@ public class GameManager : MonoBehaviour
     }
     void Start()
     {
-        startGame();
-
+        if (SceneManager.GetActiveScene().name != "MainMenu")
+        {
+            startGame();
+        }
     }
 
 
