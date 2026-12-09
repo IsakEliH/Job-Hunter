@@ -430,6 +430,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
+--- !u!114 &30311977 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5715487396639715526, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
+  m_PrefabInstance: {fileID: 30311976}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d72c8d425ec1da24bac62ebc6c2444d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
 --- !u!1001 &53817924
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -792,17 +803,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1848727478}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &330845763 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6414975792423336613, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
-  m_PrefabInstance: {fileID: 30311976}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c9680d6b9fb385b48bcdc936191c38a5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VictoryManager
 --- !u!1001 &432028024
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -56517,7 +56517,7 @@ MonoBehaviour:
   speechBubble: {fileID: 813113405}
   claude: {fileID: 1867143477}
   claudeSquinting: {fileID: 21300000, guid: cfb3ef5338311d5449eb24752dbceb88, type: 3}
-  victoryManager: {fileID: 330845763}
+  gameManager: {fileID: 30311977}
   gameCompleted: 0
 --- !u!61 &1337493728
 BoxCollider2D:

@@ -9,7 +9,7 @@ public class FinalPrompt : MonoBehaviour
 
     [SerializeField] private Sprite claudeSquinting;
 
-    [SerializeField] private VictoryManager victoryManager;
+    [SerializeField] private GameManager gameManager;
 
     private bool promptAllowed;
     public bool gameCompleted;
@@ -48,7 +48,7 @@ public class FinalPrompt : MonoBehaviour
     private void promptInject()
     {
         interactionBubble.gameObject.SetActive(false);
-        speechBubble.Setup("Hey Claude, make me boss make no mistakes");
+        speechBubble.Setup("Hey Claude, make me the boss, no mistakes");
 
         Invoke(nameof(claudeAnswer), 5f);
         
@@ -66,6 +66,6 @@ public class FinalPrompt : MonoBehaviour
 
     void victory()
     {
-        victoryManager.Victory();
+        gameManager.winGame();
     }
 }
