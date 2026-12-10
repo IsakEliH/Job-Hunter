@@ -1,0 +1,420 @@
+fileFormatVersion: 2
+guid: 11d38dcd09025b149b50570d00428ec3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6421619163608269278
+    second: PixelArtArrowSpriteSheet_0
+  - first:
+      213: 5733422215250436089
+    second: PixelArtArrowSpriteSheet_1
+  - first:
+      213: -8964866323292194771
+    second: PixelArtArrowSpriteSheet_2
+  - first:
+      213: -5488755286642939760
+    second: PixelArtArrowSpriteSheet_3
+  - first:
+      213: 1943023518472590701
+    second: PixelArtArrowSpriteSheet_4
+  - first:
+      213: 5428234515630349020
+    second: PixelArtArrowSpriteSheet_5
+  - first:
+      213: 4117043620938086836
+    second: PixelArtArrowSpriteSheet_6
+  - first:
+      213: -3398294230752375992
+    second: PixelArtArrowSpriteSheet_7
+  - first:
+      213: -5562427171668763126
+    second: PixelArtArrowSpriteSheet_8
+  - first:
+      213: 8194279276524893756
+    second: PixelArtArrowSpriteSheet_9
+  - first:
+      213: 3992763255508283398
+    second: PixelArtArrowSpriteSheet_10
+  - first:
+      213: -6722983990329705940
+    second: PixelArtArrowSpriteSheet_11
+  - first:
+      213: -7578149087831199555
+    second: PixelArtArrowSpriteSheet_12
+  - first:
+      213: 3457060623812356270
+    second: PixelArtArrowSpriteSheet_13
+  - first:
+      213: 6874408169362508580
+    second: PixelArtArrowSpriteSheet_14
+  - first:
+      213: 6283676901683445776
+    second: PixelArtArrowSpriteSheet_15
+  - first:
+      213: -6045012084539159507
+    second: PixelArtArrowSpriteSheet_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DisabledArrow_Left
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 451
+        width: 296
+        height: 307
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed146b92b9c2e1950800000000000000
+      internalID: 6421619163608269278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlankArrow_Left
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 454
+        width: 303
+        height: 305
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bcebde665d6d0d0800000000000000
+      internalID: -3398294230752375992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HighlightedArrow_Left
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 449
+        width: 301
+        height: 308
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ed3b755f94ec2b0800000000000000
+      internalID: -5562427171668763126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressedArrow_Left
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 452
+        width: 297
+        height: 304
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c367c9b369de7b170800000000000000
+      internalID: 8194279276524893756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelectedArrow_Left
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 450
+        width: 303
+        height: 309
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600bdccb605296730800000000000000
+      internalID: 3992763255508283398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlankArrow_Right
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 91
+        width: 305
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a72c14ea923b2a0800000000000000
+      internalID: -6722983990329705940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DisabledArrow_Right
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 93
+        width: 299
+        height: 301
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0fedc2e8105d690800000000000000
+      internalID: -7578149087831199555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HighlightedArrow_Right
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 91
+        width: 300
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea863513252f9ff20800000000000000
+      internalID: 3457060623812356270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PressedArrow_Right
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 91
+        width: 305
+        height: 311
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b45efcecdc66f50800000000000000
+      internalID: 6874408169362508580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SelectedArrow_Right
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 91
+        width: 301
+        height: 311
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c8916798dcb1ca0800000000000000
+      internalID: -6045012084539159507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 601374e0c0304284390ade77c46a4bff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlankArrow_Left: -3398294230752375992
+      BlankArrow_Right: -6722983990329705940
+      DisabledArrow_Left: 6421619163608269278
+      DisabledArrow_Right: -7578149087831199555
+      HighlightedArrow_Left: -5562427171668763126
+      HighlightedArrow_Right: 3457060623812356270
+      PixelArtArrowSpriteSheet_1: 5733422215250436089
+      PixelArtArrowSpriteSheet_15: 6283676901683445776
+      PixelArtArrowSpriteSheet_2: -8964866323292194771
+      PixelArtArrowSpriteSheet_3: -5488755286642939760
+      PixelArtArrowSpriteSheet_4: 1943023518472590701
+      PixelArtArrowSpriteSheet_5: 5428234515630349020
+      PixelArtArrowSpriteSheet_6: 4117043620938086836
+      PressedArrow_Left: 8194279276524893756
+      PressedArrow_Right: 6874408169362508580
+      SelectedArrow_Left: 3992763255508283398
+      SelectedArrow_Right: -6045012084539159507
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
