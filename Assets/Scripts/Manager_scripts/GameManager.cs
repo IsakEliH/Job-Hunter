@@ -166,6 +166,8 @@ public class GameManager : MonoBehaviour
     {
         if (Keyboard.current == null) return;
 
+        if (MiniGameManager.Instance != null && MiniGameManager.Instance.isPlaying) return;
+
         if (Keyboard.current.pKey.wasPressedThisFrame || Keyboard.current.escapeKey.wasPressedThisFrame)
             togglePause();
 

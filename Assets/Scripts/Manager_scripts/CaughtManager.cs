@@ -1,6 +1,5 @@
+using System.Collections;
 using UnityEngine;
-using UnityEngine.Events;
-using UnityEngine.SceneManagement;
 
 public class CaughtManager : MonoBehaviour
 {
@@ -11,24 +10,27 @@ public class CaughtManager : MonoBehaviour
     [SerializeField] private bool onlyOneChance = true;
     [SerializeField] private string minigameSceneName = "Minigame_Test";
 
-
     [Header("After escaping")]
     [SerializeField] private float graceTime = 3f;
 
-    [Header("Events")]
-    [SerializeField] private UnityEvent onEscaped;
-    [SerializeField] private UnityEvent onGameOver;
+    [Header("Caught effect")]
+    [SerializeField] private PlayerOutline playerOutline;
 
     private bool chanceUsed = false;
-    private bool isGameOver = false;
+    private bool isCatching = false;
     private float graceUntil = 0f;
 
+    public bool isProtected
+    {
+        get { return Time.time < graceUntil; }
+    }
 
     private void Awake()
     {
         if (Instance != null && Instance != this)
         {
-            Destroy(gameObject);
+            Debug.LogWarning("Extra CaughtManager on " + gameObject.name + " removed");
+            Destroy(this);
             return;
         }
 
@@ -42,7 +44,7 @@ public class CaughtManager : MonoBehaviour
 
     public void PlayerCaught()
     {
-        if (isGameOver)
+        if (!GameManager.instance.isGameRunning)
         {
             return;
         }
@@ -52,10 +54,33 @@ public class CaughtManager : MonoBehaviour
             return;
         }
 
-        if (Time.time < graceUntil)
+        if (isProtected)
         {
             return;
         }
+
+        if (isCatching)
+        {
+            return;
+        }
+
+        StartCoroutine(CaughtSequence());
+    }
+
+    private IEnumerator CaughtSequence()
+    {
+        isCatching = true;
+
+        // Freeze the level while the player blinks
+        Time.timeScale = 0f;
+
+        if (playerOutline != null)
+        {
+            yield return StartCoroutine(playerOutline.Blink());
+        }
+
+        Time.timeScale = 1f;
+        isCatching = false;
 
         bool canPlayMinigame = useMinigameWhenCaught;
 
@@ -71,9 +96,8 @@ public class CaughtManager : MonoBehaviour
         }
         else
         {
-            GameOver();
+            GameManager.instance.gameOver();
         }
-
     }
 
     private void onMinigameFinished(bool won)
@@ -81,23 +105,21 @@ public class CaughtManager : MonoBehaviour
         if (won)
         {
             graceUntil = Time.time + graceTime;
-            onEscaped.Invoke();
+            resetAllSuspicionBars();
         }
         else
         {
-            GameOver();
+            GameManager.instance.gameOver();
         }
     }
 
-    private void GameOver()
+    private void resetAllSuspicionBars()
     {
-        isGameOver = true;
-        onGameOver.Invoke();
+        SuspicionBar[] bars = FindObjectsByType<SuspicionBar>();
 
-
-        if (onGameOver.GetPersistentEventCount() == 0)
+        foreach (SuspicionBar bar in bars)
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            bar.ResetSus();
         }
     }
 }
