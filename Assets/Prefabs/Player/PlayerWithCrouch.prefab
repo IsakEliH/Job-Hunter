@@ -166,11 +166,11 @@ PrefabInstance:
       objectReference: {fileID: 3067059000549740493}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: Stamina
-      value: 100
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: runCost
-      value: 25
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Enabled
@@ -178,7 +178,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: MaxStamina
-      value: 100
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: recoverThreshold
@@ -186,7 +186,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: staminaRefillRate
-      value: 15
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8495824399220603014, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Enabled
