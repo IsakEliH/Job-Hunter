@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 7637257008535836470}
   - component: {fileID: -4021100715441697606}
   - component: {fileID: 6797746309537282317}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: largeTable_sideways
   m_TagString: Untagged
   m_Icon: {fileID: 0}

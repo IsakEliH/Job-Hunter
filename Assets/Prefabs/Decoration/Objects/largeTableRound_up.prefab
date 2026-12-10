@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2151031347807306049}
   - component: {fileID: 3895195678797169005}
   - component: {fileID: 1369728846411516350}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: largeTableRound_up
   m_TagString: Untagged
   m_Icon: {fileID: 0}
