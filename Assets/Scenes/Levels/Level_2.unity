@@ -644,6 +644,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: desk_up (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1358069345178637032, guid: c10aba84817e1d0498d2030e96eb081b, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 4030799951461081634, guid: c10aba84817e1d0498d2030e96eb081b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.75
@@ -1428,6 +1432,10 @@ PrefabInstance:
     - target: {fileID: 2113697742131171476, guid: 213777651a83bfe4a860ee1b8f8e7c52, type: 3}
       propertyPath: m_Name
       value: desk_left
+      objectReference: {fileID: 0}
+    - target: {fileID: 2113697742131171476, guid: 213777651a83bfe4a860ee1b8f8e7c52, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4169669872615539127, guid: 213777651a83bfe4a860ee1b8f8e7c52, type: 3}
       propertyPath: m_SortingOrder
@@ -3788,6 +3796,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: desk_right
       objectReference: {fileID: 0}
+    - target: {fileID: 3519105446118830181, guid: f38ad825c3959aa479397c32d9dd9d42, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 6378392836917892112, guid: f38ad825c3959aa479397c32d9dd9d42, type: 3}
       propertyPath: m_SortingOrder
       value: 1
@@ -4295,6 +4307,10 @@ PrefabInstance:
     - target: {fileID: 6567968351101024342, guid: fc422bd9fc475794e9e2af619e3023ae, type: 3}
       propertyPath: m_Name
       value: manager_up
+      objectReference: {fileID: 0}
+    - target: {fileID: 6567968351101024342, guid: fc422bd9fc475794e9e2af619e3023ae, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 7833257833607916907, guid: fc422bd9fc475794e9e2af619e3023ae, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5158,6 +5174,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: largeTable_upwards (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 1082168168181766470, guid: c94cf7adca18a42458ba58d8d629d555, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3279015430239505853, guid: c94cf7adca18a42458ba58d8d629d555, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.9692807
@@ -5279,6 +5299,10 @@ PrefabInstance:
     - target: {fileID: 4005199897683453602, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: viewDistance
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4005199897683453602, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
+      propertyPath: lowCoverLayer.m_Bits
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 4932172623418379814, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: m_fontSize
@@ -5408,6 +5432,10 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 504058524}
+    - target: {fileID: 1942170077560059524, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: lowCoverLayer.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
     - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: eyes
       value: 
@@ -6125,6 +6153,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: desk_down (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 8039440786706526338, guid: c8ec9c13aa4093843b11cccc48c9d99f, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 8719273118679106294, guid: c8ec9c13aa4093843b11cccc48c9d99f, type: 3}
       propertyPath: m_SortingOrder
       value: 4
@@ -6293,6 +6325,10 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 504058524}
+    - target: {fileID: 4005199897683453602, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
+      propertyPath: lowCoverLayer.m_Bits
+      value: 256
+      objectReference: {fileID: 0}
     - target: {fileID: 4932172623418379814, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_fontSize
       value: 2
@@ -6593,6 +6629,10 @@ PrefabInstance:
     - target: {fileID: 676533227892195851, guid: f6bbdbd343dc8cd46a1eab8ab85fb846, type: 3}
       propertyPath: m_Name
       value: largeTableRound_side
+      objectReference: {fileID: 0}
+    - target: {fileID: 676533227892195851, guid: f6bbdbd343dc8cd46a1eab8ab85fb846, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4619947370089981406, guid: f6bbdbd343dc8cd46a1eab8ab85fb846, type: 3}
       propertyPath: m_LocalPosition.x
@@ -24763,6 +24803,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: desk_down
       objectReference: {fileID: 0}
+    - target: {fileID: 8039440786706526338, guid: c8ec9c13aa4093843b11cccc48c9d99f, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 8719273118679106294, guid: c8ec9c13aa4093843b11cccc48c9d99f, type: 3}
       propertyPath: m_SortingOrder
       value: 2
@@ -24898,6 +24942,10 @@ PrefabInstance:
     - target: {fileID: 1358069345178637032, guid: c10aba84817e1d0498d2030e96eb081b, type: 3}
       propertyPath: m_Name
       value: desk_up (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1358069345178637032, guid: c10aba84817e1d0498d2030e96eb081b, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4030799951461081634, guid: c10aba84817e1d0498d2030e96eb081b, type: 3}
       propertyPath: m_LocalPosition.x
@@ -25516,6 +25564,10 @@ PrefabInstance:
     - target: {fileID: 5069974273542067410, guid: f3be84dbcac06404fb2839b9e4c7871e, type: 3}
       propertyPath: m_Name
       value: roundTable
+      objectReference: {fileID: 0}
+    - target: {fileID: 5069974273542067410, guid: f3be84dbcac06404fb2839b9e4c7871e, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -26855,6 +26907,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: largeTable_upwards
       objectReference: {fileID: 0}
+    - target: {fileID: 1082168168181766470, guid: c94cf7adca18a42458ba58d8d629d555, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 3279015430239505853, guid: c94cf7adca18a42458ba58d8d629d555, type: 3}
       propertyPath: m_LocalPosition.x
       value: 6.9692807
@@ -27905,6 +27961,10 @@ PrefabInstance:
     - target: {fileID: 4005199897683453602, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: viewDistance
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4005199897683453602, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: lowCoverLayer.m_Bits
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 4932172623418379814, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: m_fontSize
