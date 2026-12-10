@@ -3,9 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerCrouch : MonoBehaviour
 {
-
     [SerializeField] private SpriteRenderer standingSprite;
-
     [SerializeField] private SpriteRenderer crouchRenderer;
     [SerializeField] private Animator playerAnimator;
 
@@ -14,8 +12,7 @@ public class PlayerCrouch : MonoBehaviour
     [SerializeField] private Sprite crouchRight;
     [SerializeField] private Sprite crouchUp;
 
-
-    //Animation
+    // Animation
     [SerializeField] private Sprite[] walkDown;
     [SerializeField] private Sprite[] walkUp;
     [SerializeField] private Sprite[] walkLeft;
@@ -24,43 +21,41 @@ public class PlayerCrouch : MonoBehaviour
     [SerializeField] private float framesPerSecond = 6f;
     private float walkTime;
 
-
-
-
-
     [SerializeField] private ChairHiding chairHiding;
 
-    private bool isSeated => chairHiding != null && chairHiding.IsDisguised;
+    // Seated if disguised by ChairHiding OR sitting with ChairBlendIn
+    private bool isSeated =>
+        (chairHiding != null && chairHiding.IsDisguised) || ChairBlendIn.isSitting;
 
-    public bool isCrouching => !isSeated && Keyboard.current != null && Keyboard.current.ctrlKey.isPressed;
+    public bool isCrouching =>
+        !isSeated && Keyboard.current != null && Keyboard.current.ctrlKey.isPressed;
 
 
-
-//Lets chair update first (If the player wants to sit and crouch at the same time) chooses sitting
+    // Runs after every Update, so the chair scripts get to update first
+    // (if the player wants to sit and crouch at the same time, sitting wins)
     public void LateUpdate()
     {
-        //Check if game is paused
+        // Check if game is paused
         if (Time.timeScale == 0f) return;
 
-        //Hide the crouching sprite if seated
+        // Hide both player sprites while seated
         if (isSeated)
         {
             crouchRenderer.enabled = false;
+            standingSprite.enabled = false;
             walkTime = 0f;
             return;
         }
 
-
-        //Show the crouching sprite when crouching and standing sprite when standing
+        // Show the crouching sprite when crouching and the standing sprite when standing
         bool crouching = isCrouching;
         crouchRenderer.enabled = crouching;
-        standingSprite.enabled = !crouching && !isSeated;
+        standingSprite.enabled = !crouching;
 
         if (crouching)
         {
-            updateCrouchSprite();
+            UpdateCrouchSprite();
         }
-
         else
         {
             walkTime = 0f;
@@ -68,31 +63,29 @@ public class PlayerCrouch : MonoBehaviour
     }
 
 
-    private void updateCrouchSprite()
+    private void UpdateCrouchSprite()
     {
-        //Get the last direction the player moved
+        // Get the last direction the player moved
         float x = playerAnimator.GetFloat("LastInputX");
         float y = playerAnimator.GetFloat("LastInputY");
 
         Sprite idle;
         Sprite[] frames;
 
-        //If the movement was mostly to the side then use right or left sprites
+        // If the movement was mostly to the side, use the right or left sprites
         if (Mathf.Abs(x) > Mathf.Abs(y))
         {
             idle = x > 0f ? crouchRight : crouchLeft;
             frames = x > 0f ? walkRight : walkLeft;
         }
-
         else
         {
-            //positive y = up else down
+            // Positive y = up, else down
             idle = y > 0f ? crouchUp : crouchDown;
             frames = y > 0f ? walkUp : walkDown;
         }
 
-
-        //Show a still crouch sprite when stopped
+        // Show a still crouch sprite when stopped
         if (!playerAnimator.GetBool("isWalking") || frames == null || frames.Length == 0)
         {
             walkTime = 0f;
@@ -100,35 +93,11 @@ public class PlayerCrouch : MonoBehaviour
             return;
         }
 
-        //Play the walking sprites in order, then start again the first one.        
+        // Play the walking sprites in order, then start again from the first one
         int frame = Mathf.FloorToInt(walkTime * framesPerSecond) % frames.Length;
         crouchRenderer.sprite = frames[frame];
-       
-       //Kepp track of for how long the player has been crouch walking
+
+        // Keep track of how long the player has been crouch walking
         walkTime += Time.deltaTime;
-
-
     }
-
-
-
-
-
-    void Start()
-    {
-        
-    }
-
-
-
-    void Update()
-    {
-        
-    }
-
-
-
-
-
-
 }

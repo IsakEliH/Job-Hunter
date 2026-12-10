@@ -46,14 +46,21 @@ public class AudioSettings : MonoBehaviour
         PlayerPrefs.SetFloat(parameter, volume);
     }
 
+    public static float GetSavedVolume(string key)
+    {
+        const float defaultVolume = 0.4f;
+        return PlayerPrefs.GetFloat(key, defaultVolume);
+    }
+
     private void LoadSettings()
     {
-        SetMasterVolume(PlayerPrefs.GetFloat("MasterVolume", 1f));
-        SetMusicVolume(PlayerPrefs.GetFloat("MusicVolume", 0.7f));
-        SetSFXVolume(PlayerPrefs.GetFloat("SFXVolume", 1f));
-        SetUIVolume(PlayerPrefs.GetFloat("UIVolume", 0.8f));
-        SetAmbienceVolume(PlayerPrefs.GetFloat("AmbienceVolume", 0.6f));
+        SetMasterVolume(GetSavedVolume("MasterVolume"));
+        SetMusicVolume(GetSavedVolume("MusicVolume"));
+        SetSFXVolume(GetSavedVolume("SFXVolume"));
+        SetUIVolume(GetSavedVolume("UIVolume"));
+        SetAmbienceVolume(GetSavedVolume("AmbienceVolume"));
     }
+
 
     public void SaveSettings()
     {

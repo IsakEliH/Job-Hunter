@@ -176,7 +176,8 @@ PrefabInstance:
       propertyPath: staminaRefillRate
       value: 5
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 6411427133504700613, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
@@ -189,9 +190,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       insertIndex: 3
       addedObject: {fileID: 6388872767681003983}
-    - targetCorrespondingSourceObject: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 4026400634262733405}
   m_SourcePrefab: {fileID: 100100000, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
 --- !u!4 &424079746124571187 stripped
 Transform:
@@ -270,27 +268,6 @@ MonoBehaviour:
   playerSprite: {fileID: 8684914238434262880}
   movement: {fileID: 3601337979400080852}
   rb: {fileID: 558138040915279058}
---- !u!114 &4026400634262733405
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 941972539749245629}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ff59c51ca04015c4d80bf9706235bbe2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TokenPlacer
-  tokenPrefab: {fileID: 5325513007704570009, guid: a15bf957a51f8ae4cbbdc1aed7c62293, type: 3}
-  numOfTokens: 5
-  tokenText: {fileID: 0}
-  enemies:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
 --- !u!95 &2953356458941209200 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 8495824399220603014, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}

@@ -62,7 +62,9 @@ public class EnemyVision : MonoBehaviour
 
     private void Update()
     {
-        if (player == null || isDistracted || playerHiding != null &&playerHiding.IsDisguised)
+        bool isSitting = player != null && player.CompareTag("Sitting");
+
+        if (player == null || isDistracted || isSitting)
         {
             CanSeePlayer = false;
             return;
