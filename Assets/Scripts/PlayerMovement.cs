@@ -100,9 +100,9 @@ public class PlayerMovement : MonoBehaviour
 
         //if crouching = crouchspeed --- else current speed
         float speed = crouching ? crouchSpeed : currentSpeed;
-        
-       
-        
+
+
+
         rb.linearVelocity = Vector2.ClampMagnitude(moveInput, 1f) * speed;
 
         isWalking = moveInput != Vector2.zero;
