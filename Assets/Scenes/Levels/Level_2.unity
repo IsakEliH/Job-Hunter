@@ -274,6 +274,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &30311980 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 796620963358913997, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
+  m_PrefabInstance: {fileID: 30311976}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
 --- !u!1001 &49758155
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -622,7 +633,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 793891092426380056, guid: f547f22b040c75a4982bcf817164adde, type: 3}
       propertyPath: m_SortingOrder
-      value: -3
+      value: -4
       objectReference: {fileID: 0}
     - target: {fileID: 3293539162150961756, guid: f547f22b040c75a4982bcf817164adde, type: 3}
       propertyPath: m_LocalPosition.x
@@ -981,6 +992,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1675953976665577192, guid: 1691cfc267bcb8c4fad4354fbed912a9, type: 3}
+      propertyPath: 'm_AffectedAgents.Array.data[0]'
+      value: -1372625422
+      objectReference: {fileID: 0}
     - target: {fileID: 3684300959837429564, guid: 1691cfc267bcb8c4fad4354fbed912a9, type: 3}
       propertyPath: m_LocalScale.x
       value: 21.430182
@@ -1032,6 +1047,10 @@ PrefabInstance:
     - target: {fileID: 7173261244821860056, guid: 1691cfc267bcb8c4fad4354fbed912a9, type: 3}
       propertyPath: m_Name
       value: WalkableAreaAI
+      objectReference: {fileID: 0}
+    - target: {fileID: 7173261244821860056, guid: 1691cfc267bcb8c4fad4354fbed912a9, type: 3}
+      propertyPath: m_Layer
+      value: 8
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2972,6 +2991,7 @@ MonoBehaviour:
   keycards:
   - {fileID: 1227205794}
   - {fileID: 311283485}
+  playerHoldSeconds: 1
   travelSeconds: 0.8
   holdSeconds: 0.7
   cameraFollow: {fileID: 519420033}
@@ -3545,9 +3565,25 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
+      propertyPath: m_VoxelSize
+      value: 0.06666667
+      objectReference: {fileID: 0}
+    - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
+      propertyPath: m_AgentTypeID
+      value: -1372625422
+      objectReference: {fileID: 0}
+    - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
       propertyPath: m_NavMeshData
       value: 
       objectReference: {fileID: 23800000, guid: 1d787ae72ef7a184487c9ad96491aed7, type: 2}
+    - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
+      propertyPath: m_UseGeometry
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
+      propertyPath: m_OverrideVoxelSize
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6919254285976128099, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
       propertyPath: m_Name
       value: NavMesh
@@ -6688,7 +6724,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2885920571499828788, guid: cd32d241b8b1bb748a26a82dbed12533, type: 3}
       propertyPath: m_SortingOrder
-      value: -4
+      value: -5
       objectReference: {fileID: 0}
     - target: {fileID: 4651823438478109284, guid: cd32d241b8b1bb748a26a82dbed12533, type: 3}
       propertyPath: m_Size.x
@@ -25814,9 +25850,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2076031475}
     - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
-      propertyPath: requiredKey.Array.size
-      value: 2
-      objectReference: {fileID: 0}
+      propertyPath: keycardCounter
+      value: 
+      objectReference: {fileID: 30311980}
     - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: 'requiredKey.Array.data[0]'
       value: 
@@ -25825,10 +25861,6 @@ PrefabInstance:
       propertyPath: 'requiredKey.Array.data[1]'
       value: 
       objectReference: {fileID: 829798406}
-    - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
-      propertyPath: 'requiredKey.Array.data[2]'
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 4251020581488319656, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.049999952
@@ -27838,6 +27870,10 @@ PrefabInstance:
       propertyPath: m_fontSizeBase
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 6587103791625266860, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: m_AgentTypeID
+      value: -1372625422
+      objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: eyes
       value: 
@@ -27914,6 +27950,7 @@ SceneRoots:
   - {fileID: 229487258}
   - {fileID: 1747533892}
   - {fileID: 1227205792}
+  - {fileID: 937664573}
   - {fileID: 311283484}
   - {fileID: 504058523}
   - {fileID: 1988985509}
