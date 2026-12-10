@@ -9,10 +9,12 @@ public class ChairBlendIn : MonoBehaviour
 {   
     // From Player object
     [SerializeField] private GameObject player;
+    private SpriteRenderer playerSprite;
+    private SpriteRenderer crouchSprite;
+    private Animator playerAnimator;
     private PlayerMovement playerMovement;
     private Rigidbody2D rigidbody2D;
-    private SpriteRenderer playerSprite;
-    private Animator playerAnimator;
+    private BoxCollider2D collider2D;
 
     // Sitting Sprite
     [SerializeField] private GameObject sittingSprite;
@@ -22,29 +24,19 @@ public class ChairBlendIn : MonoBehaviour
 
 
     private bool inputAllowed;
-    public bool isSitting;
+    public static bool isSitting;
 
-    public bool IsDisguised { get; private set; }
-    
 
     void Start()
     {
 
-        SpriteRenderer[] sprites = player.GetComponentsInChildren<SpriteRenderer>(true);
-
-        Debug.Log("Number of SpriteRenderers: " + sprites.Length);
-
-        foreach (SpriteRenderer sprite in sprites)
-        {
-        Debug.Log("SpriteRenderer found on: " + sprite.gameObject.name +
-              " | Enabled: " + sprite.enabled);
-    
-        }
         // Getting Player Components
         playerMovement = player.GetComponent<PlayerMovement>();
         rigidbody2D = player.GetComponent<Rigidbody2D>();
         playerSprite = player.GetComponent<SpriteRenderer>();
+        crouchSprite = player.transform.Find("CrouchVisual").GetComponent<SpriteRenderer>();
         playerAnimator = player.GetComponent<Animator>();
+        collider2D = player.GetComponent<BoxCollider2D>();
 
         // Setup for interaction bubble
         interactionBubble.Setup("F: Blend in");
@@ -55,8 +47,6 @@ public class ChairBlendIn : MonoBehaviour
 
         // Start with standing
         isSitting = false;
-
-        Debug.Log(playerSprite == null ? "SpriteRenderer NOT FOUND" : "SpriteRenderer FOUND");
     }
 
 
@@ -72,16 +62,21 @@ public class ChairBlendIn : MonoBehaviour
 
     private void standUp()
     {
-        // Info bubble and bool
         player.tag = "Player";
         isSitting = false;
         interactionBubble.Setup("F: Blend in");
 
-        // Enable Player Object
-        playerAnimator.enabled = true;
+        // Show player visuals
         playerSprite.enabled = true;
+        crouchSprite.enabled = true;
+
+        // Disable animation and movement
+        playerAnimator.enabled = true;
         playerMovement.enabled = true;
-        rigidbody2D.simulated = true;
+
+        // Get physics
+        collider2D.isTrigger = false;
+
 
         // Hide seated Sprite
         sittingSprite.gameObject.SetActive(false);
@@ -89,29 +84,24 @@ public class ChairBlendIn : MonoBehaviour
 
     private void sitDown()
     {
-        // Info bubble and bool
         player.tag = "Sitting";
         isSitting = true;
         interactionBubble.Setup("F: Stand up");
-        Debug.Log(playerSprite);
 
-        // Disable Player objectx
-        foreach (SpriteRenderer sprite in player.GetComponentsInChildren<SpriteRenderer>(true))
-        {
-            sprite.enabled = false;
-        }
+        // Hide player visuals
         playerSprite.enabled = false;
+        crouchSprite.enabled = false;
+
+        // Disable animation and movement
         playerAnimator.enabled = false;
         playerMovement.enabled = false;
-        //rigidbody2D.simulated = false;
+
+        // Keep physics and collider active
+        collider2D.isTrigger = true;
         rigidbody2D.linearVelocity = Vector2.zero;
 
-        // Displaying seated sprite
-        sittingSprite.gameObject.SetActive(true);
-
-
-        playerSprite.enabled = false;
-        Debug.Log("SpriteRenderer enabled: " + playerSprite.enabled);
+        // Display seated sprite
+        sittingSprite.SetActive(true);
     }
 
 
