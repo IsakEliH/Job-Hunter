@@ -2534,6 +2534,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1564553384}
     m_Modifications:
+    - target: {fileID: 3634100012023668047, guid: d31d86b997de6e24a82513229af31f8f, type: 3}
+      propertyPath: m_SortingOrder
+      value: -1
+      objectReference: {fileID: 0}
     - target: {fileID: 7597739181649281748, guid: d31d86b997de6e24a82513229af31f8f, type: 3}
       propertyPath: m_Name
       value: chairGray_up
@@ -3345,7 +3349,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7330039, y: 3, z: -10}
+  m_LocalPosition: {x: 1.7289946, y: 3, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6238,9 +6242,6 @@ PrefabInstance:
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
-      propertyPath: player
-      value: 
-      objectReference: {fileID: 13656251}
     - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: eyes
       value: 
@@ -7188,9 +7189,6 @@ PrefabInstance:
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
-      propertyPath: player
-      value: 
-      objectReference: {fileID: 13656251}
     - target: {fileID: 6587103791625266860, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_Enabled
       value: 1
