@@ -806,6 +806,7 @@ MonoBehaviour:
   chaseSpeed: 4
   searchDuration: 3
   state: 0
+  distractedSprite: {fileID: 21300000, guid: 95beaf0c9de11a34bafd0084d00f884a, type: 3}
   footstepDistance: 1.6
   tokenDetectionRange: 5
 --- !u!61 &1858264633326261303
