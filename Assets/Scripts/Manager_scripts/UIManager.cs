@@ -3,7 +3,6 @@ using TMPro;
 
 public class UIManager : MonoBehaviour
 {
-    public TimeManager timeManager;
     public SaveManager saveManager;
 
     public TMP_Text timeText;
@@ -11,17 +10,16 @@ public class UIManager : MonoBehaviour
 
     void Update()
     {
-        timeText.text = timeManager.getFormattedTime();
+        timeText.text = TimeManager.Instance.getFormattedTime();
+        bestTimeText.text = $"Best time: {GetFormattedBestTime()}";
+    }
 
+    public string GetFormattedBestTime()
+    {
         if (saveManager.bestTime == 0f)
-        {
-            bestTimeText.text = "Best time: --:--";
-        }
-        else
-        {
-            bestTimeText.text = "Best time: "
-                + formatTime(saveManager.bestTime);
-        }
+            return "--:--";
+
+        return formatTime(saveManager.bestTime);
     }
 
     private string formatTime(float time)

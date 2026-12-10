@@ -13,11 +13,12 @@ public class Elevator : MonoBehaviour
     [SerializeField] private KeycardPickup[] requiredKey;
 
     [SerializeField] private SceneLoader sceneLoader;
-    [SerializeField] private string nextScene; 
+    [SerializeField] private string nextScene;
 
     private bool playerInArea;
 
     private bool doorOpen;
+    private bool hasOpened;
 
     public bool HasAllKeys()
     {
@@ -33,9 +34,12 @@ public class Elevator : MonoBehaviour
     {
         int keyCount = requiredKey.Length;
         string message = $"{keyCount} keys required";
+
         if (keyCount == 1) message = $"{keyCount} key required";
+
         requirements.Setup(message);
         enterElevator.Setup("E: Enter elevator");
+
         requirements.gameObject.SetActive(false);
         enterElevator.gameObject.SetActive(false);
     }
@@ -43,12 +47,21 @@ public class Elevator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (HasAllKeys())
+        if (!hasOpened && HasAllKeys())
         {
-            gameObject.GetComponent<SpriteRenderer>().sprite = openElevator;
+            hasOpened = true;
+            GetComponent<SpriteRenderer>().sprite = openElevator;
+            AudioManager.Instance?.PlayElevatorOpenSound();
+
+            if (playerInArea)
+            {
+                requirements.gameObject.SetActive(false);
+                enterElevator.gameObject.SetActive(true);
+            }
         }
 
-        if (HasAllKeys() && playerInArea && Keyboard.current.eKey.isPressed)
+        if (hasOpened && playerInArea && Keyboard.current != null &&
+            Keyboard.current.eKey.wasPressedThisFrame)
         {
             levelComplete();
         }
@@ -67,6 +80,7 @@ public class Elevator : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D collision)
     {
+        playerInArea = false;
         enterElevator.gameObject.SetActive(false);
         requirements.gameObject.SetActive(false);
     }
@@ -75,9 +89,10 @@ public class Elevator : MonoBehaviour
     {
         if (!doorOpen)
         {
-        Debug.Log("Level Complete");
-        doorOpen = true;
-        sceneLoader.LoadScene(nextScene);
+            Debug.Log("Level Complete");
+            doorOpen = true;
+            AudioManager.Instance?.PlayElevatorSound();
+            sceneLoader.LoadScene(nextScene);
         }
     }
 

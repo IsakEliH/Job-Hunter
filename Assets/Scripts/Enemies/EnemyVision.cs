@@ -17,6 +17,9 @@ public class EnemyVision : MonoBehaviour
 
     private ChairHiding playerHiding;
 
+    [SerializeField] private LayerMask lowCoverLayer;
+    private PlayerCrouch playerCrouch;
+
 
     // The point enemies look at
     public Vector2 PlayerTargetPoint
@@ -51,12 +54,17 @@ public class EnemyVision : MonoBehaviour
         {
             playerCollider = player.GetComponent<Collider2D>();
             playerHiding = player.GetComponent<ChairHiding>();
+
+            playerCrouch = player.GetComponent<PlayerCrouch>();
         }
+
     }
 
     private void Update()
     {
-        if (player == null || isDistracted || playerHiding != null &&playerHiding.IsDisguised)
+        bool isSitting = player != null && player.CompareTag("Sitting");
+
+        if (player == null || isDistracted || isSitting)
         {
             CanSeePlayer = false;
             return;
@@ -69,11 +77,21 @@ public class EnemyVision : MonoBehaviour
             transform.up, directionToPlayer
         );
 
+
+        // Walls always block vision. Desks also block vision while crouching.
+        int blockingLayers = obstacleLayer.value;
+        if (playerCrouch != null && playerCrouch.isCrouching)
+        {
+            blockingLayers |= lowCoverLayer.value;
+        }
+
+
+
         bool blocked = Physics2D.Raycast(
             transform.position,
             directionToPlayer.normalized,
             distance,
-            obstacleLayer
+            blockingLayers
         ).collider != null;
 
         bool detected = distance <= viewDistance

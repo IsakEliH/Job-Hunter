@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
 
     public float moveSpeed = 5f;
     public float sprintSpeed = 8f;
+    [SerializeField] private float crouchSpeed = 1.5f;
     private float currentSpeed;
 
     private Animator animator;
@@ -26,6 +27,12 @@ public class PlayerMovement : MonoBehaviour
     private Vector2 moveInput;
 
     private bool isWalking;
+    [SerializeField] private PlayerCrouch crouch;
+
+    [SerializeField, Min(0.1f)] private float footstepDistance = 1.6f;
+
+    private Vector2 previousFootstepPosition;
+    private float distanceSinceFootstep;
 
     void Start()
     {
@@ -38,11 +45,13 @@ public class PlayerMovement : MonoBehaviour
         exhaustMarker.anchorMax = new Vector2(markerPosition, 1f);
         exhaustMarker.anchoredPosition = Vector2.zero;
         exhaustMarker.sizeDelta = new Vector2(2f, 0f);
+        previousFootstepPosition = rb.position;
     }
 
     // Update is called once per frame
     void Update()
     {
+        UpdateFootsteps();
         moveInput = Vector2.zero;
 
         if (Keyboard.current != null)
@@ -85,7 +94,16 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        rb.linearVelocity = moveInput * currentSpeed;
+
+        bool crouching = crouch != null && crouch.isCrouching;
+
+
+        //if crouching = crouchspeed --- else current speed
+        float speed = crouching ? crouchSpeed : currentSpeed;
+        
+       
+        
+        rb.linearVelocity = Vector2.ClampMagnitude(moveInput, 1f) * speed;
 
         isWalking = moveInput != Vector2.zero;
         animator.SetBool("isWalking", isWalking);
@@ -97,6 +115,28 @@ public class PlayerMovement : MonoBehaviour
         {
             animator.SetFloat("LastInputX", moveInput.x);
             animator.SetFloat("LastInputY", moveInput.y);
+        }
+    }
+
+
+    private void UpdateFootsteps()
+    {
+        Vector2 currentPosition = rb.position;
+        float distanceMoved = Vector2.Distance(previousFootstepPosition, currentPosition);
+        previousFootstepPosition = currentPosition;
+
+        if (!isWalking || moveInput == Vector2.zero)
+        {
+            distanceSinceFootstep = 0f;
+            return;
+        }
+
+        distanceSinceFootstep += distanceMoved;
+
+        if (distanceSinceFootstep >= footstepDistance)
+        {
+            distanceSinceFootstep -= footstepDistance;
+            AudioManager.Instance?.PlayFootstepSound();
         }
     }
 }
