@@ -14,6 +14,7 @@ public class ChairBlendIn : MonoBehaviour
     private SpriteRenderer crouchSprite;
     private Animator playerAnimator;
     private PlayerMovement playerMovement;
+    private PlayerCrouch playerCrouch;
     private Rigidbody2D rigidbody2D;
     private BoxCollider2D collider2D;
 
@@ -33,6 +34,7 @@ public class ChairBlendIn : MonoBehaviour
 
         // Getting Player Components
         playerMovement = player.GetComponent<PlayerMovement>();
+        playerCrouch = player.GetComponent<PlayerCrouch>();
         rigidbody2D = player.GetComponent<Rigidbody2D>();
         playerSprite = player.GetComponent<SpriteRenderer>();
         crouchSprite = player.transform.Find("CrouchVisual").GetComponent<SpriteRenderer>();
@@ -73,6 +75,7 @@ public class ChairBlendIn : MonoBehaviour
         // Disable animation and movement
         playerAnimator.enabled = true;
         playerMovement.enabled = true;
+        playerCrouch.enabled = true;
 
         // Get physics
         collider2D.isTrigger = false;
@@ -95,6 +98,7 @@ public class ChairBlendIn : MonoBehaviour
         // Disable animation and movement
         playerAnimator.enabled = false;
         playerMovement.enabled = false;
+        playerCrouch.enabled = false;
 
         // Keep physics and collider active
         collider2D.isTrigger = true;
