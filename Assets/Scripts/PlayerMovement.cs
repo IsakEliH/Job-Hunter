@@ -8,8 +8,8 @@ public class PlayerMovement : MonoBehaviour
 
     public float moveSpeed = 5f;
     public float sprintSpeed = 8f;
-    [SerializeField] private float crouchSpeed = 1.5f;
     private float currentSpeed;
+    [SerializeField] private float crouchSpeed = 1.5f;
 
     private Animator animator;
 
