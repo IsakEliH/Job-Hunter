@@ -18,11 +18,11 @@ public class EnemyDialog : MonoBehaviour
 
     List<string> listPrompts = new List<string>
     {
-        "Prompt1",
-        "Prompt2222",
-        "Prompt3333333333",
-        "Prompt444444444444444",
-        "Prompt5555555555555555555555",
+        "I’m out of tokens",
+        "The AI said it was fine.",
+        "ChatGPT, fix this.",
+        "I'm not a programmer. I'm a visionary. ",
+        "I have seventeen startups. ",
     };
     private int listLength;
 

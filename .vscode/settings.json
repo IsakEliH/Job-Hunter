@@ -36,13 +36,13 @@
         "**/*.MA": true,
         "**/*.obj": true,
         "**/*.OBJ": true,
-        "**/*.asset": true,
+        "**/*.asset": false,
         "**/*.cubemap": true,
         "**/*.flare": true,
         "**/*.mat": true,
         "**/*.meta": true,
-        "**/*.prefab": true,
-        "**/*.unity": true,
+        "**/*.prefab": false,
+        "**/*.unity": false,
         "build/": true,
         "Build/": true,
         "Library/": true,
@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Job Hunter.slnx"
+    "dotnet.defaultSolution": "Job-Hunter.slnx"
 }
