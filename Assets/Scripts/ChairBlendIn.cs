@@ -3,6 +3,7 @@ using UnityEngine;
 using System;
 using NUnit.Framework;
 using TMPro;
+using Unity.VisualScripting;
 
 
 public class ChairBlendIn : MonoBehaviour
@@ -46,7 +47,7 @@ public class ChairBlendIn : MonoBehaviour
         sittingSprite.gameObject.SetActive(false);
 
         // Start with standing
-        isSitting = false;
+        standUp();
     }
 
 
@@ -58,7 +59,6 @@ public class ChairBlendIn : MonoBehaviour
             else if (!isSitting) sitDown();
         }
     }
-
 
     private void standUp()
     {
