@@ -306,7 +306,6 @@ MonoBehaviour:
   exhaustMarker: {fileID: 0}
   rb: {fileID: 6531823497558826532}
   crouch: {fileID: 6754324586460544190}
-  footstepDistance: 1.6
 --- !u!61 &5651896106064731207
 BoxCollider2D:
   m_ObjectHideFlags: 0

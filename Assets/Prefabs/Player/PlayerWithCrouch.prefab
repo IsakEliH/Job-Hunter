@@ -171,10 +171,13 @@ PrefabInstance:
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: runCost
       value: 20
+<<<<<<< HEAD
+=======
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Enabled
       value: 0
+>>>>>>> main
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: MaxStamina
@@ -187,6 +190,8 @@ PrefabInstance:
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: staminaRefillRate
       value: 5
+<<<<<<< HEAD
+=======
       objectReference: {fileID: 0}
     - target: {fileID: 8495824399220603014, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Enabled
@@ -195,6 +200,7 @@ PrefabInstance:
     - target: {fileID: 9009815449303638400, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Enabled
       value: 0
+>>>>>>> main
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
