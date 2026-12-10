@@ -34,6 +34,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private AudioClip bossIntro;
     [SerializeField] private AudioClip bossDefeated;
     [SerializeField] private AudioClip promptInjection;
+    [SerializeField] private AudioClip tokenDetectedSound;
 
     private void Awake()
     {
@@ -151,6 +152,10 @@ public class AudioManager : MonoBehaviour
     public void PlayPromptInjectionSound()
     {
         PlaySFX(promptInjection);
+    }
+    public void PlayTokenDetectedSound()
+    {
+        PlaySFX(tokenDetectedSound);
     }
 
     // ---------------- UI SOUNDS ----------------
