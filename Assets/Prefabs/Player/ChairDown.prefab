@@ -154,7 +154,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1840c8b1350227a4c8ce9ee3c527de4e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChairBlendIn
-  player: {fileID: 0}
+  player: {fileID: 941972539749245629, guid: b4f141ab3c2f5024ca2e656b15c53e10, type: 3}
   sittingSprite: {fileID: 4640041811265514348}
   interactionBubble: {fileID: 668370116685467609}
 --- !u!1 &4408457080294186550
