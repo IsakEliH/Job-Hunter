@@ -1430,14 +1430,6 @@ MonoBehaviour:
     m_Y: 144
     m_Width: 18
     m_Height: 367
-  - m_X: 104
-    m_Y: 386
-    m_Width: 407
-    m_Height: 125
-  - m_X: 104
-    m_Y: 376
-    m_Width: 324
-    m_Height: 135
   - m_X: 487
     m_Y: 225
     m_Width: 24
