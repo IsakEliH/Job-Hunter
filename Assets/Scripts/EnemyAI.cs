@@ -561,7 +561,7 @@ public class EnemyAI : MonoBehaviour
 
 
 
-
+        AudioManager.Instance?.PlayTokenDetectedSound();
         distractionToken = token;
         distractionTimeLeft = 5f; //Waits at token for 5 sec
         state = State.Distracted;
