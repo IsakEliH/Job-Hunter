@@ -549,7 +549,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
-<<<<<<< HEAD
 --- !u!114 &30311977 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 796620963358913997, guid: 2daa7a4c7adbced4b8b3c76323adfd4d, type: 3}
@@ -561,7 +560,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-=======
 --- !u!1001 &41043143
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -737,7 +735,6 @@ MonoBehaviour:
       type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_Cache: []
->>>>>>> origin/main
 --- !u!1001 &63521560
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3495,11 +3492,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-<<<<<<< HEAD
-  m_LocalPosition: {x: -2.6380408, y: 3, z: -10}
-=======
   m_LocalPosition: {x: 1.7330039, y: 3, z: -10}
->>>>>>> origin/main
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6389,15 +6382,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1942170077560059524, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
-<<<<<<< HEAD
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
-=======
       propertyPath: player
       value: 
       objectReference: {fileID: 13656251}
->>>>>>> origin/main
     - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: eyes
       value: 
@@ -7342,15 +7332,12 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4005199897683453602, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
-<<<<<<< HEAD
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
-=======
       propertyPath: player
       value: 
       objectReference: {fileID: 13656251}
->>>>>>> origin/main
     - target: {fileID: 6587103791625266860, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -52230,13 +52217,10 @@ PrefabInstance:
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
-<<<<<<< HEAD
-=======
     - target: {fileID: 4005199897683453602, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: obstacleLayer.m_Bits
       value: 64
       objectReference: {fileID: 0}
->>>>>>> origin/main
     - target: {fileID: 7087635764890782100, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: eyes
       value: 
