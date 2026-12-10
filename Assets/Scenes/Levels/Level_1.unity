@@ -2675,6 +2675,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
+      propertyPath: m_VoxelSize
+      value: 0.06666667
+      objectReference: {fileID: 0}
+    - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
+      propertyPath: m_AgentTypeID
+      value: -1372625422
+      objectReference: {fileID: 0}
+    - target: {fileID: 4712511644421691842, guid: ac115d28bfa6b0a41bbb9df3ab1a95ff, type: 3}
       propertyPath: m_NavMeshData
       value: 
       objectReference: {fileID: 23800000, guid: 4b3ffe1fb4f1cc1448fd6be3b2e2bbc7, type: 2}

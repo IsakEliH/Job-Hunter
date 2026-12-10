@@ -294,19 +294,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ded6d29774c1eaa498b36cacb3bfb1b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
-  sprintSpeed: 8
-  crouchSpeed: 1.5
+  moveSpeed: 2.5
+  sprintSpeed: 5
+  crouchSpeed: 1
   StaminaBar: {fileID: 0}
-  Stamina: 100
-  MaxStamina: 100
-  runCost: 25
-  staminaRefillRate: 15
+  Stamina: 20
+  MaxStamina: 20
+  runCost: 20
+  staminaRefillRate: 5
   recoverThreshold: 20
   exhaustMarker: {fileID: 0}
   rb: {fileID: 6531823497558826532}
   crouch: {fileID: 6754324586460544190}
-  footstepDistance: 1.6
 --- !u!61 &5651896106064731207
 BoxCollider2D:
   m_ObjectHideFlags: 0
