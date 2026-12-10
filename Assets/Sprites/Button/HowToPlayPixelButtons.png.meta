@@ -1,0 +1,453 @@
+fileFormatVersion: 2
+guid: bb18c59f5da5caa45918b720f3b4aeb3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7568217119712804306
+    second: HowToPlayPixelButtons_0
+  - first:
+      213: -2964152534523444822
+    second: HowToPlayPixelButtons_1
+  - first:
+      213: -5133599075316202446
+    second: HowToPlayPixelButtons_2
+  - first:
+      213: 324686171870482724
+    second: HowToPlayPixelButtons_3
+  - first:
+      213: -2389037877738401594
+    second: HowToPlayPixelButtons_4
+  - first:
+      213: -3613699506149869755
+    second: HowToPlayPixelButtons_5
+  - first:
+      213: -7915876365897834516
+    second: HowToPlayPixelButtons_6
+  - first:
+      213: -7215355605796600023
+    second: HowToPlayPixelButtons_7
+  - first:
+      213: 5150826803781084320
+    second: HowToPlayPixelButtons_8
+  - first:
+      213: 161466309763419364
+    second: HowToPlayPixelButtons_9
+  - first:
+      213: -6973181197419694138
+    second: HowToPlayPixelButtons_10
+  - first:
+      213: 6183247130604569023
+    second: HowToPlayPixelButtons_11
+  - first:
+      213: 7383853652046748446
+    second: HowToPlayPixelButtons_12
+  - first:
+      213: -1225136883580193233
+    second: HowToPlayPixelButtons_13
+  - first:
+      213: -8641116155842492654
+    second: HowToPlayPixelButtons_14
+  - first:
+      213: -5909607716755018986
+    second: HowToPlayPixelButtons_15
+  - first:
+      213: -4331620275699688507
+    second: HowToPlayPixelButtons_16
+  - first:
+      213: 7930579377750443244
+    second: HowToPlayPixelButtons_17
+  - first:
+      213: 1103495003230099673
+    second: HowToPlayPixelButtons_18
+  - first:
+      213: 7517707505056495655
+    second: HowToPlayPixelButtons_19
+  - first:
+      213: 1676056903211049375
+    second: HowToPlayPixelButtons_20
+  - first:
+      213: -5729783984692783652
+    second: HowToPlayPixelButtons_21
+  - first:
+      213: -3169802916780868270
+    second: HowToPlayPixelButtons_22
+  - first:
+      213: 4013117462392943887
+    second: HowToPlayPixelButtons_23
+  - first:
+      213: 2039560677900078532
+    second: HowToPlayPixelButtons_24
+  - first:
+      213: -8443163650908307611
+    second: HowToPlayPixelButtons_25
+  - first:
+      213: 417558767692400457
+    second: HowToPlayPixelButtons_26
+  - first:
+      213: 2082620845074408170
+    second: HowToPlayPixelButtons_27
+  - first:
+      213: 8895300089079948695
+    second: HowToPlayPixelButtons_28
+  - first:
+      213: -1046060992311624141
+    second: HowToPlayPixelButtons_29
+  - first:
+      213: 4645213992122980139
+    second: HowToPlayPixelButtons_30
+  - first:
+      213: -8733060182716034402
+    second: HowToPlayPixelButtons_31
+  - first:
+      213: -3390818869552113060
+    second: HowToPlayPixelButtons_32
+  - first:
+      213: 3028014891607965222
+    second: HowToPlayPixelButtons_33
+  - first:
+      213: -436565630529742347
+    second: HowToPlayPixelButtons_34
+  - first:
+      213: -6966920040755262859
+    second: HowToPlayPixelButtons_35
+  - first:
+      213: -4404537697937030128
+    second: HowToPlayPixelButtons_36
+  - first:
+      213: 2422405726289564183
+    second: HowToPlayPixelButtons_37
+  - first:
+      213: 4041543405990021704
+    second: HowToPlayPixelButtons_38
+  - first:
+      213: -521031713171295301
+    second: HowToPlayPixelButtons_39
+  - first:
+      213: 9003867634439036521
+    second: HowToPlayPixelButtons_40
+  - first:
+      213: -2271644140836792838
+    second: HowToPlayPixelButtons_41
+  - first:
+      213: -8062792110158677343
+    second: HowToPlayPixelButtons_42
+  - first:
+      213: -4393368823049963598
+    second: HowToPlayPixelButtons_43
+  - first:
+      213: -7516501707594950906
+    second: HowToPlayPixelButtons_44
+  - first:
+      213: -3285196078728648026
+    second: HowToPlayPixelButtons_45
+  - first:
+      213: 6273552716772927822
+    second: HowToPlayPixelButtons_46
+  - first:
+      213: 6708373956306648328
+    second: HowToPlayPixelButtons_47
+  - first:
+      213: -4965440870308382455
+    second: HowToPlayPixelButtons_48
+  - first:
+      213: -5265489374446566373
+    second: HowToPlayPixelButtons_49
+  - first:
+      213: -6137162883946859259
+    second: HowToPlayPixelButtons_50
+  - first:
+      213: -7580985948897913001
+    second: HowToPlayPixelButtons_51
+  - first:
+      213: -400640628652553562
+    second: HowToPlayPixelButtons_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HowToPlayPixelButtons_DIsabled
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 191
+        width: 368
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42152d16a54818400800000000000000
+      internalID: 324686171870482724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HowToPlayPixelButtons_Selected
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 196
+        width: 359
+        height: 367
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec44a4d0c4ad3200800000000000000
+      internalID: 161466309763419364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HowToPlayPixelButtons_Blank
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 195
+        width: 360
+        height: 364
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7956c1c3d44727b70800000000000000
+      internalID: 8895300089079948695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HowToPlayPixelButtons_Highlighted
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 198
+        width: 366
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e7fdbd115ab71f0800000000000000
+      internalID: -1046060992311624141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HowToPlayPixelButtons_Pressed
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 196
+        width: 359
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b271a22b38d177040800000000000000
+      internalID: 4645213992122980139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 28065a6637181704cb9a7a2adeacff56
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HowToPlayPixelButtons_0: -7568217119712804306
+      HowToPlayPixelButtons_1: -2964152534523444822
+      HowToPlayPixelButtons_10: -6973181197419694138
+      HowToPlayPixelButtons_11: 6183247130604569023
+      HowToPlayPixelButtons_12: 7383853652046748446
+      HowToPlayPixelButtons_13: -1225136883580193233
+      HowToPlayPixelButtons_14: -8641116155842492654
+      HowToPlayPixelButtons_15: -5909607716755018986
+      HowToPlayPixelButtons_16: -4331620275699688507
+      HowToPlayPixelButtons_17: 7930579377750443244
+      HowToPlayPixelButtons_18: 1103495003230099673
+      HowToPlayPixelButtons_19: 7517707505056495655
+      HowToPlayPixelButtons_20: 1676056903211049375
+      HowToPlayPixelButtons_21: -5729783984692783652
+      HowToPlayPixelButtons_22: -3169802916780868270
+      HowToPlayPixelButtons_23: 4013117462392943887
+      HowToPlayPixelButtons_24: 2039560677900078532
+      HowToPlayPixelButtons_25: -8443163650908307611
+      HowToPlayPixelButtons_26: 417558767692400457
+      HowToPlayPixelButtons_27: 2082620845074408170
+      HowToPlayPixelButtons_31: -8733060182716034402
+      HowToPlayPixelButtons_32: -3390818869552113060
+      HowToPlayPixelButtons_33: 3028014891607965222
+      HowToPlayPixelButtons_34: -436565630529742347
+      HowToPlayPixelButtons_35: -6966920040755262859
+      HowToPlayPixelButtons_36: -4404537697937030128
+      HowToPlayPixelButtons_37: 2422405726289564183
+      HowToPlayPixelButtons_38: 4041543405990021704
+      HowToPlayPixelButtons_39: -521031713171295301
+      HowToPlayPixelButtons_4: -2389037877738401594
+      HowToPlayPixelButtons_40: 9003867634439036521
+      HowToPlayPixelButtons_41: -2271644140836792838
+      HowToPlayPixelButtons_42: -8062792110158677343
+      HowToPlayPixelButtons_43: -4393368823049963598
+      HowToPlayPixelButtons_44: -7516501707594950906
+      HowToPlayPixelButtons_45: -3285196078728648026
+      HowToPlayPixelButtons_46: 6273552716772927822
+      HowToPlayPixelButtons_47: 6708373956306648328
+      HowToPlayPixelButtons_48: -4965440870308382455
+      HowToPlayPixelButtons_49: -5265489374446566373
+      HowToPlayPixelButtons_5: -3613699506149869755
+      HowToPlayPixelButtons_50: -6137162883946859259
+      HowToPlayPixelButtons_51: -7580985948897913001
+      HowToPlayPixelButtons_52: -400640628652553562
+      HowToPlayPixelButtons_6: -7915876365897834516
+      HowToPlayPixelButtons_7: -7215355605796600023
+      HowToPlayPixelButtons_8: 5150826803781084320
+      HowToPlayPixelButtons_Blank: 8895300089079948695
+      HowToPlayPixelButtons_DIsabled: 324686171870482724
+      HowToPlayPixelButtons_Highlighted: -1046060992311624141
+      HowToPlayPixelButtons_Pressed: 4645213992122980139
+      HowToPlayPixelButtons_Selected: 161466309763419364
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
