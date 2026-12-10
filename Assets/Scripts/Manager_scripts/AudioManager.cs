@@ -124,7 +124,7 @@ public class AudioManager : MonoBehaviour
     {
         if (elevatorOpenSound == null) return;
 
-        sfxSource.PlayOneShot(elevatorOpenSound, 0.7f);
+        sfxSource.PlayOneShot(elevatorOpenSound, 0.8f);
         Debug.Log("Elevator Open Sound Played");
     }
 
