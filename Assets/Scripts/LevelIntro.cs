@@ -1,11 +1,13 @@
 using UnityEngine;
 using System.Collections;
 using UnityEngine.InputSystem;
+using System.Threading;
 
 public class LevelIntro : MonoBehaviour
 {
 
     [SerializeField] private Transform[] keycards;
+    [SerializeField] private float playerHoldSeconds = 1f;
 
     //how many seconds the camera takes to reach each keycard
     [SerializeField] private float travelSeconds = 0.8f;
@@ -59,11 +61,31 @@ public class LevelIntro : MonoBehaviour
         //Freeze time, Camera uses real time so it can still move
         Time.timeScale = 0f;
 
+        // Keep the player frozen until the new floor is visible.
+        while (FloorTransition.Instance != null && FloorTransition.Instance.isFading)
+        {
+            yield return null;
+        }
+
+
+
         if (skipIntro != null)
         {
             skipIntro.SetActive(true);
         }
 
+
+        //Keep the camera on the player before showing the first keycard
+        float timeOnPlayer = 0f;
+        while (timeOnPlayer < playerHoldSeconds)
+        {
+            yield return null;
+
+            if (!gameIsPaused)
+            {
+                timeOnPlayer += Time.unscaledDeltaTime;
+            }
+        }
 
         //Visit each keycard
         foreach (Transform keycard in keycards)
@@ -100,6 +122,12 @@ public class LevelIntro : MonoBehaviour
 
     void Update()
     {
+
+        if (FloorTransition.Instance != null && FloorTransition.Instance.isFading)
+        {
+            return;
+        }
+
         if (!introPlaying || gameIsPaused || Keyboard.current == null)
         {
             return;
