@@ -102,7 +102,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2710135866997808534, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2710135866997808534, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_SortingOrder
@@ -110,7 +110,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5651896106064731207, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_IsTrigger
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_Name
@@ -118,7 +118,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5767380778048880715, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_TagString
-      value: Sitting
+      value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 6411427133504700613, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -173,6 +173,10 @@ PrefabInstance:
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: MaxStamina
       value: 20
       objectReference: {fileID: 0}
@@ -183,6 +187,14 @@ PrefabInstance:
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: staminaRefillRate
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8495824399220603014, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9009815449303638400, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6556274471729118855, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
@@ -221,7 +233,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 941972539749245629}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1c46e7dd10d39ad4c88f13f1d7d1abe3, type: 3}
   m_Name: 
@@ -287,7 +299,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 6709049848293237494}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 941972539749245629}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ded6d29774c1eaa498b36cacb3bfb1b0, type: 3}
   m_Name: 

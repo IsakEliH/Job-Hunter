@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Job-Hunter.slnx"
+    "dotnet.defaultSolution": "Job Hunter.slnx"
 }

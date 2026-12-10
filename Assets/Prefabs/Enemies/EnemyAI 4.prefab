@@ -435,6 +435,7 @@ MonoBehaviour:
   chaseSpeed: 4
   searchDuration: 3
   state: 0
+  footstepDistance: 1.6
   tokenDetectionRange: 5
 --- !u!61 &-6220198491790901996
 BoxCollider2D:
@@ -700,7 +701,7 @@ MonoBehaviour:
     m_Bits: 64
   lowCoverLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 256
 --- !u!33 &4919294015943064498
 MeshFilter:
   m_ObjectHideFlags: 0
