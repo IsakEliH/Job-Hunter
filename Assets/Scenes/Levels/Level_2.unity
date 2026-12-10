@@ -936,8 +936,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 20214fe0ad79bfa47ae0398a5db2ecf2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneAudio
-  music: {fileID: 0}
-  ambience: {fileID: 0}
+  music: {fileID: 8300000, guid: d28641d6e0ca46c4d85e6e63657b9979, type: 3}
+  ambience: {fileID: 8300000, guid: 77fb17fe7ebf79b44a80dad5f190b4d6, type: 3}
 --- !u!4 &267657760
 Transform:
   m_ObjectHideFlags: 0
