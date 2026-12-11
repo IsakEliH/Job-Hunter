@@ -31,4 +31,15 @@ public class SceneLoader : MonoBehaviour
 #endif    
     }
 
+
+    public AsyncOperation LoadSceneOnTop(string sceneName)
+    {
+        return SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive);
+    }
+
+    public AsyncOperation UnloadScene(string sceneName)
+    {
+        return SceneManager.UnloadSceneAsync(sceneName);
+    }
+
 }

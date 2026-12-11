@@ -1274,6 +1274,63 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1001 &92135690
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 260.84314
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 149.86122
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 252730927127849820, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8579599994873277719, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_Name
+      value: MinigameManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
 --- !u!1001 &133569511
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2458,7 +2515,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.254875, y: -4.36893, z: -10}
+  m_LocalPosition: {x: 2.2478125, y: -4.36894, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -21763,6 +21820,7 @@ SceneRoots:
   - {fileID: 659229838}
   - {fileID: 1197226043}
   - {fileID: 1239550255}
+  - {fileID: 92135690}
   - {fileID: 549548946}
   - {fileID: 2064457755}
   - {fileID: 30311976}

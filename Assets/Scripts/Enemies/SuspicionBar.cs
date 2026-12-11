@@ -16,11 +16,13 @@ public class SuspicionBar : MonoBehaviour
 
 
     private EnemyVision vision;
+    private EnemyAI enemy;
     private float sus;
 
 
     void Start()
     {
+        enemy = GetComponent<EnemyAI>();
         vision = GetComponentInChildren<EnemyVision>();
         bar.SetActive(false);
     }
@@ -38,7 +40,7 @@ public class SuspicionBar : MonoBehaviour
                 {
                     if (CaughtManager.Instance != null)
                     {
-                        CaughtManager.Instance.PlayerCaught();
+                        CaughtManager.Instance.PlayerCaught(enemy);
                     }
                     else GameManager.instance.gameOver();
                 }

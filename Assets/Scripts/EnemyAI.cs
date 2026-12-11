@@ -522,7 +522,7 @@ public class EnemyAI : MonoBehaviour
 
         if (CaughtManager.Instance != null)
         {
-            CaughtManager.Instance.PlayerCaught();
+            CaughtManager.Instance.PlayerCaught(this);
         }
         else GameManager.instance.gameOver();
     }
@@ -583,6 +583,30 @@ public class EnemyAI : MonoBehaviour
         return true;
     }
 
+    public void DistractInPlace(float seconds)
+    {
+        if (isActiveAndEnabled || agent == null || !agent.isOnNavMesh) return;
+
+        distractionToken = null;
+        distractionTimeLeft = seconds;
+        state = State.Distracted;
+
+        agent.isStopped = true;
+        agent.ResetPath();
+
+        if (distractedSprite != null && spriteRenderer != null)
+        {
+            normalSprite = spriteRenderer.sprite;
+            animator.enabled = false;
+            spriteRenderer.sprite = distractedSprite;
+        }
+
+        if (vision != null)
+        {
+            vision.setDistracted(true);
+        }
+    }
+
 
     private void updateDistraction()
     {
@@ -612,8 +636,10 @@ public class EnemyAI : MonoBehaviour
             animator.enabled = true;
             normalSprite = null;
         }
-
-        Destroy(distractionToken);
+        if (distractionToken != null)
+        {
+            Destroy(distractionToken);
+        }
         agent.isStopped = false;
 
         if (vision != null)

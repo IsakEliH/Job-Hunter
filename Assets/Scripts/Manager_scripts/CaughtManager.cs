@@ -1,4 +1,6 @@
 using System.Collections;
+using Microsoft.Extensions.Logging.Abstractions;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class CaughtManager : MonoBehaviour
@@ -12,11 +14,13 @@ public class CaughtManager : MonoBehaviour
 
     [Header("After escaping")]
     [SerializeField] private float graceTime = 3f;
+    [SerializeField] private float catcherDistractedTime = 5f;
 
     [Header("Caught effect")]
     [SerializeField] private PlayerOutline playerOutline;
 
     private bool chanceUsed = false;
+    private EnemyAI lastCatcher;
     private bool isCatching = false;
     private float graceUntil = 0f;
 
@@ -25,6 +29,14 @@ public class CaughtManager : MonoBehaviour
         get { return Time.time < graceUntil; }
     }
 
+
+    private void Start()
+    {
+        if (playerOutline == null)
+        {
+            playerOutline = FindAnyObjectByType<PlayerOutline>();
+        }
+    }
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -42,7 +54,7 @@ public class CaughtManager : MonoBehaviour
         useMinigameWhenCaught = enabled;
     }
 
-    public void PlayerCaught()
+    public void PlayerCaught(EnemyAI catcher = null)
     {
         if (!GameManager.instance.isGameRunning)
         {
@@ -63,7 +75,7 @@ public class CaughtManager : MonoBehaviour
         {
             return;
         }
-
+        lastCatcher = catcher;
         StartCoroutine(CaughtSequence());
     }
 
@@ -104,6 +116,10 @@ public class CaughtManager : MonoBehaviour
     {
         if (won)
         {
+            if (lastCatcher != null)
+            {
+                lastCatcher.DistractInPlace(catcherDistractedTime);
+            }
             graceUntil = Time.time + graceTime;
             resetAllSuspicionBars();
         }
@@ -111,6 +127,7 @@ public class CaughtManager : MonoBehaviour
         {
             GameManager.instance.gameOver();
         }
+        lastCatcher = null;
     }
 
     private void resetAllSuspicionBars()

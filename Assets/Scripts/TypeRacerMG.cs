@@ -65,7 +65,6 @@ public class TypeRacerMG : MonoBehaviour
         resultText.gameObject.SetActive(false);
         UpdatePhraseText(false);
 
-        // The race starts immedietly
         racing = true;
     }
 
@@ -168,6 +167,7 @@ public class TypeRacerMG : MonoBehaviour
 
         if (MiniGameManager.Instance != null)
         {
+
             MiniGameManager.Instance.EndMinigame(won);
         }
         else
