@@ -28,6 +28,12 @@ public class TokenPlacer : MonoBehaviour
        tokenText.text = $"Tokens: {numOfTokens}"; 
     }
 
+    public void pickToken()
+    {
+        numOfTokens++;
+        updateCounter();
+    }
+
     private void dropToken()
     {
         if (numOfTokens <= 0)

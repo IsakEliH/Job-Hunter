@@ -7,8 +7,6 @@ public class UnlockToken : MonoBehaviour
 
     [SerializeField] private InteractionBubble interactionBubble;
 
-    [SerializeField] private TMP_Text tokenText;
-
     [SerializeField] private GameObject player;
     private TokenPlacer tokenPlacer;
 
@@ -19,10 +17,10 @@ public class UnlockToken : MonoBehaviour
     {
         // Get and disable Token Placer script from player
         tokenPlacer = player.GetComponent<TokenPlacer>();
-        tokenPlacer.enabled = false;
+            //tokenPlacer.enabled = false;
 
         // Disables Token UI
-        tokenText.gameObject.SetActive(false);
+            //tokenText.gameObject.SetActive(false);
 
         // Setup for interaction bubble
         interactionBubble.Setup("E: Pick up Token");
@@ -57,9 +55,10 @@ public class UnlockToken : MonoBehaviour
 
     private void pickUpToken()
     {
-        Debug.Log("Tokens Unlocked");
-        tokenPlacer.enabled = true;
-        tokenText.gameObject.SetActive(true);
+        Debug.Log("Tokens Picked Up");
+        tokenPlacer.pickToken();
         gameObject.SetActive(false);
+            //tokenPlacer.enabled = true;
+            //tokenText.gameObject.SetActive(true);
     }
 }
