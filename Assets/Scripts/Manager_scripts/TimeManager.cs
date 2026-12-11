@@ -8,6 +8,7 @@ public class TimeManager : MonoBehaviour
     public float currentTime = 0f;
     public bool timerRunning = false;
     public int caughtCount = 0;
+    public bool isNormalDifficulty = true;
 
     void Awake()
     {

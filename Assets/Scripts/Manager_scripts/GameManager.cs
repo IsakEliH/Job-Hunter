@@ -56,7 +56,7 @@ public class GameManager : MonoBehaviour
 
         Time.timeScale = 1f;
 
-        if (!TimeManager.Instance.timerRunning)
+        if (!TimeManager.Instance.timerRunning && (SceneManager.GetActiveScene().name == "MainMenu"))
         {
             Debug.Log("Starting new timer");
             TimeManager.Instance.restartTimer();

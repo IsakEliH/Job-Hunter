@@ -41,11 +41,13 @@ public class DifficultyManager : MonoBehaviour
     public void StartNormal()
     {
         StartWithDifficulty(GameDifficulty.Normal);
+        TimeManager.Instance.isNormalDifficulty = true;
     }
 
     public void StartHard()
     {
         StartWithDifficulty(GameDifficulty.Hard);
+        TimeManager.Instance.isNormalDifficulty = false;
     }
 
     private void StartWithDifficulty(GameDifficulty difficulty)
