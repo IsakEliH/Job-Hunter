@@ -175,13 +175,7 @@ public class GameManager : MonoBehaviour
         if (Keyboard.current.pKey.wasPressedThisFrame || Keyboard.current.escapeKey.wasPressedThisFrame)
             togglePause();
 
-        if (Keyboard.current.lKey.wasPressedThisFrame)
-            gameOver();
-
-        if (Keyboard.current.rKey.wasPressedThisFrame)
-            restartGame();
-
-        if (Keyboard.current.hKey.wasPressedThisFrame)
+        //if (Keyboard.current.hKey.wasPressedThisFrame)
             saveManager.resetBestTime();
     }
 }
