@@ -160,6 +160,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: numOfTokens
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: crouch
       value: 
