@@ -790,6 +790,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 304429546}
     m_Modifications:
+    - target: {fileID: 637810037873721134, guid: 7110b477d92c0194282e1b4900c9c182, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3887130823526416544, guid: 7110b477d92c0194282e1b4900c9c182, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.3
@@ -2348,6 +2352,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 899301363}
     m_Modifications:
+    - target: {fileID: 6339126467312540182, guid: 06528cce268a2ff418d5155a631cf61f, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6979339439135046023, guid: 06528cce268a2ff418d5155a631cf61f, type: 3}
       propertyPath: m_Name
       value: printer_up
@@ -3417,7 +3425,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7398894, y: 3, z: -10}
+  m_LocalPosition: {x: 1.7398896, y: 3, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3612,6 +3620,10 @@ PrefabInstance:
     - target: {fileID: 5336403835210190222, guid: 2f5487ce4478e604fb5bd07f6b0b9390, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6229018952933213320, guid: 2f5487ce4478e604fb5bd07f6b0b9390, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4351,6 +4363,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 899301363}
     m_Modifications:
+    - target: {fileID: 2279329371095755751, guid: 3b8e4f43cb75aa64384c2ad83ef489d7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2359870666474737568, guid: 3b8e4f43cb75aa64384c2ad83ef489d7, type: 3}
       propertyPath: m_Name
       value: trashcan
@@ -4785,6 +4801,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 907776252}
     m_Modifications:
+    - target: {fileID: 2503744006887555993, guid: d39c095c5b1ee084093f97f6ed311520, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3931571176425629641, guid: d39c095c5b1ee084093f97f6ed311520, type: 3}
       propertyPath: m_Name
       value: paperDispence_up
@@ -5393,6 +5413,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7067136517772545834, guid: d37d3a7dcd4064642b838be41234dd19, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7986378489471053326, guid: d37d3a7dcd4064642b838be41234dd19, type: 3}
       propertyPath: m_Name
       value: pinboardWall
@@ -5640,6 +5664,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: clock
       objectReference: {fileID: 0}
+    - target: {fileID: 4497313174112321265, guid: 3ab64cc1b9615044a9cfb842be12e844, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5768,7 +5796,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7067136517772545834, guid: d37d3a7dcd4064642b838be41234dd19, type: 3}
       propertyPath: m_SortingOrder
-      value: 0
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7986378489471053326, guid: d37d3a7dcd4064642b838be41234dd19, type: 3}
       propertyPath: m_Name
@@ -5839,6 +5867,10 @@ PrefabInstance:
     - target: {fileID: 3532281253656903893, guid: 3ab64cc1b9615044a9cfb842be12e844, type: 3}
       propertyPath: m_Name
       value: clock
+      objectReference: {fileID: 0}
+    - target: {fileID: 4497313174112321265, guid: 3ab64cc1b9615044a9cfb842be12e844, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5924,6 +5956,10 @@ PrefabInstance:
     - target: {fileID: 2625737552770989234, guid: cc0fe5ff1063acf41ba4529c798938e3, type: 3}
       propertyPath: m_ConstrainProportionsScale
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6439388860287183884, guid: cc0fe5ff1063acf41ba4529c798938e3, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7095468385515771669, guid: cc0fe5ff1063acf41ba4529c798938e3, type: 3}
       propertyPath: m_Name
@@ -6963,6 +6999,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 899301363}
     m_Modifications:
+    - target: {fileID: 766720477972202296, guid: a2fd50d78765ba14dad9144a7a133b30, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 2158334336225412475, guid: a2fd50d78765ba14dad9144a7a133b30, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.354015
@@ -7504,6 +7544,10 @@ PrefabInstance:
     - target: {fileID: 6149705949265712883, guid: cbe4f410b4cba5648af9b6ac670b93e8, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8394905040156762645, guid: cbe4f410b4cba5648af9b6ac670b93e8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -38626,7 +38670,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6083024119534770292, guid: cd32d241b8b1bb748a26a82dbed12533, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6113738089039835646, guid: cd32d241b8b1bb748a26a82dbed12533, type: 3}
       propertyPath: m_Size.x
@@ -48808,7 +48852,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7937823395790374331, guid: b25b632e04788464491e127c1c02b41c, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -49209,6 +49253,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 907776252}
     m_Modifications:
+    - target: {fileID: 1512284782013379009, guid: 88fb4b2ae13e15347b8909bdf902186d, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7789760549774014609, guid: 88fb4b2ae13e15347b8909bdf902186d, type: 3}
       propertyPath: m_Name
       value: dartbord
@@ -49593,7 +49641,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4001967275087194740, guid: 2d7eab62b7d342b40a01c19e245447b6, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8741565651048845266, guid: 2d7eab62b7d342b40a01c19e245447b6, type: 3}
       propertyPath: m_Name
@@ -49693,6 +49741,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 532506466}
     m_Modifications:
+    - target: {fileID: 2723376892571357347, guid: f42b8996e61c42b468e5db42aa6a0caa, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3025882293471087788, guid: f42b8996e61c42b468e5db42aa6a0caa, type: 3}
       propertyPath: m_Name
       value: fridge_up
@@ -50357,7 +50409,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4001967275087194740, guid: 2d7eab62b7d342b40a01c19e245447b6, type: 3}
       propertyPath: m_SortingOrder
-      value: -1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8741565651048845266, guid: 2d7eab62b7d342b40a01c19e245447b6, type: 3}
       propertyPath: m_Name

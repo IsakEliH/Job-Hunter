@@ -816,7 +816,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7281684788929049404, guid: 2835d5208b32a2b44b7fdbbb18f76fc4, type: 3}
       propertyPath: m_SortingOrder
-      value: 13
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7838630929781365610, guid: 2835d5208b32a2b44b7fdbbb18f76fc4, type: 3}
       propertyPath: m_Name
@@ -3119,6 +3119,10 @@ PrefabInstance:
     - target: {fileID: 6154954348565221341, guid: c3e717e25b53ee8459dadd0952c6c58e, type: 3}
       propertyPath: m_Name
       value: computer_up
+      objectReference: {fileID: 0}
+    - target: {fileID: 7159137976439665310, guid: c3e717e25b53ee8459dadd0952c6c58e, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -24499,7 +24503,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1546211618520305418, guid: 16908e4da31f4b941973e7999321a341, type: 3}
       propertyPath: m_SortingOrder
-      value: 11
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1867893298047620709, guid: 16908e4da31f4b941973e7999321a341, type: 3}
       propertyPath: m_LocalPosition.x
@@ -25219,7 +25223,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7159137976439665310, guid: c3e717e25b53ee8459dadd0952c6c58e, type: 3}
       propertyPath: m_SortingOrder
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -25429,7 +25433,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4871306365056760177, guid: f3be84dbcac06404fb2839b9e4c7871e, type: 3}
       propertyPath: m_SortingOrder
-      value: 12
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5069974273542067410, guid: f3be84dbcac06404fb2839b9e4c7871e, type: 3}
       propertyPath: m_Name
@@ -27537,7 +27541,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2216315781319669819, guid: facd9a068020f7c45ab1bab351fdda88, type: 3}
       propertyPath: m_SortingOrder
-      value: 11
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5738952078010104524, guid: facd9a068020f7c45ab1bab351fdda88, type: 3}
       propertyPath: m_Name
@@ -27893,11 +27897,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6788712055484959127, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_SortingLayer
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6788712055484959127, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_SortingLayerID
-      value: -463938017
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6788712055484959127, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -27923,310 +27927,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 5251568398392566044, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 5251568398392566044, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_Color.g
-      value: 0.24412282
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_Intensity
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_LightType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_FalloffIntensity
-      value: 0.635
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.size
-      value: 8
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapeLightFalloffSize
-      value: 0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_LocalBounds.m_Center.x
-      value: -0.00024998188
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_LocalBounds.m_Center.y
-      value: 0.00055000186
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_LocalBounds.m_Extent.x
-      value: 0.89945
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_LocalBounds.m_Extent.y
-      value: 0.89965
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[0].x
-      value: -0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[0].y
-      value: -0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[1].x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[1].y
-      value: -0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[2].x
-      value: 0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[2].y
-      value: -0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[3].x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[3].y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[4].x
-      value: 0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[4].y
-      value: 0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[5].x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[5].y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[6].x
-      value: -0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[6].y
-      value: 0.4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[7].x
-      value: -0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ShapePath.Array.data[7].y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_RenderingLayersMask.m_Bits
-      value: 4294967295
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: m_ApplyToSortingLayers.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'm_ApplyToSortingLayers.Array.data[1]'
-      value: -463938017
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'managedReferences[8367919251926810744]'
-      value: 'Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]'
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'managedReferences[8367919251926810745]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'managedReferences[8367919251926810746]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'managedReferences[8367919251926810747]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'managedReferences[8367919251926810748]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: 'managedReferences[8367919251926810749]'
-      value: Unity.RenderPipelines.Universal.2D.Runtime UnityEngine.Rendering.Universal.Light2DSource_BuiltIn
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_HashCode
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_SourceType
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_SourceType
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_SourceType
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_SourceType
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_SourceType
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_MenuPriority
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810731].m_SelectedSource
-      value: 8367919251926810749
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810731].m_Provider2DCache
-      value: 8367919251926810744
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_MenuName.m_Text
-      value: Sprite
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_MenuName.m_Text
-      value: Spot
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_MenuName.m_Text
-      value: Sprite
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_MenuName.m_Text
-      value: Global
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_MenuName.m_Text
-      value: Freeform
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810731].m_SelectedHashCode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810744].m_Cache.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 8839c54710da3374f994e12f39b6d65f, type: 3}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 6eaa9958d83ec43499e946a21edba283, type: 3}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 8839c54710da3374f994e12f39b6d65f, type: 3}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 8f5dd14b314efbe4684329d8a14bbe38, type: 3}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_MenuName.m_Image
-      value: 
-      objectReference: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_MenuName.m_Tooltip
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810745].m_MenuName.m_TextWithWhitespace
-      value: "Sprite\u200B"
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810746].m_MenuName.m_TextWithWhitespace
-      value: "Spot\u200B"
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810747].m_MenuName.m_TextWithWhitespace
-      value: "Sprite\u200B"
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810748].m_MenuName.m_TextWithWhitespace
-      value: "Global\u200B"
-      objectReference: {fileID: 0}
-    - target: {fileID: 0}
-      propertyPath: managedReferences[8367919251926810749].m_MenuName.m_TextWithWhitespace
-      value: "Freeform\u200B"
-      objectReference: {fileID: 0}
     - target: {fileID: 429835270234384757, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_Name
       value: TokenPickUp
@@ -28273,11 +27973,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6788712055484959127, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_SortingLayer
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6788712055484959127, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_SortingLayerID
-      value: -463938017
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6788712055484959127, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
