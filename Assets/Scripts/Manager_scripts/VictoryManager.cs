@@ -23,7 +23,7 @@ public class VictoryManager : MonoBehaviour
 
     public void ShowStats()
     {
-        string difficulty = TimeManager.Instance.isNormalDifficulty ? "Normal" : "Hard";
+        string difficulty = TimeManager.Instance.isNormalDifficulty ? "Hard" : "Hardcore";
         difficultyText.text = $"Difficulty: {difficulty}";
         timeText.text = $"Your Time: {TimeManager.Instance.getFormattedTime()}";
         bestTimeText.text = $"Best time: {uiManager.GetFormattedBestTime()}";
