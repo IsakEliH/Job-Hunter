@@ -16358,7 +16358,7 @@ MonoBehaviour:
   useMinigameWhenCaught: 1
   onlyOneChance: 1
   minigameSceneName: Minigame_Test
-  graceTime: 3
+  graceTime: 4
   playerOutline: {fileID: 5528902753121388328}
 --- !u!114 &1691732174
 MonoBehaviour:

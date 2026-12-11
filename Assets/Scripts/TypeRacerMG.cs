@@ -8,22 +8,28 @@ public class TypeRacerMG : MonoBehaviour
 {
     [Header("Race")]
     [SerializeField] private TMP_Text phraseText;
-    [SerializeField] private Image playerFill;
     [SerializeField] private Image opponentFill;
     [SerializeField] private float opponentCharsPerSecond = 3f;
     [SerializeField]
     private string[] phrases =
     {
-        "i read the docs",
-        "git push --force main",
-        "it works on my machine",
-        "no copy paste needed",
-        "fix it in production"
+        "vibe driven dev?",
+        "git push force main",
+        "hi fellow prompt engineer",
+        "ctrl c ctrl v enter",
+        "fix it claude make no mistakes"
     };
 
     [Header("Result")]
     [SerializeField] private TMP_Text resultText;
     [SerializeField] private float resultTime = 1f;
+
+
+    [Header("Timer for Vibe coder sus")]
+    [SerializeField] private Color startColor = new Color(1f, 0.85f, 0.2f);
+    [SerializeField] private Color midColor = new Color(1f, 0.55f, 0.1f);
+    [SerializeField] private Color endColor = new Color(0.9f, 0.15f, 0.1f);
+
 
     private string phrase;
     private int typedCount = 0;
@@ -54,8 +60,8 @@ public class TypeRacerMG : MonoBehaviour
         phrase = phrases[Random.Range(0, phrases.Length)];
         opponentTime = phrase.Length / opponentCharsPerSecond;
 
-        playerFill.fillAmount = 0f;
         opponentFill.fillAmount = 0f;
+        opponentFill.color = startColor;
         resultText.gameObject.SetActive(false);
         UpdatePhraseText(false);
 
@@ -74,6 +80,11 @@ public class TypeRacerMG : MonoBehaviour
         opponentProgress += Time.deltaTime / opponentTime;
         opponentFill.fillAmount = opponentProgress;
 
+        float shown = opponentProgress;
+
+        opponentFill.fillAmount = shown;
+        opponentFill.color = GetTimerColor(shown);
+
         // Turn the text back to normal after a wrong key
         if (wrongTimer > 0f)
         {
@@ -87,6 +98,8 @@ public class TypeRacerMG : MonoBehaviour
 
         if (opponentProgress >= 1f)
         {
+            opponentFill.fillAmount = 1f;
+            opponentFill.color = endColor;
             StartCoroutine(EndBattle(false));
         }
     }
@@ -109,7 +122,6 @@ public class TypeRacerMG : MonoBehaviour
         if (char.ToLower(character) == char.ToLower(expected))
         {
             typedCount++;
-            playerFill.fillAmount = (float)typedCount / phrase.Length;
             UpdatePhraseText(false);
 
             if (typedCount >= phrase.Length)
@@ -163,5 +175,15 @@ public class TypeRacerMG : MonoBehaviour
             // The scene was opened on its own, without Main
             Debug.Log("Type battle finished, won: " + won);
         }
+    }
+
+    private Color GetTimerColor(float progress)
+    {
+        if (progress < 0.5f)
+        {
+            return Color.Lerp(startColor, midColor, progress / 0.5f);
+        }
+
+        return Color.Lerp(midColor, endColor, (progress - 0.5f) / 0.5f);
     }
 }
