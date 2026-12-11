@@ -56,8 +56,13 @@ public class GameManager : MonoBehaviour
 
         Time.timeScale = 1f;
 
+        string levelName = SceneManager.GetActiveScene().name;
+        TimeManager.Instance.EnterTokenLevel(levelName);
+
+        TimeManager.Instance.EnterTokenLevel(SceneManager.GetActiveScene().name);
+        
         // Reset timer when restarting
-        if (SceneManager.GetActiveScene().name == "Level_1")
+        if (levelName == "Level_1")
         {
             TimeManager.Instance.restartTimer();
             Debug.Log("Timer restarted");
@@ -171,6 +176,8 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         if (Keyboard.current == null) return;
+
+        if (MiniGameManager.Instance != null && MiniGameManager.Instance.isPlaying) return;
 
         if (Keyboard.current.pKey.wasPressedThisFrame || Keyboard.current.escapeKey.wasPressedThisFrame)
             togglePause();

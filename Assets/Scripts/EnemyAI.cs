@@ -520,8 +520,11 @@ public class EnemyAI : MonoBehaviour
         if (hiding != null && hiding.IsDisguised)
             return;
 
-
-        GameManager.instance.gameOver();
+        if (CaughtManager.Instance != null)
+        {
+            CaughtManager.Instance.PlayerCaught();
+        }
+        else GameManager.instance.gameOver();
     }
 
 
