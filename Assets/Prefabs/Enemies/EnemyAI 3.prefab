@@ -695,8 +695,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyVision
   player: {fileID: 0}
-  viewDistance: 6
-  viewAngle: 90
+  viewDistance: 4.5
+  viewAngle: 75
   obstacleLayer:
     serializedVersion: 2
     m_Bits: 64
