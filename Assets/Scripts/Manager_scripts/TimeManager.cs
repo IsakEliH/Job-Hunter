@@ -63,4 +63,38 @@ public class TimeManager : MonoBehaviour
 
         return $"{minutes:00}:{seconds:00}";
     }
+
+    // Token management
+    public int TokenCount { get; private set; }
+    private int tokensAtLevelStart;
+    private string tokenLevel;
+
+    public void EnterTokenLevel(string levelName)
+    {
+        if (levelName == "Level_1")
+        {
+            TokenCount = 0;
+        }
+        else if (levelName == tokenLevel)
+        {
+            // Reloading the same floor restores its starting inventory.
+            TokenCount = tokensAtLevelStart;
+        }
+
+        tokenLevel = levelName;
+        tokensAtLevelStart = TokenCount;
+    }
+
+    public void CollectToken()
+    {
+        TokenCount++;
+    }
+
+    public bool TrySpendToken()
+    {
+        if (TokenCount <= 0) return false;
+
+        TokenCount--;
+        return true;
+    }
 }
