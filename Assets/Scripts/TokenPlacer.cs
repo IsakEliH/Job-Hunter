@@ -61,7 +61,7 @@ public class TokenPlacer : MonoBehaviour
             return;
         }
 
-        if (Keyboard.current.kKey.wasPressedThisFrame)
+        if (Keyboard.current.kKey.wasPressedThisFrame || Keyboard.current.qKey.wasPressedThisFrame)
         {
             dropToken();
         }

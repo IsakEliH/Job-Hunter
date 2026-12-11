@@ -95,8 +95,7 @@ public class FloorTransition : MonoBehaviour
 
         //First show the floor we are leaving, then the next leve
         string currentScene = SceneManager.GetActiveScene().name;
-        floorText.text = floorLabel(currentScene) + " <voffset=0.1em>↑</voffset>";
-
+        floorText.text = floorLabel(currentScene) + "<space=0.35em><voffset=0.1em><size=125%><scale=2><b>↑</b></scale></size></voffset>";
         yield return fadeTo(1f);
 
         //Use real time because game is paused
