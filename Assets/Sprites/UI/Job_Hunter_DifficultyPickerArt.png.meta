@@ -1,0 +1,206 @@
+fileFormatVersion: 2
+guid: 5a0a29e7985f8f64dab34fe44ff407af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -95597643081543624
+    second: Job_Hunter_DifficultyPickerArt_0
+  - first:
+      213: 7655491008138832252
+    second: Job_Hunter_DifficultyPickerArt_1
+  - first:
+      213: 8270709191745791147
+    second: Job_Hunter_DifficultyPickerArt_2
+  - first:
+      213: -879783391937253583
+    second: Job_Hunter_DifficultyPickerArt_3
+  - first:
+      213: -2953862497089353050
+    second: Job_Hunter_DifficultyPickerArt_4
+  - first:
+      213: 5193579690219001635
+    second: Job_Hunter_DifficultyPickerArt_5
+  - first:
+      213: -2567105040235680169
+    second: Job_Hunter_DifficultyPickerArt_6
+  - first:
+      213: -6973688844617593031
+    second: Job_Hunter_DifficultyPickerArt_7
+  - first:
+      213: -2719372324882870759
+    second: Job_Hunter_DifficultyPickerArt_8
+  - first:
+      213: 2069553238098323805
+    second: Job_Hunter_DifficultyPickerArt_9
+  - first:
+      213: 5219873279498115272
+    second: Job_Hunter_DifficultyPickerArt_10
+  - first:
+      213: -3621180754300489411
+    second: Job_Hunter_DifficultyPickerArt_11
+  - first:
+      213: 641656394437498289
+    second: Job_Hunter_DifficultyPickerArt_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Job_Hunter_DifficultyPickerArt_0
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 55
+        width: 1348
+        height: 838
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83092ca337e5caef0800000000000000
+      internalID: -95597643081543624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 82d6dac6fa77f4b4aaff81ab658c7915
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Job_Hunter_DifficultyPickerArt_0: -95597643081543624
+      Job_Hunter_DifficultyPickerArt_1: 7655491008138832252
+      Job_Hunter_DifficultyPickerArt_10: 5219873279498115272
+      Job_Hunter_DifficultyPickerArt_11: -3621180754300489411
+      Job_Hunter_DifficultyPickerArt_12: 641656394437498289
+      Job_Hunter_DifficultyPickerArt_2: 8270709191745791147
+      Job_Hunter_DifficultyPickerArt_3: -879783391937253583
+      Job_Hunter_DifficultyPickerArt_4: -2953862497089353050
+      Job_Hunter_DifficultyPickerArt_5: 5193579690219001635
+      Job_Hunter_DifficultyPickerArt_6: -2567105040235680169
+      Job_Hunter_DifficultyPickerArt_7: -6973688844617593031
+      Job_Hunter_DifficultyPickerArt_8: -2719372324882870759
+      Job_Hunter_DifficultyPickerArt_9: 2069553238098323805
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
