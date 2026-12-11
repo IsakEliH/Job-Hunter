@@ -11,32 +11,35 @@ public class TokenPlacer : MonoBehaviour
 {
 
     [SerializeField] private GameObject tokenPrefab;
-    [SerializeField] private int numOfTokens = 1;
+    // [SerializeField] private int numOfTokens = 1;
     [SerializeField] private TMP_Text tokenText;
     private bool isShaking;
     [SerializeField] private EnemyAI[] enemies;
     private List<GameObject> waitingTokens = new List<GameObject>();
     private float timeUntilNextCheck;
 
-    void Start()
+    private IEnumerator Start()
     {
+        yield return null;
         updateCounter();
     }
 
     private void updateCounter()
     {
-       tokenText.text = $"Tokens: {numOfTokens}"; 
+       tokenText.text = $"Tokens: {TimeManager.Instance.TokenCount}"; 
     }
 
     public void pickToken()
     {
-        numOfTokens++;
+        // numOfTokens++;
+        TimeManager.Instance.CollectToken();
         updateCounter();
     }
 
     private void dropToken()
     {
-        if (numOfTokens <= 0)
+        // numOfTokens--;
+        if (!TimeManager.Instance.TrySpendToken())
         {
             if (!isShaking)
             {
@@ -44,8 +47,7 @@ public class TokenPlacer : MonoBehaviour
             }
             //Segja að það seu engin tokens eftir.
             return;
-        }
-        
+        }      
         
         Vector3 feetPosition = transform.position + Vector3.down * 0.4f;
         //Drops a token,  at this position,  with no rotation.
@@ -54,7 +56,7 @@ public class TokenPlacer : MonoBehaviour
         AudioManager.Instance?.PlayTokenSound();
 
         waitingTokens.Add(token);
-        numOfTokens --;
+        // numOfTokens --;
         updateCounter();
         checkWaitingTokens();
 

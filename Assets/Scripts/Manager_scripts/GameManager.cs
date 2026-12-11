@@ -56,8 +56,13 @@ public class GameManager : MonoBehaviour
 
         Time.timeScale = 1f;
 
+        string levelName = SceneManager.GetActiveScene().name;
+        TimeManager.Instance.EnterTokenLevel(levelName);
+
+        TimeManager.Instance.EnterTokenLevel(SceneManager.GetActiveScene().name);
+        
         // Reset timer when restarting
-        if (SceneManager.GetActiveScene().name == "Level_1")
+        if (levelName == "Level_1")
         {
             TimeManager.Instance.restartTimer();
             Debug.Log("Timer restarted");
