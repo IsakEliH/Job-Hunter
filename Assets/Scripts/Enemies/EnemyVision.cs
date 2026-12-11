@@ -20,6 +20,20 @@ public class EnemyVision : MonoBehaviour
     [SerializeField] private LayerMask lowCoverLayer;
     private PlayerCrouch playerCrouch;
 
+    public int BlockingLayers
+    {
+        get
+        {
+            int layers = obstacleLayer.value;
+
+            if (playerCrouch != null && playerCrouch.isCrouching)
+            {
+                layers |= lowCoverLayer.value;
+            }
+
+            return layers;
+        }
+    }
 
     // The point enemies look at
     public Vector2 PlayerTargetPoint
@@ -79,7 +93,7 @@ public class EnemyVision : MonoBehaviour
 
 
         // Walls always block vision. Desks also block vision while crouching.
-        int blockingLayers = obstacleLayer.value;
+        int blockingLayers = BlockingLayers;
         if (playerCrouch != null && playerCrouch.isCrouching)
         {
             blockingLayers |= lowCoverLayer.value;
@@ -114,7 +128,7 @@ public class EnemyVision : MonoBehaviour
 
     private bool isDistracted;
 
-    
+
     public void setDistracted(bool distracted)
     {
         isDistracted = distracted;
@@ -123,7 +137,7 @@ public class EnemyVision : MonoBehaviour
             CanSeePlayer = false;
 
         MeshRenderer coneRenderer = GetComponent<MeshRenderer>();
-        
+
         if (coneRenderer != null)
         {
             coneRenderer.enabled = !distracted;
