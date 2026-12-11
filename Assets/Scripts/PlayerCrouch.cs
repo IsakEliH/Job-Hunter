@@ -28,7 +28,7 @@ public class PlayerCrouch : MonoBehaviour
         (chairHiding != null && chairHiding.IsDisguised) || ChairBlendIn.isSitting;
 
     public bool isCrouching =>
-        !isSeated && Keyboard.current != null && Keyboard.current.ctrlKey.isPressed;
+        !isSeated && Keyboard.current != null && (Keyboard.current.ctrlKey.isPressed || Keyboard.current.cKey.isPressed);
 
 
     // Runs after every Update, so the chair scripts get to update first
