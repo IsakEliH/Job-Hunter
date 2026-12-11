@@ -323,9 +323,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   musicSource: {fileID: 4212175496658078802}
   sfxSource: {fileID: 7925832310809817129}
-  footstepSource: {fileID: 5237851546469544269}
   uiSource: {fileID: 1877796497841379068}
   ambienceSource: {fileID: 2673030178406563433}
+  footstepSource: {fileID: 5237851546469544269}
   buttonClick: {fileID: 8300000, guid: b346decbd41472e48be62fc83fc6b571, type: 3}
   buttonHover: {fileID: 8300000, guid: 0f0cbe980505ec4459ba296d7a2d6325, type: 3}
   menuOpen: {fileID: 8300000, guid: 91e60e59bafb7a84eb11c63de9a16ddb, type: 3}
@@ -335,12 +335,13 @@ MonoBehaviour:
   elevatorSound: {fileID: 0}
   elevatorOpenSound: {fileID: 8300000, guid: cbab86f517351784d8a1a115d3c73aa9, type: 3}
   footstepSound: {fileID: 8300000, guid: 1d9c2cfa5aeb3be4e82d5cdbd6e7071a, type: 3}
-  enemyFootstepSound: {fileID: 8300000, guid: d6c2c13b4fbc8394f9c00e5fd1be828f, type: 3}
+  enemyFootstepSound: {fileID: 8300000, guid: b1fd72e517f6ea040b0210c886857a08, type: 3}
   gameOver: {fileID: 8300000, guid: 06a23be8a25501a448e97e05055b96d1, type: 3}
   victory: {fileID: 8300000, guid: c7f1e4ac1efd530408e6a5ab5952b537, type: 3}
   bossIntro: {fileID: 8300000, guid: cbd778108d2ddaa48b2fdafe70e17292, type: 3}
   bossDefeated: {fileID: 0}
   promptInjection: {fileID: 0}
+  tokenDetectedSound: {fileID: 8300000, guid: 56cf7e2d67c84c742b80bf1c7d6f0abd, type: 3}
 --- !u!1 &3533119478881274162
 GameObject:
   m_ObjectHideFlags: 0

@@ -17849,31 +17849,31 @@ PrefabInstance:
     - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: tokenText
       value: 
-      objectReference: {fileID: 438814292}
-    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: 'enemies.Array.data[0]'
-      value: 
-      objectReference: {fileID: 1011335606}
-    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: 'enemies.Array.data[1]'
-      value: 
-      objectReference: {fileID: 1062515733}
-    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: 'enemies.Array.data[2]'
-      value: 
-      objectReference: {fileID: 1558405194}
-    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: 'enemies.Array.data[3]'
-      value: 
-      objectReference: {fileID: 474884329}
-    - target: {fileID: 7779433733064967951, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
-      propertyPath: 'enemies.Array.data[4]'
-      value: 
-      objectReference: {fileID: 432924863}
+      objectReference: {fileID: 5528902753121388336}
+    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: Stamina
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: runCost
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: moveSpeed
+      value: 2.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: MaxStamina
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: StaminaBar
       value: 
       objectReference: {fileID: 275851649}
+    - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
+      propertyPath: sprintSpeed
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 7845781298620395298, guid: 73c09835d1e2ef441840c5a97113999e, type: 3}
       propertyPath: exhaustMarker
       value: 

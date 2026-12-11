@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8719273118679106294}
   - component: {fileID: 2544334071465122752}
   - component: {fileID: -3302766930282075535}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: desk_down
   m_TagString: Untagged
   m_Icon: {fileID: 0}

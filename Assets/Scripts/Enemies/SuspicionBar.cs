@@ -31,7 +31,7 @@ public class SuspicionBar : MonoBehaviour
         if (vision != null && GameManager.instance.isGameRunning)
         {
             bool isProtected = CaughtManager.Instance != null && CaughtManager.Instance.isProtected;
-            if (vision.CanSeePlayer && isProtected)
+            if (vision.CanSeePlayer && !isProtected)
             {
                 sus += fillRate * Time.deltaTime;
                 if (sus >= maxSus)

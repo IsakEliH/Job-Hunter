@@ -71,6 +71,9 @@ public class EnemyAI : MonoBehaviour
     [SerializeField] private State state = State.Patrol;
 
     private Animator animator;
+    [SerializeField] private Sprite distractedSprite;
+    private SpriteRenderer spriteRenderer;
+    private Sprite normalSprite;
     private static readonly List<EnemyAI> allEnemies = new List<EnemyAI>();
 
     private NavMeshAgent agent;
@@ -95,6 +98,7 @@ public class EnemyAI : MonoBehaviour
     private float delayTimer = 0f;
     private int facingIndex = 0;
 
+
     // Enemy joins the list when turned on 
     void OnEnable()
     {
@@ -110,6 +114,7 @@ public class EnemyAI : MonoBehaviour
     void Start()
     {
         animator = GetComponent<Animator>();
+        spriteRenderer = GetComponent<SpriteRenderer>();
 
         agent = GetComponent<NavMeshAgent>();
         agent.updateRotation = false;
@@ -179,7 +184,7 @@ public class EnemyAI : MonoBehaviour
 
     void UpdateAnimation()
     {
-        if (animator == null)
+        if (animator == null || !animator.enabled)
         {
             return;
         }
@@ -564,7 +569,7 @@ public class EnemyAI : MonoBehaviour
 
 
 
-
+        AudioManager.Instance?.PlayTokenDetectedSound();
         distractionToken = token;
         distractionTimeLeft = 5f; //Waits at token for 5 sec
         state = State.Distracted;
@@ -578,6 +583,7 @@ public class EnemyAI : MonoBehaviour
         return true;
     }
 
+
     private void updateDistraction()
     {
         if (!agent.isStopped)
@@ -585,11 +591,27 @@ public class EnemyAI : MonoBehaviour
             if (!HasArrived()) return;
 
             agent.isStopped = true;
+
+            // Sit down and start using the laptop
+            if (distractedSprite != null && spriteRenderer != null)
+            {
+                normalSprite = spriteRenderer.sprite;
+                animator.enabled = false;
+                spriteRenderer.sprite = distractedSprite;
+            }
         }
 
         distractionTimeLeft -= Time.deltaTime;
 
         if (distractionTimeLeft > 0) return;
+
+        // Stand up and restore normal animation
+        if (normalSprite != null)
+        {
+            spriteRenderer.sprite = normalSprite;
+            animator.enabled = true;
+            normalSprite = null;
+        }
 
         Destroy(distractionToken);
         agent.isStopped = false;
@@ -598,8 +620,10 @@ public class EnemyAI : MonoBehaviour
         {
             vision.setDistracted(false);
         }
+
         ChangeState(State.Patrol);
     }
+
 
     private void UpdateFootsteps()
     {

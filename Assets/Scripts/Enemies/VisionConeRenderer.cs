@@ -98,7 +98,7 @@ public class VisionConeRenderer : MonoBehaviour
                 transform.position,
                 worldDirection,
                 vision.ViewDistance,
-                vision.ObstacleLayer
+                vision.BlockingLayers
             );
 
             float distance = hit.collider != null

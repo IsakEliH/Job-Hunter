@@ -56,10 +56,16 @@ public class GameManager : MonoBehaviour
 
         Time.timeScale = 1f;
 
-        if (!TimeManager.Instance.timerRunning)
+        // Reset timer when restarting
+        if (SceneManager.GetActiveScene().name == "Level_1")
         {
-            Debug.Log("Starting new timer");
             TimeManager.Instance.restartTimer();
+            Debug.Log("Timer restarted");
+        }
+        else
+        {
+            TimeManager.Instance.startTimer();
+            Debug.Log("Timer started");
         }
     }
     public void gameOver()

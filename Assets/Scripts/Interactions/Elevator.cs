@@ -2,6 +2,7 @@ using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Rendering.Universal;
 
 public class Elevator : MonoBehaviour
 {
@@ -11,6 +12,11 @@ public class Elevator : MonoBehaviour
     [SerializeField] private InteractionBubble enterElevator;
 
     [SerializeField] private KeycardPickup[] requiredKey;
+
+    [SerializeField] private Light2D keycardLight;
+    [SerializeField] private TMP_Text keycardCounter;
+
+    private int lastKeyCount = -1;
 
     [SerializeField] private SceneLoader sceneLoader;
     [SerializeField] private string nextScene;
@@ -47,6 +53,9 @@ public class Elevator : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+        UpdateKeycardDisplay();
+
         if (!hasOpened && HasAllKeys())
         {
             hasOpened = true;
@@ -92,7 +101,56 @@ public class Elevator : MonoBehaviour
             Debug.Log("Level Complete");
             doorOpen = true;
             AudioManager.Instance?.PlayElevatorSound();
-            sceneLoader.LoadScene(nextScene);
+            if (FloorTransition.Instance != null)
+            {
+                // Show the floor number, then load the next level.
+                FloorTransition.Instance.goToLevel(nextScene);
+            }
+            else
+            {
+                // Levels without the transition prefab still use the original loader.
+                sceneLoader.LoadScene(nextScene);
+            }
+        }
+    }
+
+
+    private void UpdateKeycardDisplay()
+    {
+        int collected = 0;
+
+        //Count how many keycards the player has collected this level
+        foreach (KeycardPickup key in requiredKey)
+        {
+            if (key != null && key.isCollected)
+            {
+                collected ++;
+            }
+        }
+
+        //Only change text and light when the count changes
+        if (collected == lastKeyCount)
+        {
+            return;
+        }
+        lastKeyCount = collected;
+        int total = requiredKey.Length;
+
+        if (keycardCounter != null)
+        {
+            keycardCounter.text = $"Keycards {collected}/{total}";
+        }
+
+        if (keycardLight != null)
+        {
+            if (collected == total)
+            {
+                keycardLight.color = Color.green;
+            }
+            else
+            {
+                keycardLight.color = Color.red;
+            }
         }
     }
 
