@@ -1734,7 +1734,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8367919251137495050
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.8509804, g: 0.46666667, b: 0.34117648, a: 1}
+  m_Color: {r: 1, g: 0.15686275, b: 0, a: 1}
   m_Intensity: 2
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -6090,7 +6090,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8367919251137495050
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.8509804, g: 0.46666667, b: 0.34117648, a: 1}
+  m_Color: {r: 1, g: 0.15686275, b: 0, a: 1}
   m_Intensity: 2
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -7374,7 +7374,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7322886, y: 3, z: -10}
+  m_LocalPosition: {x: 1.7398984, y: 3, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -74517,7 +74517,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8367919251137495050
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.8509804, g: 0.46666667, b: 0.34117648, a: 1}
+  m_Color: {r: 1, g: 0.15686275, b: 0, a: 1}
   m_Intensity: 2
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
@@ -78022,7 +78022,7 @@ MonoBehaviour:
   m_SelectionSources:
     rid: 8367919251137495050
   m_FalloffIntensity: 0.5
-  m_Color: {r: 0.8509804, g: 0.46666667, b: 0.34117648, a: 1}
+  m_Color: {r: 1, g: 0.15686275, b: 0, a: 1}
   m_Intensity: 2
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
