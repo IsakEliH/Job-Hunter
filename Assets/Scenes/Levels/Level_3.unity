@@ -6118,6 +6118,10 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 891151694301092090, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2397585865898990731, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: m_Name
       value: EnemyAI 3
@@ -6488,7 +6492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5677648076050864834, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7882803426959039769, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: m_Name
@@ -7545,17 +7549,21 @@ PrefabInstance:
       propertyPath: m_SortingLayerID
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 891151694301092090, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 2397585865898990731, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_Name
       value: EnemyAI 2
       objectReference: {fileID: 0}
     - target: {fileID: 2521244269221049992, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 9.492321
+      value: 10.216795
       objectReference: {fileID: 0}
     - target: {fileID: 2521244269221049992, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.3520298
+      value: 3.8229384
       objectReference: {fileID: 0}
     - target: {fileID: 2521244269221049992, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_LocalPosition.z
@@ -52778,6 +52786,10 @@ PrefabInstance:
     - target: {fileID: 281477902985099456, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: m_SortingLayerID
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 891151694301092090, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: m_SortingOrder
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 2397585865898990731, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: m_Name
