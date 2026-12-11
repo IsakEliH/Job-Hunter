@@ -1,0 +1,125 @@
+using System.Collections;
+using UnityEngine;
+
+public class CaughtManager : MonoBehaviour
+{
+    public static CaughtManager Instance { get; private set; }
+
+    [Header("Minigame")]
+    [SerializeField] private bool useMinigameWhenCaught = false;
+    [SerializeField] private bool onlyOneChance = true;
+    [SerializeField] private string minigameSceneName = "Minigame_Test";
+
+    [Header("After escaping")]
+    [SerializeField] private float graceTime = 3f;
+
+    [Header("Caught effect")]
+    [SerializeField] private PlayerOutline playerOutline;
+
+    private bool chanceUsed = false;
+    private bool isCatching = false;
+    private float graceUntil = 0f;
+
+    public bool isProtected
+    {
+        get { return Time.time < graceUntil; }
+    }
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Debug.LogWarning("Extra CaughtManager on " + gameObject.name + " removed");
+            Destroy(this);
+            return;
+        }
+
+        Instance = this;
+    }
+
+    public void setMinigameEnabled(bool enabled)
+    {
+        useMinigameWhenCaught = enabled;
+    }
+
+    public void PlayerCaught()
+    {
+        if (!GameManager.instance.isGameRunning)
+        {
+            return;
+        }
+
+        if (MiniGameManager.Instance.isPlaying)
+        {
+            return;
+        }
+
+        if (isProtected)
+        {
+            return;
+        }
+
+        if (isCatching)
+        {
+            return;
+        }
+
+        StartCoroutine(CaughtSequence());
+    }
+
+    private IEnumerator CaughtSequence()
+    {
+        isCatching = true;
+
+        // Freeze the level while the player blinks
+        Time.timeScale = 0f;
+
+        if (playerOutline != null)
+        {
+            yield return StartCoroutine(playerOutline.Blink());
+        }
+
+        Time.timeScale = 1f;
+        isCatching = false;
+
+        bool canPlayMinigame = useMinigameWhenCaught;
+
+        if (onlyOneChance && chanceUsed)
+        {
+            canPlayMinigame = false;
+        }
+
+        if (canPlayMinigame)
+        {
+            chanceUsed = true;
+            MiniGameManager.Instance.StartMinigame(minigameSceneName, onMinigameFinished);
+        }
+        else
+        {
+            GameManager.instance.gameOver();
+        }
+    }
+
+    private void onMinigameFinished(bool won)
+    {
+        if (won)
+        {
+            graceUntil = Time.time + graceTime;
+            resetAllSuspicionBars();
+        }
+        else
+        {
+            GameManager.instance.gameOver();
+        }
+    }
+
+    private void resetAllSuspicionBars()
+    {
+        SuspicionBar[] bars = FindObjectsByType<SuspicionBar>();
+
+        foreach (SuspicionBar bar in bars)
+        {
+            bar.ResetSus();
+        }
+    }
+}

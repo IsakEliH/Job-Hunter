@@ -110,6 +110,7 @@ GameObject:
   - component: {fileID: 8495824399220603014}
   - component: {fileID: 7779433733064967951}
   - component: {fileID: 6556274471729118855}
+  - component: {fileID: 1585102820671516463}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -415,3 +416,19 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+--- !u!114 &1585102820671516463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5767380778048880715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eff000a691400cc43bd49b2dd13217c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerOutline
+  outlineMaterial: {fileID: 2100000, guid: 732ba7cab5cf64640b1e15503f26b432, type: 2}
+  thicknessInPixels: 1
+  blinkCount: 3
+  blinkTime: 0.12

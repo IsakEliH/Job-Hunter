@@ -30,12 +30,17 @@ public class SuspicionBar : MonoBehaviour
 
         if (vision != null && GameManager.instance.isGameRunning)
         {
-            if (vision.CanSeePlayer)
+            bool isProtected = CaughtManager.Instance != null && CaughtManager.Instance.isProtected;
+            if (vision.CanSeePlayer && !isProtected)
             {
                 sus += fillRate * Time.deltaTime;
                 if (sus >= maxSus)
                 {
-                    GameManager.instance.gameOver();
+                    if (CaughtManager.Instance != null)
+                    {
+                        CaughtManager.Instance.PlayerCaught();
+                    }
+                    else GameManager.instance.gameOver();
                 }
             }
             else
@@ -53,5 +58,13 @@ public class SuspicionBar : MonoBehaviour
     {
         bar.transform.position = transform.position + barOffset;
         bar.transform.rotation = Quaternion.identity;
+    }
+
+
+    public void ResetSus()
+    {
+        sus = 0f;
+        fill.fillAmount = 0f;
+        bar.SetActive(false);
     }
 }
