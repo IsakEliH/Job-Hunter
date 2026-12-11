@@ -2190,6 +2190,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2588853171401787924, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2588853171401787924, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4391794816173478449, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
       propertyPath: m_Name
       value: Keycard (1)
@@ -3405,7 +3413,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.7289946, y: 3, z: -10}
+  m_LocalPosition: {x: 1.7398894, y: 3, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4038,6 +4046,14 @@ PrefabInstance:
     - target: {fileID: 6625374846930377527, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8099290415680351417, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8099290415680351417, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6050,6 +6066,14 @@ PrefabInstance:
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: 2ce70a1e9d59d8b449632631ac041f1c, type: 3}
       propertyPath: patrolStops.Array.data[0].point
       value: 
@@ -6344,6 +6368,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3015950623364986863, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
       propertyPath: patrolStops.Array.data[2].lookAround
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
+      propertyPath: m_fontSizeBase
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5677648076050864834, guid: 61e73351bd3c17d4390321554315fc65, type: 3}
@@ -7245,6 +7277,14 @@ PrefabInstance:
       propertyPath: lowCoverLayer.m_Bits
       value: 256
       objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 6587103791625266860, guid: b7ac753b22a5c374788b27878f8cfaa9, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -7677,6 +7717,14 @@ PrefabInstance:
     - target: {fileID: 107608914560916399, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2588853171401787924, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2588853171401787924, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4391794816173478449, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
       propertyPath: m_Name
@@ -49762,6 +49810,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8099290415680351417, guid: 62eb775c1a2f04a44ae4382ffaba066d, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8099290415680351417, guid: 62eb775c1a2f04a44ae4382ffaba066d, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50255,6 +50311,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1930407993155847456, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1930407993155847456, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4177848412246190788, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: sceneLoader
       value: 
@@ -50310,6 +50374,14 @@ PrefabInstance:
     - target: {fileID: 4251020581488319656, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471353601846598582, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4471353601846598582, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8868563977131890479, guid: 8cd1d7e4d7f82804f842677c9a352862, type: 3}
       propertyPath: m_Name
@@ -51299,6 +51371,14 @@ PrefabInstance:
     - target: {fileID: 6625374846930377527, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8099290415680351417, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8099290415680351417, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 9165926177043969309, guid: 38677a03dcb6682469730c18f4d6177c, type: 3}
       propertyPath: m_IsActive
@@ -52370,6 +52450,14 @@ PrefabInstance:
     - target: {fileID: 4005199897683453602, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: obstacleLayer.m_Bits
       value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: m_fontSize
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4932172623418379814, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7087635764890782100, guid: beb0f800e4eeed246850d561a425c56d, type: 3}
       propertyPath: eyes
