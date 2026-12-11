@@ -56,6 +56,6 @@ public class InformationManager : MonoBehaviour
         rightArrow.interactable = currentPage + 1 < pages.Length;
         pageCounter.text = pages.Length == 0
             ? string.Empty
-            : $"Page {currentPage + 1}/{pages.Length}";
+            : $"{currentPage + 1}/{pages.Length}";
     }
 }
