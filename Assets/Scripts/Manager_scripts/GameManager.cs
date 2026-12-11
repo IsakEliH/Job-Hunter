@@ -183,6 +183,6 @@ public class GameManager : MonoBehaviour
             togglePause();
 
         //if (Keyboard.current.hKey.wasPressedThisFrame)
-            saveManager.resetBestTime();
+            //saveManager.resetBestTime();
     }
 }
