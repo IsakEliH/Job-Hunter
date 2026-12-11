@@ -57,5 +57,8 @@ public class DifficultyManager : MonoBehaviour
         startingGame = true;
         CurrentDifficulty = difficulty;
         onDifficultyChosen.Invoke();
+
+        // Reset the caught count when starting a new game
+        TimeManager.Instance.caughtCount = 0;
     }
 }
