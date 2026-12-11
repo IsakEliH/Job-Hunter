@@ -585,7 +585,7 @@ public class EnemyAI : MonoBehaviour
 
     public void DistractInPlace(float seconds)
     {
-        if (isActiveAndEnabled || agent == null || !agent.isOnNavMesh) return;
+        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh) return;
 
         distractionToken = null;
         distractionTimeLeft = seconds;
