@@ -55,22 +55,37 @@ public class VisionConeRenderer : MonoBehaviour
         UpdateConeColor();
     }
 
+
     private void UpdateConeColor()
     {
-        if (enemyAI == null || !coneRenderer.enabled)
+        if (!coneRenderer.enabled)
             return;
 
-        Color color = enemyAI.CurrentState switch
+        Color color;
+
+        if (enemyAI != null)
         {
-            EnemyAI.State.Chase => chaseColor,
-            EnemyAI.State.Search => searchColor,
-            _ => patrolColor
-        };
+            // Normal vibe coders
+            color = enemyAI.CurrentState switch
+            {
+                EnemyAI.State.Chase => chaseColor,
+                EnemyAI.State.Search => searchColor,
+                _ => patrolColor
+            };
+        }
+        else
+        {
+            // Security cameras
+            color = vision.CanSeePlayer
+                ? chaseColor
+                : patrolColor;
+        }
 
         coneRenderer.GetPropertyBlock(colorProperties);
         colorProperties.SetColor(BaseColorId, color);
         coneRenderer.SetPropertyBlock(colorProperties);
     }
+
 
     private void DrawCone()
     {
