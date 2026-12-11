@@ -23,6 +23,20 @@ public class EnemyDialog : MonoBehaviour
         "ChatGPT, fix this.",
         "I'm not a programmer. I'm a visionary. ",
         "I have seventeen startups. ",
+        "Your network is your net worth.",
+        "Being unemployed is a mindset.",
+        "Monday is my favourite day.",
+        "Comment GROWTH for my free PDF.",
+        "My AI wrapper is revolutionary.",
+        "Let's circle back.",
+        "Can we synergize that?",
+        "Git reset hard. Trust me.",
+        "I deleted the database.",
+        "What's a merge conflict?",
+        "Who is Json?",
+        "My API key is on GitHub.",
+        "It compiled. Ship it.",
+        "Git push --force. Trust the process."
     };
     private int listLength;
 
