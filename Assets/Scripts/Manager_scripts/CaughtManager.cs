@@ -21,6 +21,7 @@ public class CaughtManager : MonoBehaviour
 
     private bool chanceUsed = false;
     private EnemyAI lastCatcher;
+    private EnemyAI protectedFrom;
     private bool isCatching = false;
     private float graceUntil = 0f;
 
@@ -66,7 +67,7 @@ public class CaughtManager : MonoBehaviour
             return;
         }
 
-        if (isProtected)
+        if (isProtected && protectedFrom != null && catcher == protectedFrom)
         {
             return;
         }
@@ -116,17 +117,21 @@ public class CaughtManager : MonoBehaviour
     {
         if (won)
         {
+            protectedFrom = lastCatcher;
+            graceUntil = Time.time + graceTime;
+
             if (lastCatcher != null)
             {
                 lastCatcher.DistractInPlace(catcherDistractedTime);
             }
-            graceUntil = Time.time + graceTime;
+
             resetAllSuspicionBars();
         }
         else
         {
             GameManager.instance.gameOver();
         }
+
         lastCatcher = null;
     }
 
