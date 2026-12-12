@@ -405,6 +405,19 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+    public static HashSet<EnemyAI> GetEnemiesSeeingPlayer()
+    {
+        var observers = new HashSet<EnemyAI>();
+        foreach (EnemyAI enemy in allEnemies)
+        {
+            if (enemy != null && enemy.vision != null && enemy.vision.CanSeePlayer)
+            {
+                observers.Add(enemy);
+            }
+        }
+        return observers;
+    }
+
     public static void AlertGuards(Vector2 playerPosition)
     {
         List<EnemyAI> responders = new List<EnemyAI>();
@@ -585,21 +598,17 @@ public class EnemyAI : MonoBehaviour
 
     public void DistractInPlace(float seconds)
     {
-        if (!isActiveAndEnabled || agent == null || !agent.isOnNavMesh) return;
+        if (!isActiveAndEnabled || agent == null || !agent.isActiveAndEnabled || !agent.isOnNavMesh)
+            return;
 
-        distractionToken = null;
+        // Keep a token that was already picked up so it is cleaned up on recovery.
+        if (state != State.Distracted || !agent.isStopped)
+            distractionToken = null;
+
         distractionTimeLeft = seconds;
         state = State.Distracted;
-
-        agent.isStopped = true;
         agent.ResetPath();
-
-        if (distractedSprite != null && spriteRenderer != null)
-        {
-            normalSprite = spriteRenderer.sprite;
-            animator.enabled = false;
-            spriteRenderer.sprite = distractedSprite;
-        }
+        SitDown();
 
         if (vision != null)
         {
@@ -607,6 +616,18 @@ public class EnemyAI : MonoBehaviour
         }
     }
 
+    private void SitDown()
+    {
+        agent.isStopped = true;
+
+        // A second distraction can refresh the timer while the enemy is seated.
+        if (normalSprite != null || distractedSprite == null || spriteRenderer == null)
+            return;
+
+        normalSprite = spriteRenderer.sprite;
+        if (animator != null) animator.enabled = false;
+        spriteRenderer.sprite = distractedSprite;
+    }
 
     private void updateDistraction()
     {
@@ -614,15 +635,7 @@ public class EnemyAI : MonoBehaviour
         {
             if (!HasArrived()) return;
 
-            agent.isStopped = true;
-
-            // Sit down and start using the laptop
-            if (distractedSprite != null && spriteRenderer != null)
-            {
-                normalSprite = spriteRenderer.sprite;
-                animator.enabled = false;
-                spriteRenderer.sprite = distractedSprite;
-            }
+            SitDown();
         }
 
         distractionTimeLeft -= Time.deltaTime;
@@ -633,7 +646,7 @@ public class EnemyAI : MonoBehaviour
         if (normalSprite != null)
         {
             spriteRenderer.sprite = normalSprite;
-            animator.enabled = true;
+            if (animator != null) animator.enabled = true;
             normalSprite = null;
         }
         if (distractionToken != null)
