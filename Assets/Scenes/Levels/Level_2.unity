@@ -2801,7 +2801,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.7274318, y: -1.6425099, z: -10}
+  m_LocalPosition: {x: 2.736992, y: -1.6425099, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -25379,6 +25379,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4926501796499603922, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8579599994873277719, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
       propertyPath: m_Name
       value: MinigameManager
@@ -27638,6 +27642,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: TokenPickUp (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4015498681281216236, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
+      propertyPath: m_Size.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4015498681281216236, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 5251568398392566044, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 12.964081
@@ -27713,6 +27725,10 @@ PrefabInstance:
     - target: {fileID: 429835270234384757, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_Name
       value: TokenPickUp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4015498681281216236, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
+      propertyPath: m_Size.x
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5251568398392566044, guid: 0de66d54d7dcfd343a72af8cf8f888a5, type: 3}
       propertyPath: m_LocalPosition.x
