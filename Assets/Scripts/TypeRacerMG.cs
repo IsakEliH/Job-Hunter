@@ -13,11 +13,13 @@ public class TypeRacerMG : MonoBehaviour
     [SerializeField]
     private string[] phrases =
     {
-        "vibe driven dev?",
-        "git push force main",
-        "hi fellow prompt engineer",
-        "ctrl c ctrl v enter",
-        "fix it claude make no mistakes"
+        "how to become a millionaire 30 days",
+        "build this dashboard for me",
+        "hey claude add this feature",
+        "port gta 6 to pc for me",
+        "fix it claude make no mistakes",
+        "how did bugs get into my pc",
+        "how do i open the terminal"
     };
 
     [Header("Result")]
