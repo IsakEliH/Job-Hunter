@@ -1,6 +1,5 @@
 using System.Collections;
-using Microsoft.Extensions.Logging.Abstractions;
-using Unity.VisualScripting;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class CaughtManager : MonoBehaviour
@@ -19,25 +18,22 @@ public class CaughtManager : MonoBehaviour
     [Header("Caught effect")]
     [SerializeField] private PlayerOutline playerOutline;
 
-    private bool chanceUsed = false;
-    private EnemyAI lastCatcher;
-    private EnemyAI protectedFrom;
-    private bool isCatching = false;
-    private float graceUntil = 0f;
+    private bool chanceUsed;
+    private bool isCatching;
+    private HashSet<EnemyAI> minigameEnemies;
+    private readonly Dictionary<EnemyAI, float> graceUntilByEnemy = new Dictionary<EnemyAI, float>();
+    private float graceUntil;
 
-    public bool isProtected
+    // For UI that indicates an active grace period. Check each catch with IsProtectedFrom.
+    public bool isProtected => Time.time < graceUntil;
+
+    public bool IsProtectedFrom(EnemyAI enemy)
     {
-        get { return Time.time < graceUntil; }
+        return enemy != null
+            && graceUntilByEnemy.TryGetValue(enemy, out float until)
+            && Time.time < until;
     }
 
-
-    private void Start()
-    {
-        if (playerOutline == null)
-        {
-            playerOutline = FindAnyObjectByType<PlayerOutline>();
-        }
-    }
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -50,6 +46,13 @@ public class CaughtManager : MonoBehaviour
         Instance = this;
     }
 
+    private void Start()
+    {
+        if (playerOutline == null)
+        {
+            playerOutline = FindAnyObjectByType<PlayerOutline>();
+        }
+    }
     public void setMinigameEnabled(bool enabled)
     {
         useMinigameWhenCaught = enabled;
@@ -57,34 +60,18 @@ public class CaughtManager : MonoBehaviour
 
     public void PlayerCaught(EnemyAI catcher = null)
     {
-        if (!GameManager.instance.isGameRunning)
-        {
+        if (!GameManager.instance.isGameRunning || isCatching || MiniGameManager.Instance.isPlaying)
             return;
-        }
 
-        if (MiniGameManager.Instance.isPlaying)
-        {
+        if (IsProtectedFrom(catcher))
             return;
-        }
 
-        if (isProtected && protectedFrom != null && catcher == protectedFrom)
-        {
-            return;
-        }
-
-        if (isCatching)
-        {
-            return;
-        }
-        lastCatcher = catcher;
-        StartCoroutine(CaughtSequence());
+        StartCoroutine(CaughtSequence(catcher));
     }
 
-    private IEnumerator CaughtSequence()
+    private IEnumerator CaughtSequence(EnemyAI catcher)
     {
         isCatching = true;
-
-        // Freeze the level while the player blinks
         Time.timeScale = 0f;
 
         if (playerOutline != null)
@@ -93,52 +80,60 @@ public class CaughtManager : MonoBehaviour
         }
 
         Time.timeScale = 1f;
-        isCatching = false;
 
-        bool canPlayMinigame = useMinigameWhenCaught;
-
-        if (onlyOneChance && chanceUsed)
+        if (!useMinigameWhenCaught || (onlyOneChance && chanceUsed))
         {
-            canPlayMinigame = false;
-        }
-
-        if (canPlayMinigame)
-        {
-            chanceUsed = true;
-            MiniGameManager.Instance.StartMinigame(minigameSceneName, onMinigameFinished);
-        }
-        else
-        {
+            isCatching = false;
             GameManager.instance.gameOver();
+            yield break;
         }
+
+        chanceUsed = true;
+
+        // Capture vision before the minigame can hide the player or pause the level.
+        minigameEnemies = EnemyAI.GetEnemiesSeeingPlayer();
+        if (catcher != null)
+        {
+            // A collision can happen from behind, outside the vision cone.
+            minigameEnemies.Add(catcher);
+        }
+
+        MiniGameManager.Instance.StartMinigame(minigameSceneName, onMinigameFinished);
     }
 
     private void onMinigameFinished(bool won)
     {
-        if (won)
-        {
-            protectedFrom = lastCatcher;
-            graceUntil = Time.time + graceTime;
+        if (minigameEnemies == null) return;
 
-            if (lastCatcher != null)
-            {
-                lastCatcher.DistractInPlace(catcherDistractedTime);
-            }
+        HashSet<EnemyAI> enemies = minigameEnemies;
+        minigameEnemies = null;
 
-            resetAllSuspicionBars();
-        }
-        else
+        if (!won)
         {
+            isCatching = false;
             GameManager.instance.gameOver();
+            return;
         }
 
-        lastCatcher = null;
+        // With repeat chances, an earlier group can still have its own grace period.
+        if (!isProtected) graceUntilByEnemy.Clear();
+        float until = Time.time + graceTime;
+        foreach (EnemyAI enemy in enemies)
+        {
+            if (enemy == null) continue;
+
+            graceUntilByEnemy[enemy] = until;
+            graceUntil = until;
+            enemy.DistractInPlace(catcherDistractedTime);
+        }
+
+        resetAllSuspicionBars();
+        isCatching = false;
     }
 
     private void resetAllSuspicionBars()
     {
         SuspicionBar[] bars = FindObjectsByType<SuspicionBar>();
-
         foreach (SuspicionBar bar in bars)
         {
             bar.ResetSus();
