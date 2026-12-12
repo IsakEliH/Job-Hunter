@@ -1,6 +1,5 @@
 using UnityEngine.InputSystem;
 using UnityEngine;
-using UnityEditor.Rendering.Universal;
 
 public class ChairHiding : MonoBehaviour
 {
@@ -18,7 +17,7 @@ public class ChairHiding : MonoBehaviour
 
     void Start()
     {
-        
+
     }
 
     void Update()
@@ -51,7 +50,7 @@ public class ChairHiding : MonoBehaviour
         Transform nearest = null;
         float nearestDistance = interactionDistance;
 
-        foreach(Transform seat in chairSeats)
+        foreach (Transform seat in chairSeats)
         {
             if (seat == null)
             {
@@ -68,7 +67,7 @@ public class ChairHiding : MonoBehaviour
     }
 
 
-  private void sitDown(Transform seat)
+    private void sitDown(Transform seat)
     {
         Transform seatedSprite = seat.Find("SeatedPlayer");
         if (seatedSprite == null)

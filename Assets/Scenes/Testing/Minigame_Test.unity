@@ -1510,69 +1510,80 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1640102504}
   m_CullTransparentMesh: 1
---- !u!1 &1779374488
-GameObject:
+--- !u!1001 &4907910649520209984
+PrefabInstance:
   m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1779374489}
-  - component: {fileID: 1779374490}
-  m_Layer: 0
-  m_Name: Minigame
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1779374489
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1779374488}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.71577, y: -4.04998, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1779374490
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1779374488}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8c67cf7515422464abee9ca10626494c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TypeBattle
-  phraseText: {fileID: 436377547}
-  opponentFill: {fileID: 923324317}
-  opponentCharsPerSecond: 3
-  phrases:
-  - vibe driven dev?
-  - git push force main
-  - hi fellow prompt engineer
-  - ctrl c ctrl v enter
-  - fix it claude make no mistakes
-  resultText: {fileID: 915063380}
-  resultTime: 1
-  startColor: {r: 1, g: 0.85, b: 0.2, a: 1}
-  midColor: {r: 1, g: 0.55, b: 0.1, a: 1}
-  endColor: {r: 0.9, g: 0.15, b: 0.1, a: 1}
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2110972270468232957, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: phraseText
+      value: 
+      objectReference: {fileID: 436377547}
+    - target: {fileID: 2110972270468232957, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: resultText
+      value: 
+      objectReference: {fileID: 915063380}
+    - target: {fileID: 2110972270468232957, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: opponentFill
+      value: 
+      objectReference: {fileID: 923324317}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.71577
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.04998
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4422678920197096615, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5975393750882326339, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
+      propertyPath: m_Name
+      value: Minigame
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c20f1cf256473cc4f81044aaa9229eb4, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1272377082}
   - {fileID: 214385563}
-  - {fileID: 1779374489}
+  - {fileID: 4907910649520209984}
   - {fileID: 152517119}

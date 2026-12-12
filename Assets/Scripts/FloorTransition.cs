@@ -2,7 +2,6 @@ using TMPro;
 using UnityEngine;
 using System.Collections;
 using UnityEngine.SceneManagement;
-using UnityEditor;
 public class FloorTransition : MonoBehaviour
 {
 
@@ -17,11 +16,11 @@ public class FloorTransition : MonoBehaviour
 
     //The next level uses this to know it should come in
     private static string arrivingScene;
-    public static FloorTransition Instance {get; private set;}
+    public static FloorTransition Instance { get; private set; }
 
 
     //LevelIntro uses this to know ehn to start keycard intro
-    public bool isFading {get; private set;}
+    public bool isFading { get; private set; }
 
     private bool leaving;
 
@@ -77,7 +76,7 @@ public class FloorTransition : MonoBehaviour
         if (!Application.CanStreamedLevelBeLoaded(nextScene))
         {
             Debug.LogError("Cannot load scene: " + nextScene);
-            return;            
+            return;
         }
 
         leaving = true;
@@ -109,7 +108,7 @@ public class FloorTransition : MonoBehaviour
         arrivingScene = nextScene;
 
         Time.timeScale = gameSpeed;
-        SceneManager.LoadScene(nextScene);    
+        SceneManager.LoadScene(nextScene);
     }
 
 
@@ -132,12 +131,12 @@ public class FloorTransition : MonoBehaviour
         screen.alpha = target;
     }
 
-        //Get the text that says "Floor" then + floor number
+    //Get the text that says "Floor" then + floor number
     private string floorLabel(string sceneName)
     {
         //Get the floor number
         string number = System.Text.RegularExpressions.Regex.Match(sceneName, @"\d+").Value;
-        
+
         return "FLOOR " + number;
     }
     private void OnDestroy()

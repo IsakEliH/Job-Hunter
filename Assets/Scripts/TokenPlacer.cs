@@ -4,7 +4,6 @@ using System.Collections;
 using TMPro;
 using System.Collections.Generic;
 using System.Linq;
-using UnityEngine.AI;
 
 
 public class TokenPlacer : MonoBehaviour
@@ -26,7 +25,7 @@ public class TokenPlacer : MonoBehaviour
 
     private void updateCounter()
     {
-       tokenText.text = $"Tokens: {TimeManager.Instance.TokenCount}"; 
+        tokenText.text = $"Tokens: {TimeManager.Instance.TokenCount}";
     }
 
     public void pickToken()
@@ -43,16 +42,16 @@ public class TokenPlacer : MonoBehaviour
         {
             if (!isShaking)
             {
-               StartCoroutine(shakeText());
+                StartCoroutine(shakeText());
             }
             //Segja að það seu engin tokens eftir.
             return;
-        }      
-        
+        }
+
         Vector3 feetPosition = transform.position + Vector3.down * 0.4f;
         //Drops a token,  at this position,  with no rotation.
         GameObject token = Instantiate(tokenPrefab, feetPosition, Quaternion.identity);
-            
+
         AudioManager.Instance?.PlayTokenSound();
 
         waitingTokens.Add(token);

@@ -1,13 +1,9 @@
 using UnityEngine.InputSystem;
 using UnityEngine;
-using System;
-using NUnit.Framework;
-using TMPro;
-using Unity.VisualScripting;
 
 
 public class ChairBlendIn : MonoBehaviour
-{   
+{
     // From Player object
     [SerializeField] private GameObject player;
     private SpriteRenderer playerSprite;

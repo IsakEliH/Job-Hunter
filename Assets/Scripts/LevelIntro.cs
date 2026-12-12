@@ -1,7 +1,6 @@
 using UnityEngine;
 using System.Collections;
 using UnityEngine.InputSystem;
-using System.Threading;
 
 public class LevelIntro : MonoBehaviour
 {
@@ -37,7 +36,7 @@ public class LevelIntro : MonoBehaviour
         {
             skipIntro.SetActive(false);
         }
-    
+
         yield return new WaitForEndOfFrame();
 
 
@@ -55,7 +54,7 @@ public class LevelIntro : MonoBehaviour
         {
             followWasEnabled = cameraFollow.enabled;
             cameraFollow.enabled = false;
-            
+
         }
 
         //Freeze time, Camera uses real time so it can still move
@@ -116,7 +115,7 @@ public class LevelIntro : MonoBehaviour
         }
 
         yield return moveCamera(startingPosition);
-        FinishInto();    
+        FinishInto();
     }
 
 
@@ -131,7 +130,7 @@ public class LevelIntro : MonoBehaviour
         if (!introPlaying || gameIsPaused || Keyboard.current == null)
         {
             return;
-        }     
+        }
 
         if (Keyboard.current.spaceKey.wasPressedThisFrame)
         {
