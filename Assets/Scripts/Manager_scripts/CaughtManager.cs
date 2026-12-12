@@ -65,7 +65,8 @@ public class CaughtManager : MonoBehaviour
 
         if (IsProtectedFrom(catcher))
             return;
-
+        TimeManager.Instance.caughtCount++; // Increment the caught count when the game is over
+        Debug.Log("Player caught by " + (catcher != null ? catcher.name : "unknown") + ". Caught count: " + TimeManager.Instance.caughtCount);
         StartCoroutine(CaughtSequence(catcher));
     }
 
