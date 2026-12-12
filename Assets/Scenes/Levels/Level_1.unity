@@ -1322,6 +1322,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4926501796499603922, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8579599994873277719, guid: cfd5af578b072a640a25f0e28a406ba8, type: 3}
       propertyPath: m_Name
       value: MinigameManager
@@ -2515,7 +2519,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.2478125, y: -4.36894, z: -10}
+  m_LocalPosition: {x: 2.2573872, y: -4.36892, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3797,6 +3801,14 @@ PrefabInstance:
     - target: {fileID: 107608914560916399, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3944255799041975899, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+      propertyPath: m_Size.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3944255799041975899, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.2
       objectReference: {fileID: 0}
     - target: {fileID: 4391794816173478449, guid: b102be1acc0a5d841b9b6fa8a3327352, type: 3}
       propertyPath: m_Name
