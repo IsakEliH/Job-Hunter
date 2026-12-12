@@ -83,7 +83,6 @@ public class GameManager : MonoBehaviour
         isGameWon = false;
 
         TimeManager.Instance.stopTimer();
-        TimeManager.Instance.caughtCount++; // Increment the caught count when the game is over
         AudioManager.Instance?.PlayGameOverSound();
         gameOverManager.GameOver();
         Debug.Log("GameOver Overlay is active");
