@@ -46,7 +46,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TypeBattle
   phraseText: {fileID: 0}
   opponentFill: {fileID: 0}
-  opponentCharsPerSecond: 2.5
+  opponentCharsPerSecond: 3
   phrases:
   - how to become a millionaire 30 days
   - build this dashboard for me
