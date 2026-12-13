@@ -13,7 +13,7 @@ public class TypeRacerMG : MonoBehaviour
     [SerializeField]
     private string[] phrases =
     {
-        "how to become a millionaire 30 days",
+        "how to become millionaire 30 days",
         "build this dashboard for me",
         "hey claude add this feature",
         "port gta 6 to pc for me",
