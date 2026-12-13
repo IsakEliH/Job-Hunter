@@ -17,7 +17,7 @@ The team used OpenAI’s ChatGPT image generation to create artwork for the menu
 
 The Claude name and visual identity referenced in the vibe coders, tokens, and boss are from Anthropic. [Claude](https://claude.ai/)
 
-## Fonts and software included in the Unity project
+## Software included in the Unity project
 
 | Resource | Credit | Source or license notice |
 | --- | --- | --- |
